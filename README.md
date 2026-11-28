@@ -10,9 +10,9 @@ Written for a blue steel wok and a cast iron pan. Pantry items are named by the 
 
 | Stage | Name | Adds | Unlocks |
 |---|---|---|---|
-| 1 | Starter pantry | 9 items | 3 meals (3 of 9) |
-| 2 | The Sichuan kit | 4 items | 2 more meals (5 of 9) |
-| 3 | Sauces and braises | 7 items | 4 more meals (9 of 9) |
+| 1 | Starter pantry | 9 items | 4 meals (4 of 10) |
+| 2 | The Sichuan kit | 4 items | 2 more meals (6 of 10) |
+| 3 | Sauces and braises | 7 items | 4 more meals (10 of 10) |
 
 ## Cards
 
@@ -21,6 +21,7 @@ Written for a blue steel wok and a cast iron pan. Pantry items are named by the 
 | 1 | Chicken fried rice | [chicken-fried-rice.pdf](recipes/chicken-fried-rice.pdf) |
 | 1 | Oyster sauce beef and greens | [oyster-sauce-beef-greens.pdf](recipes/oyster-sauce-beef-greens.pdf) |
 | 1 | Salt and pepper chicken | [salt-and-pepper-chicken.pdf](recipes/salt-and-pepper-chicken.pdf) |
+| 1 | Salt and pepper chips | [salt-and-pepper-chips.pdf](recipes/salt-and-pepper-chips.pdf) |
 | 2 | Kung pao chicken | [kung-pao-chicken.pdf](recipes/kung-pao-chicken.pdf) |
 | 2 | Singapore noodles | [singapore-noodles.pdf](recipes/singapore-noodles.pdf) |
 | 3 | Mapo tofu | [mapo-tofu.pdf](recipes/mapo-tofu.pdf) |
