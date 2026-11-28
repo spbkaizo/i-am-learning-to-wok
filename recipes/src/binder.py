@@ -16,6 +16,7 @@ def build():
     parts = [("Staged shopping list", "shopping-list-staged"), ("Conversion chart", "conversion-chart")]
     for s in sl.STAGES:
         parts += [(f"Stage {s['n']}: {titles[slug]}", slug) for _, slug in s["meals"]]
+        parts += [(f"Stage {s['n']} prep: {titles[slug]}", slug) for _, slug in s.get("prep", [])]
     w = PdfWriter()
     for label, slug in parts:
         start = len(w.pages)

@@ -33,9 +33,11 @@ print("== registry")
 pdfs = {os.path.basename(p)[:-4] for p in glob.glob(os.path.join(RECIPES, "*.pdf"))} - {"shopping-list-staged", "conversion-chart", "recipe-binder"}
 slugs = {c.slug for c in cards.values()}
 staged = {slug: s["n"] for s in shopping.STAGES for _, slug in s["meals"]}
+prep_cards = {slug: s["n"] for s in shopping.STAGES for _, slug in s.get("prep", [])}
+staged.update(prep_cards)
 readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
-readme_rows = {m.group(3): (int(m.group(1)), m.group(2)) for m in
-               re.finditer(r"^\| (\d) \| ([^|]+?) \| \[([\w-]+)\.pdf\]\(recipes/\3\.pdf\) \|$", readme, re.M)}
+readme_rows = {m.group(4): (int(m.group(1)), m.group(3), bool(m.group(2))) for m in
+               re.finditer(r"^\| (\d)( \(prep\))? \| ([^|]+?) \| \[([\w-]+)\.pdf\]\(recipes/\4\.pdf\) \|$", readme, re.M)}
 for mod, c in cards.items():
     if mod != c.slug:
         fail(f"data file {mod}.yml does not match slug {c.slug!r}")
@@ -44,14 +46,17 @@ for mod, c in cards.items():
     if c.slug not in readme_rows: fail(f"{c.slug}: no README card-table row")
     elif readme_rows[c.slug][0] != staged.get(c.slug):
         fail(f"{c.slug}: README stage {readme_rows[c.slug][0]} != shopping list stage {staged.get(c.slug)}")
+    elif readme_rows[c.slug][2] != (c.slug in prep_cards):
+        fail(f"{c.slug}: README '(prep)' marker does not match the shopping list")
     elif readme_rows[c.slug][1] != c.title:
         fail(f"{c.slug}: README name {readme_rows[c.slug][1]!r} != card title {c.title!r}")
 for extra in (pdfs - slugs): fail(f"PDF without a card data file: {extra}")
-n = len(cards)
+n = len(cards) - len(prep_cards)   # meals; prep cards are not counted
 for m in re.findall(r"\((\d+) of (\d+)\)", readme):
     if int(m[1]) != n: fail(f"README says '{m[0]} of {m[1]}' but there are {n} cards")
 if f"{n} meals" not in readme and f"{n} of {n}" not in readme: fail("README stage table total is stale")
 for link in re.findall(r"\]\(((?:recipes/)[^)#]+)\)", readme) + re.findall(r'(?:href|src)="((?:recipes|docs)/[^"]+)', readme):
+    if link.startswith("docs/previews/") and not os.environ.get("CI"): continue   # CI builds thumbnails
     if not os.path.exists(os.path.join(ROOT, link)): fail(f"README link to missing file {link}")
 titles = [c.title for c in cards.values()]
 if len(set(titles)) != len(titles): fail("duplicate card titles")
@@ -78,7 +83,9 @@ for c in cards.values():
     if not any(PAN_NOTE.search(t) or any(PAN_NOTE.search(b) for b in bs) for t, bs in m["callouts"]):
         fail(f"{c.slug}: no blue steel care note in a callout")
     if not m["chi"] or not m["tesco"]: fail(f"{c.slug}: shopping footer needs Chi Yip and Tesco items")
-    if not m["subtitle"].endswith("Scaled for 1, 2, 3 or 4"): fail(f"{c.slug}: subtitle must end 'Scaled for 1, 2, 3 or 4'")
+    if m["columns"]:
+        if "Batch sizes" not in m["subtitle"]: fail(f"{c.slug}: batch card subtitle must say 'Batch sizes ...'")
+    elif not m["subtitle"].endswith("Scaled for 1, 2, 3 or 4"): fail(f"{c.slug}: subtitle must end 'Scaled for 1, 2, 3 or 4'")
     for k in ("prep", "cook", "pan"):
         if not m[k].strip(): fail(f"{c.slug}: empty {k}")
     if c.slug != c.title.lower().replace(" ", "-").replace(",", "") and c.slug not in (

@@ -2,7 +2,7 @@ slug: mapo-tofu
 title: Mapo tofu
 subtitle: Tofu in a numbing, spicy bean sauce, built on LKK Ma Po sauce. Scaled for 1, 2, 3 or 4
 prep: 10 min
-cook: '15 min (3-4 people: about 20 min)'
+cook: '15 min (3-4 people: 20 min)'
 pan: Blue steel wok
 sections:
 - heading: Base (3 tbsp per 2 people is a start)
@@ -10,15 +10,19 @@ sections:
   - name: LKK Spicy Bean Ma Po sauce
     base: 3
     unit: tbsp
-    note: check the jar's serving guide
-  - name: Soft or firm tofu, 2 cm cubes
-    base:
-    - 300
-    - 400
+    note: see jar guide
+  - name: Silken tofu (Yutaka 308 g carton; ambient, keeps in the cupboard)
+    base: 1
+    unit: x
+    q1: 1/2 carton
+    q2: 1 carton
+    q3: 1 1/2 cartons
+    q4: 2 cartons
+    note: an opened carton keeps 2 days in the fridge
+  - name: Beef steak mince 15% fat, fried crisp (or 1 frozen strip from the Crispy beef mince card)
+    base: 100
     unit: g
-  - name: Minced pork or beef
-    base: 150
-    unit: g
+    note: raw weight
   - name: Water or stock
     base: 150
     unit: ml
@@ -54,34 +58,33 @@ sections:
   - name: Light soy (Kimlan), only if needed
     base: 1
     unit: tsp
-    note: taste first
   - name: MSG (Lotus), only if flat
     base: 0.25
     unit: tsp
     q3: 1/4 tsp
 method:
 - title: Toast the pepper
-  text: Dry-fry the peppercorns in a small pan on low 1-2 min until fragrant. Grind coarse and keep for the end.
+  text: Dry-fry the peppercorns on low 1-2 min until fragrant. Grind coarse, keep for the end.
 - title: Blanch the tofu
-  text: Simmer the cubes in 1 L water with 1 tsp salt for 2 min. Drain gently. It firms up and stops breaking.
+  text: Cut the tofu into 2 cm cubes and slide them into simmering salted water for 1-2 min to firm the outside, then drain.
 - title: Brown the mince
-  text: 'Heat the wok on medium-high, add the oil and mince. Press and stir 3-4 min until the water cooks off and the edges crisp. 3 or 4 people: two batches.'
+  text: 'Heat the wok on medium-high, add the oil and mince. Press and stir 3-4 min until the water cooks off and the edges crisp. A frozen strip goes straight in and needs 2-3 min. 3 or 4 people: two batches.'
 - title: Fry the paste
-  text: 'Optional: push the mince aside, fry the doubanjiang 20-30 s until the oil turns red. Add garlic and ginger for 15 s.'
-- title: Sauce
-  text: Add the Ma Po sauce and water, bring to a simmer, stirring, 1 min.
-- title: Simmer the tofu
-  text: Slide in the tofu. Simmer on medium-low 4-5 min. Push with the back of a ladle rather than stirring.
+  text: 'Optional: push the mince aside, fry the doubanjiang 20-30 s until the oil turns red, then the garlic and ginger 15 s.'
+- title: Sauce and tofu
+  text: Add the Ma Po sauce and water, simmer 1 min. Slide in the tofu and simmer on medium-low 4-5 min. In the sauce, push the tofu with the back of the spatula instead of stirring.
 - title: Thicken
   text: Mix starch and cold water. Stir in three additions, 20 s apart, until the sauce clings.
 - title: Taste and finish
   text: Taste. Add light soy only if it needs salt, and a pinch of MSG if flat. Stir in half the spring onion. Plate, then scatter ground Sichuan pepper and the rest of the onion.
 callouts:
+- title: Meat-free
+  bullets:
+  - 100 g finely chopped shiitake or chestnut mushrooms per 2 people, fried until browned and dry. The LKK Ma Po sauce is already vegan.
 - title: Wok and heat notes
   bullets:
-  - The sauce is pre-seasoned with no MSG added. Taste before adding soy, and doubanjiang is salty too.
-  - Add the Sichuan pepper at the end. Cooked long it turns bitter and the numbing fades. Keep the simmer gentle so the tofu stays whole.
-  - 'Blue steel care: salty, fermented chilli sauces attack the seasoning. Rinse with hot water immediately, dry over the heat, wipe with a thin film of oil.'
+  - 'The sauce is pre-seasoned, and doubanjiang is salty: taste before adding soy. Sichuan pepper goes in at the end or it turns bitter.'
+  - 'Blue steel care: salty, fermented sauces attack the seasoning. Rinse with hot water, dry over the heat, wipe with a thin film of oil.'
 shopping:
   chi:
   - LKK Spicy Bean Ma Po sauce 340 g
@@ -91,8 +94,8 @@ shopping:
   - Kimlan light soy
   - Lotus MSG
   tesco:
-  - soft or firm tofu
-  - minced pork or beef
+  - silken tofu (Yutaka 308 g carton)
+  - beef steak mince 15% fat
   - garlic
   - ginger
   - spring onions

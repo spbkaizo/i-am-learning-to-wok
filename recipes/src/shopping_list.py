@@ -90,7 +90,7 @@ STAGES = [
          ],
          extra_optional=("Larger bottle of Shaoxing wine", "绍兴酒", "For braising; handy if you cook the red-braise often.", True),
          home=[],
-         fresh=[("Mapo tofu", ["tofu (soft or firm)", "minced pork or beef"]),
+         fresh=[("Mapo tofu", ["silken tofu (Yutaka 308 g carton)", "beef steak mince 15% fat"]),
                 ("Red-braised chicken thighs", ["bone-in chicken thighs", "ginger"]),
                 ("Twice-cooked pork", ["pork belly", "leek", "green pepper"]),
                 ("Chow mein", ["chicken or beef", "bean sprouts", "spring onion", "fine egg noodles (dried)"]),
@@ -100,6 +100,7 @@ STAGES = [
                 ("Chow mein", "chow-mein"),
                 ("Twice-cooked pork", "twice-cooked-pork"),
                 ("Weeping tiger", "weeping-tiger")],
+         prep=[("Crispy beef mince", "crispy-beef-mince")],
          next=("Next", "Fresh ho fun (河粉), chilled; buy it the day you cook. For beef chow fun: parked, no card yet.")),
 ]
 TOTAL_MEALS = sum(len(s["meals"]) for s in STAGES)
@@ -183,6 +184,9 @@ def stage_page(s):
         story.append(Paragraph(escape(m), BIG, bulletText="•", ))
     if prev:
         story.append(Paragraph(f"Plus the {prev} meals from the earlier stages.", ST["note"]))
+    if s.get("prep"):
+        names = ", ".join(escape(n) for n, _ in s["prep"])
+        story.append(Paragraph(f"<b>Batch prep</b> (not a meal): the {names} card. Makes mapo tofu faster.", ST["cell"]))
     if s["next"]:
         box = Table([[Paragraph(f"<b>{s['next'][0]}</b>", ST["ctitle"])],
                      [Paragraph(f"Fresh ho fun {zh('河粉')}, chilled; buy it the day you cook. "

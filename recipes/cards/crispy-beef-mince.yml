@@ -1,0 +1,70 @@
+slug: crispy-beef-mince
+title: Crispy beef mince
+subtitle: 'Batch prep, not a meal: crisp-fried mince frozen in strips, ready for mapo tofu. Batch sizes 250 g, 500 g, 750 g or 1 kg'
+prep: 5 min
+cook: 12 min per 500 g
+pan: Wok, high heat
+columns: [Raw mince, 250 g, 500 g, 750 g, 1 kg]
+sections:
+- heading: Mince
+  rows:
+  - name: Beef steak mince, 15% fat (Tesco Beef Steak Mince 15% Fat, 500 g)
+    base: 500
+    unit: g
+    q1: 250 g
+    q2: 500 g
+    q3: 750 g
+    q4: 1 kg
+- heading: Fry and season
+  rows:
+  - name: Neutral oil
+    base: 1
+    unit: tbsp
+    q1: 1/2 tbsp
+  - name: Shaoxing wine (Yutaka or Taijade)
+    base: 1
+    unit: tbsp
+    q1: 1/2 tbsp
+  - name: Light soy sauce (Kimlan)
+    base: 1
+    unit: tbsp
+    q1: 1/2 tbsp
+- heading: Yield
+  rows:
+  - name: Portions made (100 g raw each, one portion = mapo tofu for 2)
+    base: 5
+    unit: x
+    q1: 2 1/2
+    q2: '5'
+    q3: 7 1/2
+    q4: '10'
+method:
+- title: Fry
+  text: Wok on high with the oil. Press the mince in flat and leave it 2 min to brown, then break it up. Max 500 g per batch; for 750 g or 1 kg, cook in two batches.
+- title: Crisp
+  text: Keep frying 8-10 min until the liquid has gone, the sizzle turns crackly, and the bits are brown and crisp.
+- title: Season
+  text: Add the Shaoxing and light soy for the last 30 s. No doubanjiang, so the mince stays versatile.
+- title: Cool
+  text: Spread it on a tray and get it cold within 1-2 hours.
+- title: Freeze
+  text: One freezer bag per 500 g, pressed into a thin slab and scored into 5 strips with a chopstick. Freeze within 2 hours of cooking.
+callouts:
+- title: Using it
+  bullets:
+  - Snap off one strip and put it straight into a hot wok with a splash of oil. Fry from frozen 2-3 min until sizzling hot and re-crisped, then carry on with the recipe.
+  - Use within 3 months, reheat once, never refreeze. Also good scattered over fried rice or noodles.
+- title: Why 15% fat
+  bullets:
+  - The fat renders and fries the mince crisp. 5% and 10% mince is too lean to crisp.
+- title: Wok care
+  bullets:
+  - 'Blue steel care: wipe out the wok, dry over the heat, wipe with a thin film of oil.'
+shopping:
+  chi:
+  - Yutaka or Taijade Shaoxing wine
+  - Kimlan light soy
+  tesco:
+  - Beef Steak Mince 15% Fat (500 g)
+  - neutral oil
+  - freezer bags

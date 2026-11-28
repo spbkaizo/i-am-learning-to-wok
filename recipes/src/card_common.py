@@ -129,12 +129,12 @@ def rule():
                       spaceAfter=4)
 
 
-def ingredient_table(sections):
+def ingredient_table(sections, columns=None):
     """One table for the whole card: a header row, then a 13 pt section row
     followed by that section's ingredient rows."""
-    data = [[Paragraph("Ingredient", ST["hdr"])] +
-            [Paragraph(f"{n} {'person' if n == 1 else 'people'}", ST["hdrc"])
-             for n in (1, 2, 3, 4)]]
+    labels = columns or ["Ingredient"] + [f"{n} {'person' if n == 1 else 'people'}" for n in (1, 2, 3, 4)]
+    data = [[Paragraph(escape(labels[0]), ST["hdr"])] +
+            [Paragraph(escape(x), ST["hdrc"]) for x in labels[1:]]]
     cmds = [("LINEBELOW", (0, 0), (-1, 0), 0.8, RULE)]
     for heading, rows in sections:
         r = len(data)
@@ -227,15 +227,16 @@ def page_footer(canv, doc, left=None):
 
 # ---------------------------------------------------------------- card
 class Card:
-    def __init__(self, slug, title, subtitle, prep, cook, pan):
+    def __init__(self, slug, title, subtitle, prep, cook, pan, columns=None):
         self.slug, self.title = slug, title
+        self.columns = columns
         self.head = [Paragraph(escape(title), ST["title"]),
                      Paragraph(escape(subtitle), ST["subtitle"]),
                      rule(), info_strip(prep, cook, pan)]
         self.sections = []  # (heading, rows), one ingredient table at build time
         self.tail = []
         # plain data, read by lint.py
-        self.meta = dict(title=title, subtitle=subtitle, prep=prep, cook=cook, pan=pan,
+        self.meta = dict(columns=columns, title=title, subtitle=subtitle, prep=prep, cook=cook, pan=pan,
                          steps=[], callouts=[], chi=[], tesco=[])
 
     def section(self, heading, rows, note=None):
@@ -267,7 +268,7 @@ class Card:
         frame = Frame(MARGIN_L, MARGIN_B, FRAME_W, PAGE_H - MARGIN_T - MARGIN_B,
                       leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
         doc.addPageTemplates([PageTemplate(id="card", frames=[frame], onPage=page_footer)])
-        doc.build(self.head + [ingredient_table(self.sections)] + self.tail)
+        doc.build(self.head + [ingredient_table(self.sections, self.columns)] + self.tail)
         return path
 
 
@@ -280,7 +281,7 @@ def load_card(path):
     import yaml
     with open(path, encoding="utf-8") as f:
         d = yaml.safe_load(f)
-    c = Card(d["slug"], d["title"], d["subtitle"], d["prep"], d["cook"], d["pan"])
+    c = Card(d["slug"], d["title"], d["subtitle"], d["prep"], d["cook"], d["pan"], d.get("columns"))
     for sec in d["sections"]:
         rows = []
         for r in sec["rows"]:

@@ -3,7 +3,7 @@ import glob, importlib, os, re, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 HERE = os.path.dirname(__file__)
-TSP = {"tsp": 1, "tbsp": 3}
+TSP = {"tsp": 1, "tbsp": 3, "kg": 1000}
 
 
 def num(tok):
@@ -14,10 +14,10 @@ def num(tok):
 def parse(s, unit):
     """Return midpoint in base units (tsp for spoons)."""
     s = re.sub(r"\(.*?\)", "", s).strip()
-    s = re.sub(r"\s+(small|clove|cloves)\b", "", s)
+    s = re.sub(r"\s+(small|clove|cloves|carton|cartons)\b", "", s)
     if s == "pinch":
         return 0.125
-    m = re.match(r"^(.+?)(?: (g|ml|tsp|tbsp))?$", s)
+    m = re.match(r"^(.+?)(?: (g|kg|ml|tsp|tbsp))?$", s)
     body, u = m.group(1), m.group(2)
     if body.startswith("pinch-"):
         vals = [0.125, num(body[6:])]
@@ -64,8 +64,8 @@ shopping = importlib.import_module("shopping_list")
 cards = sorted(os.path.basename(p)[:-4] for p in glob.glob(os.path.join(HERE, "..", "*.pdf"))
                if "shopping-list" not in p and "conversion-chart" not in p and "recipe-binder" not in p)
 print("== shopping-list-staged")
-if len(cards) != 11:
-    print(f"  EXPECTED 11 card PDFs, found {len(cards)}: {cards}"); bad += 1
+if len(cards) != 12:
+    print(f"  EXPECTED 12 card (11 meals + 1 prep card) PDFs, found {len(cards)}: {cards}"); bad += 1
 data = json.load(open(os.path.join(HERE, "..", "data", "purchases.json"), encoding="utf-8"))
 expected_totals = {"A": "27.70", "B": "7.65", "C": "24.40", "D": "4.55"}
 nr = []
@@ -92,8 +92,9 @@ named = [slug for s in shopping.STAGES for _, slug in s["meals"]]
 for slug in named:
     if slug not in cards:
         print(f"  MISSING CARD PDF for {slug}"); bad += 1
-if sorted(named) != cards:
-    print("  stage meals and card PDFs differ:", set(named) ^ set(cards)); bad += 1
+prep = [slug for s in shopping.STAGES for _, slug in s.get("prep", [])]
+if sorted(named + prep) != cards:
+    print("  stage meals/prep and card PDFs differ:", set(named + prep) ^ set(cards)); bad += 1
 spdf = os.path.join(HERE, "..", "shopping-list-staged.pdf")
 pages = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", spdf], capture_output=True, text=True).stdout).group(1))
 print(f"  pages={pages}")
