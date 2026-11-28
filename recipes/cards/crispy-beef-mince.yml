@@ -31,13 +31,9 @@ sections:
     q1: 1/2 tbsp
 - heading: Yield
   rows:
-  - name: Portions made (100 g raw each, one portion = mapo tofu for 2)
-    base: 5
+  - name: Portions made (50 g raw each, one portion = mapo tofu for 1)
+    base: 10
     unit: x
-    q1: 2 1/2
-    q2: '5'
-    q3: 7 1/2
-    q4: '10'
 method:
 - title: Fry
   text: Wok on high with the oil. Press the mince in flat and leave it 2 min to brown, then break it up. Max 500 g per batch; for 750 g or 1 kg, cook in two batches.
@@ -48,11 +44,11 @@ method:
 - title: Cool
   text: Spread it on a tray and get it cold within 1-2 hours.
 - title: Freeze
-  text: One freezer bag per 500 g, pressed into a thin slab and scored into 5 strips with a chopstick. Freeze within 2 hours of cooking.
+  text: One freezer bag per 500 g, pressed into a thin slab and scored into 10 strips with a chopstick. Freeze within 2 hours of cooking.
 callouts:
 - title: Using it
   bullets:
-  - Snap off one strip and put it straight into a hot wok with a splash of oil. Fry from frozen 2-3 min until sizzling hot and re-crisped, then carry on with the recipe.
+  - Snap off one strip per person and put it straight into a hot wok with a splash of oil. Fry from frozen 2-3 min until sizzling hot and re-crisped, then carry on with the recipe.
   - Use within 3 months, reheat once, never refreeze. Also good scattered over fried rice or noodles.
 - title: Why 15% fat
   bullets:

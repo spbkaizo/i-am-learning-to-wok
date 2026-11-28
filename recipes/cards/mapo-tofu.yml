@@ -19,7 +19,7 @@ sections:
     q3: 1 1/2 cartons
     q4: 2 cartons
     note: an opened carton keeps 2 days in the fridge
-  - name: Beef steak mince 15% fat, fried crisp (or 1 frozen strip from the Crispy beef mince card)
+  - name: Beef steak mince 15% fat, fried crisp (or 1 frozen strip per person from the Crispy beef mince card)
     base: 100
     unit: g
     note: raw weight
@@ -71,7 +71,7 @@ method:
 - title: Blanch the tofu
   text: Cut the tofu into 2 cm cubes and slide them into simmering salted water for 1-2 min to firm the outside, then drain.
 - title: Brown the mince
-  text: 'Heat the wok on medium-high, add the oil and mince. Press and stir 3-4 min until the water cooks off and the edges crisp. A frozen strip goes straight in and needs 2-3 min. 3 or 4 people: two batches.'
+  text: 'Heat the wok on medium-high, add the oil and mince. Press and stir 3-4 min until the water cooks off and the edges crisp. Frozen strips go straight in and need 2-3 min. 3 or 4 people: two batches.'
 - title: Fry the paste
   text: 'Optional: push the mince aside, fry the doubanjiang 20-30 s until the oil turns red, then the garlic and ginger 15 s.'
 - title: Sauce and tofu
