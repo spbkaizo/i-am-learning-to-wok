@@ -65,4 +65,4 @@ Shared layout and quantity scaling live in `recipes/src/card_common.py`. Each ca
 
 ## CI
 
-On every push to `main` that touches `recipes/src`, `recipes/data`, `recipes/fonts` or `requirements.txt`, GitHub Actions rebuilds every PDF, runs `recipes/src/qa.py`, uploads the PDFs as a `pdfs` artifact and commits any changed PDFs back. Builds are deterministic (`RL_invariant=1`). Run it by hand from the Actions tab.
+On every push to `main` that touches `recipes/src`, `recipes/data`, `recipes/fonts` or `requirements.txt`, GitHub Actions rebuilds every PDF, runs `recipes/src/qa.py`, uploads the PDFs as a `pdfs` artifact and commits any changed PDFs back. Builds are deterministic (`RL_invariant=1`). CI also runs `lint.py`, which checks that cards, stages, README and PDFs stay consistent; run the same locally with `make check`. See [CONTRIBUTING.md](CONTRIBUTING.md). Run it by hand from the Actions tab.

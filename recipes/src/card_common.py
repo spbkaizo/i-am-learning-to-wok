@@ -221,12 +221,16 @@ class Card:
                      rule(), info_strip(prep, cook, pan)]
         self.sections = []  # (heading, rows), one ingredient table at build time
         self.tail = []
+        # plain data, read by lint.py
+        self.meta = dict(title=title, subtitle=subtitle, prep=prep, cook=cook, pan=pan,
+                         steps=[], callouts=[], chi=[], tesco=[])
 
     def section(self, heading, rows, note=None):
         # `note` is accepted for compatibility but put in the section heading
         self.sections.append((heading + (f" ({note})" if note else ""), rows))
 
     def method(self, steps, heading="Method"):
+        self.meta["steps"] += list(steps)
         paras = [Paragraph(f"<b>{escape(h)}</b> \u2014 {t}", ST["step"],
                            bulletText=f"{i}.")
                  for i, (h, t) in enumerate(steps, 1)]
@@ -234,9 +238,11 @@ class Card:
         self.tail += paras[2:]
 
     def callout(self, title, bullets):
+        self.meta["callouts"].append((title, list(bullets)))
         self.tail += [Spacer(1, 4), KeepTogether([callout_box(title, bullets)])]
 
     def shopping(self, chi, tesco):
+        self.meta["chi"], self.meta["tesco"] = list(chi), list(tesco)
         self.tail.append(shopping_block(chi, tesco))
 
     def build(self):
