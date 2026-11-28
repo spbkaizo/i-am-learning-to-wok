@@ -84,6 +84,8 @@ STAGES = [
              ("Sweet bean sauce", "甜面酱", "Dark, sweet, thick paste. Refrigerate after opening. We use Master.", False),
              ("Yellow rock sugar", "黄冰糖", "Amber lumps, crush before using. We use New South.", False),
              ("Star anise and cassia bark or a cinnamon stick", "八角, 桂皮", "Look for rough, thick curled bark; often sold as cassia. We use FUDCO star anise.", False),
+             ("Glutinous rice", "糯米", "Sticky rice, also toasted for rice powder. We use CY, 2 kg.", False),
+             ("Fish sauce", "鱼露", "Light soy plus a pinch of MSG works instead.", True),
              ("Lao Gan Ma chilli crisp", "老干妈", "Crunchy chilli in oil. Table condiment.", True),
          ],
          extra_optional=("Larger bottle of Shaoxing wine", "绍兴酒", "For braising; handy if you cook the red-braise often.", True),
@@ -91,11 +93,13 @@ STAGES = [
          fresh=[("Mapo tofu", ["tofu (soft or firm)", "minced pork or beef"]),
                 ("Red-braised chicken thighs", ["bone-in chicken thighs", "ginger"]),
                 ("Twice-cooked pork", ["pork belly", "leek", "green pepper"]),
-                ("Chow mein", ["chicken or beef", "bean sprouts", "spring onion", "fine egg noodles (dried)"])],
+                ("Chow mein", ["chicken or beef", "bean sprouts", "spring onion", "fine egg noodles (dried)"]),
+                ("Weeping tiger", ["sirloin or rump steak", "limes", "shallot", "coriander"])],
          meals=[("Mapo tofu", "mapo-tofu"),
                 ("Red-braised chicken thighs", "red-braised-chicken-thighs"),
                 ("Chow mein", "chow-mein"),
-                ("Twice-cooked pork", "twice-cooked-pork")],
+                ("Twice-cooked pork", "twice-cooked-pork"),
+                ("Weeping tiger", "weeping-tiger")],
          next=("Next", "Fresh ho fun (河粉), chilled; buy it the day you cook. For beef chow fun: parked, no card yet.")),
 ]
 TOTAL_MEALS = sum(len(s["meals"]) for s in STAGES)
@@ -124,8 +128,8 @@ def check_table(lines):
     t = Table(rows, colWidths=[8 * mm, FRAME_W - 8 * mm])
     t.setStyle(TableStyle([
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
-        ("TOPPADDING", (0, 0), (-1, -1), 4.5),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 4.5),
+        ("TOPPADDING", (0, 0), (-1, -1), 3.5),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 3.5),
         ("LEFTPADDING", (0, 0), (-1, -1), 2),
         ("LINEBELOW", (0, 0), (-1, -1), 0.4, RULE),
     ]))

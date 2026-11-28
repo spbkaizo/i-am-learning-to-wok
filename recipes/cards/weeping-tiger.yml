@@ -1,0 +1,113 @@
+slug: weeping-tiger
+title: Weeping tiger
+subtitle: 'Suea rong hai: Thai seared beef with a sour-hot toasted-rice dip and sticky rice. Scaled for 1, 2, 3 or 4'
+prep: Soak 4 h+ or overnight
+cook: 30 min
+pan: Cast iron + steamer
+sections:
+- heading: Sticky rice
+  rows:
+  - name: Glutinous rice (CY), dry
+    base: 200
+    unit: g
+  - name: Extra raw glutinous rice, for toasted rice powder
+    base: 2
+    unit: tbsp
+    q1: 2 tbsp
+    q2: 2 tbsp
+    q3: 2 tbsp
+    q4: 3 tbsp
+- heading: Steak and marinade
+  rows:
+  - name: Sirloin or rump steak, about 2.5 cm thick
+    base: 450
+    unit: g
+  - name: Light soy sauce (Kimlan)
+    base: 1
+    unit: tbsp
+    q1: 1/2 tbsp
+  - name: Oyster sauce (HBOY thick)
+    base: 1
+    unit: tbsp
+    q1: 1/2 tbsp
+  - name: Fish sauce, or more light soy
+    base: 1
+    unit: tsp
+  - name: Sugar
+    base: 1
+    unit: tsp
+  - name: White pepper (Easia)
+    base: 0.5
+    unit: tsp
+  - name: Garlic, grated
+    base: 1
+    unit: x
+    q1: 1 small clove
+    q2: 1 clove
+    q3: 2 cloves
+    q4: 2 cloves
+  - name: Neutral oil, for the pan
+    base: 2
+    unit: tsp
+    q3: 1 tbsp
+    q4: 1 tbsp
+- heading: Nam jim jaew (dipping sauce)
+  rows:
+  - name: Fish sauce, or light soy + a pinch of MSG
+    base: 2
+    unit: tbsp
+  - name: Lime juice (about 2 tbsp per lime)
+    base: 2
+    unit: tbsp
+  - name: Brown or palm sugar
+    base: 1
+    unit: tsp
+  - name: Dried chillies (Easia), toasted and crushed
+    base:
+    - 1
+    - 2
+    unit: tsp
+  - name: Toasted rice powder (from above)
+    base: 1
+    unit: tbsp
+    q1: 1/2 tbsp
+  - name: Shallot, finely sliced
+    base: 1
+    unit: x
+    q1: 1/2 small
+    q2: 1 small
+    q3: 1 1/2 small
+    q4: 2 small
+  - name: Coriander and spring onion, chopped
+    base: 2
+    unit: tbsp
+method:
+- title: Ahead (5 min)
+  text: Rinse the rice until the water runs nearly clear, cover with plenty of cold water and soak 4 h or overnight. Mix the marinade, coat the steak and chill it for 30 min to 4 h.
+- title: Toasted rice powder (8 min)
+  text: Put the extra raw rice in a dry pan on medium-low and shake it for 5-8 min until deep golden and nutty. Grind to coarse sand in a spice grinder, or crush with a rolling pin in a bag. Toast the dried chillies in the same pan for 30-60 sec, then crush. Both keep in a jar.
+- title: Steam the rice (25 min)
+  text: Drain the rice. Line a steamer or sieve with a damp tea towel or muslin, spread the rice in, set it over simmering water and cover. Steam 20-25 min, flipping the mass halfway. Done when translucent and chewy all the way through. Keep it wrapped in the cloth to stay warm and soft.
+- title: Sear the steak (10 min + 5-10 rest)
+  text: 'Take the steak out 30 min ahead. Cast iron on high until smoking, a film of oil, then 3-4 min per side for medium-rare (52-54 °C in the centre). Two steaks per pan: for 3 or 4 people, cook in batches. Rest 5-10 min, then slice thinly across the grain.'
+- title: Make the dip and serve
+  text: 'Stir the sugar into the fish sauce and lime until dissolved, then add the chilli, rice powder, shallot and herbs. Taste: sour and salty first, then heat, then a touch of sweet. Eat with your fingers: pinch off a ball of sticky rice, take a slice of beef, dip both.'
+callouts:
+- title: No fish sauce?
+  bullets:
+  - Use the same amount of light soy plus a pinch of MSG in the marinade and the dip; add a little salt if it tastes flat. Restaurant versions use fish sauce, which reads as savoury, not fishy.
+  - 'Blue steel care: the wok is not used here, the cast iron does the searing. After it, wash the cast iron, dry over the heat and wipe with a thin film of oil.'
+shopping:
+  chi:
+  - CY glutinous rice
+  - Kimlan light soy
+  - HBOY oyster sauce
+  - Easia white pepper and dried chilli
+  - fish sauce (optional)
+  tesco:
+  - sirloin or rump steak
+  - limes
+  - shallots
+  - coriander
+  - spring onions
+  - garlic

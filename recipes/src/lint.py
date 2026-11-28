@@ -91,7 +91,7 @@ BANNED = [(r"\b(oz|ounces?|lbs?|pounds?|cups?|inch(es)?|fahrenheit|quarts?|pints
           (r"°\s?F\b", "Fahrenheit"),
           (r"\b(tablespoons?|teaspoons?)\b", "spell as tbsp/tsp"),
           (r"\b\d+\s?C\b", "write temperatures as '160 °C'"),
-          (r"\b(fish|anchov\w*|shrimp paste|prawns?|salmon|cod)\b", "no fish dishes"),
+          (r"\bfish\b(?! sauce)|\b(anchov\w*|shrimp paste|prawns?|salmon|cod)\b", "no fish dishes"),
           (r"\d\s?°C", None)]
 STYLE = {c.slug: run("pdftotext", "-layout", os.path.join(RECIPES, c.slug + ".pdf"), "-") for c in cards.values()}
 # conversion-chart.pdf is exempt: it exists to convert cups

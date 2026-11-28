@@ -32,7 +32,7 @@
         {"name": "Master sweet bean sauce 250 g", "zh": "甜面酱", "desc": "Sweet, savoury fermented bean paste.", "price": 2.35, "stage": "3"},
         {"name": "New South yellow rock sugar 400 g box", "zh": "黄冰糖", "desc": "Slow-melting, mellow sugar for the red-braise glaze.", "price": 1.60, "stage": "3"},
         {"name": "Lotus MSG 100 g x2", "zh": "味精", "desc": "A duplicate of Trip A; one pack is enough.", "price": 3.50, "stage": "extra"},
-        {"name": "CY glutinous rice 2 kg", "zh": "糯米", "desc": "Sticky rice; not used in any card here.", "price": 4.05, "stage": "unused"},
+        {"name": "CY glutinous rice 2 kg", "zh": "糯米", "desc": "Sticky rice and toasted rice powder for weeping tiger.", "price": 4.05, "stage": "3"},
         {"name": "Carrier bag", "zh": "", "desc": "", "price": 0.10, "stage": "-"}
       ]
     },

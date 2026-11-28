@@ -12,11 +12,12 @@ Click a page to open the PDF.
 <tr><td align="center" valign="top"><a href="recipes/shopping-list-staged.pdf"><img src="docs/previews/shopping-list-staged.png" width="200" alt="Shopping list"><br>Shopping list</a></td><td align="center" valign="top"><a href="recipes/conversion-chart.pdf"><img src="docs/previews/conversion-chart.png" width="200" alt="Conversion chart"><br>Conversion chart</a></td><td align="center" valign="top"><a href="recipes/chicken-fried-rice.pdf"><img src="docs/previews/chicken-fried-rice.png" width="200" alt="Chicken fried rice"><br>Chicken fried rice</a></td><td align="center" valign="top"><a href="recipes/oyster-sauce-beef-greens.pdf"><img src="docs/previews/oyster-sauce-beef-greens.png" width="200" alt="Oyster sauce beef and greens"><br>Oyster sauce beef and greens</a></td></tr>
 <tr><td align="center" valign="top"><a href="recipes/salt-and-pepper-chicken.pdf"><img src="docs/previews/salt-and-pepper-chicken.png" width="200" alt="Salt and pepper chicken"><br>Salt and pepper chicken</a></td><td align="center" valign="top"><a href="recipes/salt-and-pepper-chips.pdf"><img src="docs/previews/salt-and-pepper-chips.png" width="200" alt="Salt and pepper chips"><br>Salt and pepper chips</a></td><td align="center" valign="top"><a href="recipes/kung-pao-chicken.pdf"><img src="docs/previews/kung-pao-chicken.png" width="200" alt="Kung pao chicken"><br>Kung pao chicken</a></td><td align="center" valign="top"><a href="recipes/singapore-noodles.pdf"><img src="docs/previews/singapore-noodles.png" width="200" alt="Singapore noodles"><br>Singapore noodles</a></td></tr>
 <tr><td align="center" valign="top"><a href="recipes/mapo-tofu.pdf"><img src="docs/previews/mapo-tofu.png" width="200" alt="Mapo tofu"><br>Mapo tofu</a></td><td align="center" valign="top"><a href="recipes/red-braised-chicken-thighs.pdf"><img src="docs/previews/red-braised-chicken-thighs.png" width="200" alt="Red-braised chicken thighs"><br>Red-braised chicken thighs</a></td><td align="center" valign="top"><a href="recipes/chow-mein.pdf"><img src="docs/previews/chow-mein.png" width="200" alt="Chow mein"><br>Chow mein</a></td><td align="center" valign="top"><a href="recipes/twice-cooked-pork.pdf"><img src="docs/previews/twice-cooked-pork.png" width="200" alt="Twice-cooked pork"><br>Twice-cooked pork</a></td></tr>
+<tr><td align="center" valign="top"><a href="recipes/weeping-tiger.pdf"><img src="docs/previews/weeping-tiger.png" width="200" alt="Weeping tiger"><br>Weeping tiger</a></td><td align="center" valign="top"></td><td align="center" valign="top"></td><td align="center" valign="top"></td></tr>
 </table>
 
 ## Everything in one file
 
-[recipe-binder.pdf](recipes/recipe-binder.pdf): the shopping list, conversion chart and all 10 cards in stage order (16 pages, with bookmarks). Print the whole thing, or pick pages.
+[recipe-binder.pdf](recipes/recipe-binder.pdf): the shopping list, conversion chart and all 11 cards in stage order (17 pages, with bookmarks). Print the whole thing, or pick pages.
 
 ## Staged shopping list
 
@@ -24,9 +25,9 @@ Click a page to open the PDF.
 
 | Stage | Name | Adds | Unlocks |
 |---|---|---|---|
-| 1 | Starter pantry | 9 items | 4 meals (4 of 10) |
-| 2 | The Sichuan kit | 4 items | 2 more meals (6 of 10) |
-| 3 | Sauces and braises | 6 items | 4 more meals (10 of 10) |
+| 1 | Starter pantry | 9 items | 4 meals (4 of 11) |
+| 2 | The Sichuan kit | 4 items | 2 more meals (6 of 11) |
+| 3 | Sauces and braises | 8 items | 5 more meals (11 of 11) |
 
 ## Conversion chart
 
@@ -46,6 +47,7 @@ Click a page to open the PDF.
 | 3 | Red-braised chicken thighs | [red-braised-chicken-thighs.pdf](recipes/red-braised-chicken-thighs.pdf) |
 | 3 | Chow mein | [chow-mein.pdf](recipes/chow-mein.pdf) |
 | 3 | Twice-cooked pork | [twice-cooked-pork.pdf](recipes/twice-cooked-pork.pdf) |
+| 3 | Weeping tiger | [weeping-tiger.pdf](recipes/weeping-tiger.pdf) |
 
 Beef chow fun is parked: it needs fresh ho fun.
 
