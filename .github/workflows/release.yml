@@ -3,6 +3,11 @@ name: Release
 on:
   push:
     tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing tag to release, e.g. v1.2.0"
+        required: true
 
 permissions:
   contents: write
@@ -12,8 +17,11 @@ jobs:
     runs-on: ubuntu-latest
     env:
       RL_invariant: "1"
+      TAG: ${{ inputs.tag || github.ref_name }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.ref }}
 
       - uses: actions/setup-python@v5
         with:
@@ -34,11 +42,11 @@ jobs:
       - name: Zip the PDFs
         run: |
           mkdir -p dist
-          zip -j "dist/recipe-cards-${GITHUB_REF_NAME}.zip" recipes/*.pdf
+          zip -j "dist/recipe-cards-${TAG}.zip" recipes/*.pdf
 
       - name: Create the GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" recipes/*.pdf "dist/recipe-cards-${GITHUB_REF_NAME}.zip" \
-            --title "$GITHUB_REF_NAME" --generate-notes --verify-tag
+          gh release create "$TAG" recipes/*.pdf "dist/recipe-cards-${TAG}.zip" \
+            --title "$TAG" --generate-notes --verify-tag
