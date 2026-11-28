@@ -1,0 +1,51 @@
+{
+  "intro": "Prices are what we paid in the UK in Sep-Nov 2026 and will change. Shop: Chi Yip Market, Altrincham. Brand names are for identification only.",
+  "trips": [
+    {
+      "id": "A", "date": "25 Sep 2026", "shop": "Chi Yip Market, Altrincham", "receipt_total": 27.70,
+      "items": [
+        {"name": "Lotus MSG 100 g", "zh": "味精", "desc": "Pure umami; a pinch lifts fried rice, sauces and marinades.", "price": 1.75, "stage": "1"},
+        {"name": "Easia white pepper powder 250 g", "zh": "白胡椒粉", "desc": "Sharper and earthier than black pepper; the restaurant-style choice.", "price": 2.50, "stage": "1"},
+        {"name": "Easia five spice powder", "zh": "五香粉", "desc": "Star anise, cloves, cinnamon, Sichuan pepper and fennel; use sparingly. Pack weight cut off on the receipt.", "price": 2.20, "stage": "1"},
+        {"name": "CY potato starch 2 kg", "zh": "薯淀粉", "desc": "Our cornflour substitute for velveting, thickening and crisp coatings.", "price": 3.80, "stage": "1"},
+        {"name": "HBOY thick oyster sauce 700 ml", "zh": "蚝油", "desc": "Savoury-sweet stir-fry sauce.", "price": 3.65, "stage": "1"},
+        {"name": "LKK pure sesame oil", "zh": "芝麻油", "desc": "Toasted finishing oil; add off the heat. Size not on the receipt.", "price": 5.10, "stage": "1"},
+        {"name": "Kimlan light soy sauce 590 ml", "zh": "生抽", "desc": "Thin and salty; for seasoning and marinades.", "price": 2.75, "stage": "1"},
+        {"name": "Kimlan dark soy sauce 590 ml", "zh": "老抽", "desc": "Thicker, less salty; adds colour and depth.", "price": 2.75, "stage": "1"},
+        {"name": "Yutaka Shaoxing wine", "zh": "绍兴酒", "desc": "Rice wine for marinades and sauces. Size not on the receipt.", "price": 3.20, "stage": "1"}
+      ]
+    },
+    {
+      "id": "B", "date": "4 Nov 2026", "shop": "Chi Yip Market, Altrincham", "receipt_total": 7.65,
+      "items": [
+        {"name": "HDL wet vermicelli", "zh": "米粉", "desc": "Fresh rice vermicelli for Singapore noodles; loosen, don't boil. Pack size cut off on the receipt.", "price": 2.40, "stage": "2"},
+        {"name": "H/Shun Chinkiang vinegar 550 ml", "zh": "镇江香醋", "desc": "Black rice vinegar; malty, mellow sourness.", "price": 2.20, "stage": "2"},
+        {"name": "Easia Sichuan peppercorns 50 g", "zh": "花椒", "desc": "A numbing tingle, not heat; toast and grind.", "price": 1.95, "stage": "2"},
+        {"name": "Easia dried chilli 50 g", "zh": "辣椒干", "desc": "Toasted in oil for aroma; mostly not eaten.", "price": 1.10, "stage": "2"}
+      ]
+    },
+    {
+      "id": "C", "date": "25 Nov 2026", "shop": "Chi Yip Market, Altrincham", "receipt_total": 24.40,
+      "items": [
+        {"name": "Taijade Shaoxing wine 600 ml", "zh": "台湾绍兴酒", "desc": "Larger bottle for braising.", "price": 8.95, "stage": "3, optional"},
+        {"name": "LKK Spicy Bean (Ma Po) sauce 340 g", "zh": "麻婆酱", "desc": "Ready-made mapo tofu sauce; vegan, no MSG added per label.", "price": 3.85, "stage": "3"},
+        {"name": "Master sweet bean sauce 250 g", "zh": "甜面酱", "desc": "Sweet, savoury fermented bean paste.", "price": 2.35, "stage": "3"},
+        {"name": "New South yellow rock sugar", "zh": "黄冰糖", "desc": "Slow-melting, mellow sugar for the red-braise glaze.", "price": 1.60, "stage": "3"},
+        {"name": "Lotus MSG 100 g x2", "zh": "味精", "desc": "A duplicate of Trip A; one pack is enough.", "price": 3.50, "stage": "extra"},
+        {"name": "CY glutinous rice 2 kg", "zh": "糯米", "desc": "Sticky rice; not used in any card here.", "price": 4.05, "stage": "unused"},
+        {"name": "Carrier bag", "zh": "", "desc": "", "price": 0.10, "stage": "-"}
+      ]
+    },
+    {
+      "id": "D", "date": "26 Nov 2026", "shop": "Chi Yip Market, Altrincham", "receipt_total": null,
+      "note": "Receipt not available.",
+      "items": [
+        {"name": "Chuan Lao Hui red-oil Pixian doubanjiang 500 g", "zh": "川老汇 红油郫县豆瓣", "desc": "Fermented broad bean and chilli paste, brewed 270 days; stir first, salty. Price is the shelf tag (500 g per the tag).", "price": 1.65, "stage": "3"},
+        {"name": "Dried egg noodles", "zh": "蛋面", "desc": "Dried noodle nests for chow mein.", "price": null, "stage": "3"},
+        {"name": "Star anise", "zh": "八角", "desc": "Whole spice for the red-braise.", "price": null, "stage": "3"},
+        {"name": "Cinnamon stick", "zh": "桂皮", "desc": "Whole spice for the red-braise.", "price": null, "stage": "3"},
+        {"name": "Lao Gan Ma chilli crisp", "zh": "老干妈", "desc": "Crunchy chilli in oil; optional table condiment.", "price": null, "stage": "3, optional"}
+      ]
+    }
+  ]
+}

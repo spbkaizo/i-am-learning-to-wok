@@ -29,7 +29,7 @@ def parse(s, unit):
 bad = 0
 for path in sorted(glob.glob(os.path.join(HERE, "*.py"))):
     name = os.path.basename(path)[:-3]
-    if name in ("card_common", "qa"):
+    if name in ("card_common", "qa", "shopping_list"):
         continue
     card = importlib.import_module(name).card
     print(f"== {card.slug}")
@@ -58,5 +58,53 @@ for path in sorted(glob.glob(os.path.join(HERE, "*.py"))):
     pages = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", pdf], capture_output=True, text=True).stdout).group(1))
     print(f"  pages={pages}")
     if pages > 1: print("  MORE THAN ONE PAGE"); bad += 1
+
+# ---- shopping list checks
+import json
+from decimal import Decimal
+shopping = importlib.import_module("shopping_list")
+cards = sorted(os.path.basename(p)[:-4] for p in glob.glob(os.path.join(HERE, "..", "*.pdf"))
+               if "shopping-list" not in p)
+print("== shopping-list-staged")
+if len(cards) != 9:
+    print(f"  EXPECTED 9 card PDFs, found {len(cards)}: {cards}"); bad += 1
+data = json.load(open(os.path.join(HERE, "..", "data", "purchases.json"), encoding="utf-8"))
+expected_totals = {"A": "27.70", "B": "7.65", "C": "24.40"}
+nr = []
+for trip in data["trips"]:
+    tot = sum((Decimal(str(i["price"])) for i in trip["items"] if i["price"] is not None), Decimal(0))
+    nr += [i["name"] for i in trip["items"] if i["price"] is None]
+    want = expected_totals.get(trip["id"])
+    if want is not None:
+        ok = tot == Decimal(want) and trip["receipt_total"] == float(want)
+        print(f"  trip {trip['id']}: items sum {tot} vs receipt {want} {'ok' if ok else 'MISMATCH'}")
+        bad += 0 if ok else 1
+    else:
+        print(f"  trip {trip['id']}: no receipt total (items listed sum {tot})")
+print("  n/r prices:", ", ".join(nr))
+counts = [shopping.cumulative(s["n"]) for s in shopping.STAGES]
+print("  cumulative meals:", counts)
+if counts != [3, 5, 9]:
+    print("  CUMULATIVE COUNTS WRONG"); bad += 1
+named = [slug for s in shopping.STAGES for _, slug in s["meals"]]
+for slug in named:
+    if slug not in cards:
+        print(f"  MISSING CARD PDF for {slug}"); bad += 1
+if sorted(named) != cards:
+    print("  stage meals and card PDFs differ:", set(named) ^ set(cards)); bad += 1
+spdf = os.path.join(HERE, "..", "shopping-list-staged.pdf")
+pages = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", spdf], capture_output=True, text=True).stdout).group(1))
+print(f"  pages={pages}")
+if pages != 5: print("  SHOPPING LIST MUST BE 5 PAGES"); bad += 1
+for n in range(1, pages + 1):
+    t = subprocess.run(["pdftotext", "-f", str(n), "-l", str(n), "-layout", spdf, "-"], capture_output=True, text=True).stdout
+    if n <= 3:
+        for need in (f"Stage {n}:", f"of 9 meals", "Prices are on pages 4-5", "Assumed in your kitchen"):
+            if need not in t: print(f"  page {n} missing {need!r}"); bad += 1
+    for pat in (r"TODO", r"TBD", r"XXX", r"lorem", r"\{", r"\}", r"None", r"nan\b"):
+        if re.search(pat, t, re.I if pat in ("lorem", "TBD", "TODO") else 0):
+            print(f"  page {n}: odd text matches {pat!r}"); bad += 1
+    if not re.search(r"[\u4e00-\u9fff]", t) and n in (1, 2, 3, 4, 5):
+        print(f"  page {n}: no Chinese characters extracted"); bad += 1
 print("FAIL" if bad else "OK", bad)
 sys.exit(1 if bad else 0)

@@ -46,6 +46,8 @@ ST = {
                 textColor=ACCENT, alignment=1),
     "sec": _ps("sec", fontName="Helvetica-Bold", fontSize=13, leading=15,
                textColor=ACCENT),
+    "note": _ps("note", fontName="Helvetica-Oblique", fontSize=8.5, leading=11,
+                textColor=MUTED, spaceBefore=2),
     "step": _ps("step", fontSize=9, leading=11.1, leftIndent=14, spaceAfter=2.6),
     "info": _ps("info", fontSize=9, leading=11),
     "ctitle": _ps("ctitle", fontName="Helvetica-Bold", fontSize=10.5, leading=13,

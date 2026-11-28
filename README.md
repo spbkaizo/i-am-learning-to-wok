@@ -1,26 +1,38 @@
 # I am learning to wok
 
-Printable Chinese home-cooking recipe cards. Each card is one A4 page (print one-sided), metric only, with ingredient quantities scaled for **1, 2, 3 or 4 people**.
+Printable Chinese home-cooking recipe cards. Each card is one A4 page (print one-sided), metric only, with ingredient quantities scaled for **1, 2, 3 or 4 people**. A staged shopping list tells you what to buy, in what order.
 
-Written for a blue steel wok and a cast iron pan. Pantry items are named by the brands used while testing (bought at a Chinese supermarket), but any equivalent product works.
+Written for a blue steel wok and a cast iron pan. Pantry items are named by the brands used while testing (bought at a Chinese supermarket), but any equivalent product works. No fish dishes.
+
+## Staged shopping list
+
+[shopping-list-staged.pdf](recipes/shopping-list-staged.pdf): print pages 1-3 and take one stage per supermarket trip. Each stage page is a checklist that works on its own (Chinese supermarket items with Chinese names, fresh items grouped by meal, and the meals it unlocks). Pages 4-5 are our real purchases, with prices, grouped by trip.
+
+| Stage | Name | Adds | Unlocks |
+|---|---|---|---|
+| 1 | Starter pantry | 9 items | 3 meals (3 of 9) |
+| 2 | The Sichuan kit | 4 items | 2 more meals (5 of 9) |
+| 3 | Sauces and braises | 7 items | 4 more meals (9 of 9) |
 
 ## Cards
 
-| Card | PDF |
-|---|---|
-| Chicken fried rice | [chicken-fried-rice.pdf](recipes/chicken-fried-rice.pdf) |
-| Oyster sauce beef and greens | [oyster-sauce-beef-greens.pdf](recipes/oyster-sauce-beef-greens.pdf) |
-| Salt and pepper chicken | [salt-and-pepper-chicken.pdf](recipes/salt-and-pepper-chicken.pdf) |
-| Mapo tofu | [mapo-tofu.pdf](recipes/mapo-tofu.pdf) |
-| Red-braised chicken thighs | [red-braised-chicken-thighs.pdf](recipes/red-braised-chicken-thighs.pdf) |
-| Chow mein | [chow-mein.pdf](recipes/chow-mein.pdf) |
-| Twice-cooked pork | [twice-cooked-pork.pdf](recipes/twice-cooked-pork.pdf) |
+| Stage | Card | PDF |
+|---|---|---|
+| 1 | Chicken fried rice | [chicken-fried-rice.pdf](recipes/chicken-fried-rice.pdf) |
+| 1 | Oyster sauce beef and greens | [oyster-sauce-beef-greens.pdf](recipes/oyster-sauce-beef-greens.pdf) |
+| 1 | Salt and pepper chicken | [salt-and-pepper-chicken.pdf](recipes/salt-and-pepper-chicken.pdf) |
+| 2 | Kung pao chicken | [kung-pao-chicken.pdf](recipes/kung-pao-chicken.pdf) |
+| 2 | Singapore noodles | [singapore-noodles.pdf](recipes/singapore-noodles.pdf) |
+| 3 | Mapo tofu | [mapo-tofu.pdf](recipes/mapo-tofu.pdf) |
+| 3 | Red-braised chicken thighs | [red-braised-chicken-thighs.pdf](recipes/red-braised-chicken-thighs.pdf) |
+| 3 | Chow mein | [chow-mein.pdf](recipes/chow-mein.pdf) |
+| 3 | Twice-cooked pork | [twice-cooked-pork.pdf](recipes/twice-cooked-pork.pdf) |
 
-No fish dishes.
+Beef chow fun is parked: it needs fresh ho fun.
 
 ## Printing
 
-A4, 100% scale (no "fit to page"), one-sided.
+A4, 100% scale (no "fit to page"). The cards are one-sided. The shopping list is 5 pages.
 
 ## Scaling notes
 
@@ -28,14 +40,20 @@ A4, 100% scale (no "fit to page"), one-sided.
 - A few rows are set by hand where straight maths is wrong, for example star anise, cinnamon and frying oil depth.
 - For 3 or 4 people the stir-fries are cooked in two batches so the wok stays hot.
 - Check the salt yourself. Doubanjiang, oyster sauce and soy vary a lot between brands.
+- Prices on the shopping list are what we paid in the UK in Sep-Nov 2026. They will change. "n/r" means not recorded.
+
+## Fonts
+
+Cards use Helvetica. The shopping list shows Chinese names using reportlab's built-in `STSong-Light` CID font, which is not embedded in the PDF: your PDF viewer supplies a Chinese font. If the characters show as blanks or boxes, install a Chinese font or open the PDF in another viewer.
 
 ## Rebuilding the PDFs
 
 ```sh
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-.venv/bin/python recipes/src/mapo_tofu.py      # one card
-.venv/bin/python recipes/src/qa.py             # arithmetic, placeholders, page count
+.venv/bin/python recipes/src/mapo_tofu.py          # one card
+.venv/bin/python recipes/src/shopping_list.py      # shopping list (data in recipes/data/purchases.json)
+.venv/bin/python recipes/src/qa.py                 # arithmetic, prices, placeholders, page counts
 ```
 
 Shared layout and quantity scaling live in `recipes/src/card_common.py`. Each card is one script in `recipes/src/`. QA also needs `pdftotext` and `pdfinfo` (poppler).
