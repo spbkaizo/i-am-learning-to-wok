@@ -1,0 +1,12 @@
+changelog:
+  categories:
+    - title: New cards
+      labels: [new-card]
+    - title: Recipe and quantity changes
+      labels: [correction, recipe]
+    - title: Shopping list and prices
+      labels: [shopping-list]
+    - title: CI, tooling and dependencies
+      labels: [ci, dependencies]
+    - title: Other changes
+      labels: ["*"]

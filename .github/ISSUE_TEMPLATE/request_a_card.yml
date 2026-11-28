@@ -1,0 +1,13 @@
+name: Request a card
+description: Suggest a dish for a new one-page card.
+labels: [new-card]
+body:
+  - type: input
+    id: dish
+    attributes: {label: Dish name}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this dish, and any pantry items it needs
+      description: Cards are metric, for 1 to 4 people, and avoid fish. They suit a blue steel wok or a cast iron pan.

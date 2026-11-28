@@ -1,19 +1,46 @@
+<p align="center"><img src="docs/banner.svg" alt="I am learning to wok: printable one-page Chinese home-cooking cards, metric, for 1 to 4 people" width="100%"></p>
+
+<p align="center">
+<a href="https://github.com/spbkaizo/i-am-learning-to-wok/actions/workflows/build.yml"><img src="https://github.com/spbkaizo/i-am-learning-to-wok/actions/workflows/build.yml/badge.svg" alt="Build status"></a>
+<a href="https://github.com/spbkaizo/i-am-learning-to-wok/releases/latest"><img src="https://img.shields.io/github/v/release/spbkaizo/i-am-learning-to-wok?color=9C4A1A&label=release" alt="Latest release"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/licence-CC%20BY%204.0-9C4A1A" alt="Licence: CC BY 4.0"></a>
+<img src="https://img.shields.io/badge/cards-12-9C4A1A" alt="12 cards">
+<img src="https://img.shields.io/badge/print-A4%2C%20one%20page%20each-5A5248" alt="A4, one page each">
+<img src="https://img.shields.io/badge/units-metric%20only-5A5248" alt="Metric only">
+<img src="https://img.shields.io/badge/fish-none-5A5248" alt="No fish dishes">
+<a href="https://github.com/spbkaizo/i-am-learning-to-wok/commits/main"><img src="https://img.shields.io/github/last-commit/spbkaizo/i-am-learning-to-wok?color=5A5248" alt="Last commit"></a>
+</p>
+
 # I am learning to wok
 
-Printable Chinese home-cooking recipe cards. Each card is one A4 page (print one-sided), metric only, with ingredient quantities scaled for **1, 2, 3 or 4 people**. A staged shopping list tells you what to buy, in what order.
+Printable Chinese home-cooking recipe cards. Each card is one A4 page (print one-sided), metric only, with quantities scaled for **1, 2, 3 or 4 people**. A staged shopping list tells you what to buy, in what order, and which meals each trip unlocks. Written for a blue steel wok and a cast iron pan. No fish dishes.
 
-Written for a blue steel wok and a cast iron pan. Pantry items are named by the brands used while testing (bought at a Chinese supermarket), but any equivalent product works. No fish dishes.
+**Browse the cards: [spbkaizo.github.io/i-am-learning-to-wok](https://spbkaizo.github.io/i-am-learning-to-wok/)**
+
+## Start here
+
+| I want to... | Open |
+|---|---|
+| Print everything in one go | [recipe-binder.pdf](recipes/recipe-binder.pdf) (18 pages, with bookmarks) |
+| Know what to buy first | [shopping-list-staged.pdf](recipes/shopping-list-staged.pdf), one stage per trip |
+| Cook one dish tonight | the [card table](#cards) below |
+| Convert cups to ml | [conversion-chart.pdf](recipes/conversion-chart.pdf) |
+| Get a fixed copy | the [latest release](https://github.com/spbkaizo/i-am-learning-to-wok/releases/latest) (all PDFs and a zip) |
+
+**Contents:** [Preview](#preview) | [Shopping list](#staged-shopping-list) | [Cards](#cards) | [Printing](#printing) | [FAQ](#faq) | [Rebuilding](#rebuilding-the-pdfs) | [CI and releases](#ci-and-releases) | [Licence](#licence)
 
 ## Preview
 
 Click a page to open the PDF.
 
+<!-- grid:start -->
 <table>
 <tr><td align="center" valign="top"><a href="recipes/shopping-list-staged.pdf"><img src="docs/previews/shopping-list-staged.png" width="200" alt="Shopping list"><br>Shopping list</a></td><td align="center" valign="top"><a href="recipes/conversion-chart.pdf"><img src="docs/previews/conversion-chart.png" width="200" alt="Conversion chart"><br>Conversion chart</a></td><td align="center" valign="top"><a href="recipes/chicken-fried-rice.pdf"><img src="docs/previews/chicken-fried-rice.png" width="200" alt="Chicken fried rice"><br>Chicken fried rice</a></td><td align="center" valign="top"><a href="recipes/oyster-sauce-beef-greens.pdf"><img src="docs/previews/oyster-sauce-beef-greens.png" width="200" alt="Oyster sauce beef and greens"><br>Oyster sauce beef and greens</a></td></tr>
 <tr><td align="center" valign="top"><a href="recipes/salt-and-pepper-chicken.pdf"><img src="docs/previews/salt-and-pepper-chicken.png" width="200" alt="Salt and pepper chicken"><br>Salt and pepper chicken</a></td><td align="center" valign="top"><a href="recipes/salt-and-pepper-chips.pdf"><img src="docs/previews/salt-and-pepper-chips.png" width="200" alt="Salt and pepper chips"><br>Salt and pepper chips</a></td><td align="center" valign="top"><a href="recipes/kung-pao-chicken.pdf"><img src="docs/previews/kung-pao-chicken.png" width="200" alt="Kung pao chicken"><br>Kung pao chicken</a></td><td align="center" valign="top"><a href="recipes/singapore-noodles.pdf"><img src="docs/previews/singapore-noodles.png" width="200" alt="Singapore noodles"><br>Singapore noodles</a></td></tr>
 <tr><td align="center" valign="top"><a href="recipes/mapo-tofu.pdf"><img src="docs/previews/mapo-tofu.png" width="200" alt="Mapo tofu"><br>Mapo tofu</a></td><td align="center" valign="top"><a href="recipes/red-braised-chicken-thighs.pdf"><img src="docs/previews/red-braised-chicken-thighs.png" width="200" alt="Red-braised chicken thighs"><br>Red-braised chicken thighs</a></td><td align="center" valign="top"><a href="recipes/chow-mein.pdf"><img src="docs/previews/chow-mein.png" width="200" alt="Chow mein"><br>Chow mein</a></td><td align="center" valign="top"><a href="recipes/twice-cooked-pork.pdf"><img src="docs/previews/twice-cooked-pork.png" width="200" alt="Twice-cooked pork"><br>Twice-cooked pork</a></td></tr>
-<tr><td align="center" valign="top"><a href="recipes/weeping-tiger.pdf"><img src="docs/previews/weeping-tiger.png" width="200" alt="Weeping tiger"><br>Weeping tiger</a></td><td align="center" valign="top"><a href="recipes/crispy-beef-mince.pdf"><img src="docs/previews/crispy-beef-mince.png" width="200" alt="Crispy beef mince"><br>Crispy beef mince</a></td><td align="center" valign="top"></td><td align="center" valign="top"></td></tr>
+<tr><td align="center" valign="top"><a href="recipes/weeping-tiger.pdf"><img src="docs/previews/weeping-tiger.png" width="200" alt="Weeping tiger"><br>Weeping tiger</a></td><td align="center" valign="top"><a href="recipes/crispy-beef-mince.pdf"><img src="docs/previews/crispy-beef-mince.png" width="200" alt="Crispy beef mince"><br>Crispy beef mince</a></td><td></td><td></td></tr>
 </table>
+<!-- grid:end -->
 
 ## Everything in one file
 
@@ -54,7 +81,10 @@ Beef chow fun is parked: it needs fresh ho fun.
 
 ## Printing
 
-A4, 100% scale (no "fit to page"). The cards are one-sided. The shopping list is 5 pages.
+- A4, 100% scale (no "fit to page"). The cards are one-sided; the shopping list is 5 pages.
+- Pages 1-3 of the shopping list are the stage checklists: take one per trip. Pages 4-5 are our real purchases with prices.
+- There is a 20 mm side margin, enough to hole-punch for a binder.
+- Chinese names are embedded in the PDF, so they print correctly from any viewer.
 
 ## Scaling notes
 
@@ -63,6 +93,14 @@ A4, 100% scale (no "fit to page"). The cards are one-sided. The shopping list is
 - For 3 or 4 people the stir-fries are cooked in two batches so the wok stays hot.
 - Check the salt yourself. Doubanjiang, oyster sauce and soy vary a lot between brands.
 - Prices on the shopping list are what we paid in the UK in Sep-Nov 2026. They will change. "n/r" means not recorded.
+
+## FAQ
+
+- **Why metric only?** One unit system keeps the scaling honest. The [conversion chart](recipes/conversion-chart.pdf) covers cups.
+- **Why no fish?** The cook dislikes it. Weeping tiger lists fish sauce as optional, with a light soy and MSG substitute.
+- **What do the stages mean?** Stage 1 is a cheap starter pantry; each later stage adds a few sauces and unlocks more meals. A prep card (crispy beef mince) is not a meal.
+- **Why do the brands matter?** They are what was tested and bought; any equivalent product works. Taste for salt, brands vary.
+- **What does 3 people mean?** 1.5 times the 2-person base, with a few hand-set rows where the maths does not round well.
 
 ## Fonts
 

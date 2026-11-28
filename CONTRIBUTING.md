@@ -15,3 +15,8 @@
 - The same ingredient carries the same brand tag on every card. Every Chi Yip item must be in the shopping list at or before the card's stage.
 - Card script, PDF, shopping-list stage and README row all exist and agree (name, stage, counts).
 - No local paths, email addresses or images in the repo.
+
+## Site and protection
+
+- `make previews` (CI runs it) also regenerates `docs/index.html` (the GitHub Pages site) and the README preview grid from the card files. Run `python recipes/src/pages.py` yourself if you edit cards.
+- `main` cannot be force-pushed or deleted and keeps a linear history; `v*` tags and their releases are immutable. The CI bot commits rebuilt PDFs straight to `main`, so pull before you push.

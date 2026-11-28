@@ -1,0 +1,35 @@
+name: Recipe correction
+description: A quantity, step or shopping-list entry looks wrong.
+labels: [correction]
+body:
+  - type: dropdown
+    id: card
+    attributes:
+      label: Which card?
+      options:
+        - Chicken fried rice
+        - Oyster sauce beef and greens
+        - Salt and pepper chicken
+        - Salt and pepper chips
+        - Kung pao chicken
+        - Singapore noodles
+        - Mapo tofu
+        - Red-braised chicken thighs
+        - Chow mein
+        - Twice-cooked pork
+        - Weeping tiger
+        - Crispy beef mince
+        - Shopping list
+        - Conversion chart
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what should it say?
+      description: Quote the line and the serving size (1, 2, 3 or 4 people) if it is a quantity.
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes:
+      label: Release or date of your copy
+      placeholder: v1.3.1

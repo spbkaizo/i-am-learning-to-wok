@@ -173,10 +173,24 @@ for f in tracked:
     for e in re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", t):
         if "noreply" not in e and "example" not in e: fail(f"{f}: email address {e!r}")
 for f in tracked:
-    if f.lower().endswith((".jpg", ".jpeg", ".png", ".heic")) and not re.match(r"docs/previews/[\w-]+\.png$", f):
-        fail(f"{f}: image committed (only docs/previews/*.png thumbnails are allowed)")
+    if f.lower().endswith((".jpg", ".jpeg", ".png", ".heic")) and not re.match(r"docs/(previews/[\w-]+|social-preview)\.png$", f):
+        fail(f"{f}: image committed (only docs/previews/*.png and docs/social-preview.png are allowed)")
 for slug, txt in STYLE.items():
     if re.search(r"[\w.+-]+@[\w-]+\.[\w.]+", txt): fail(f"{slug}.pdf contains an email address")
+
+# ---- 8. site, badges, community files
+print("== site and repo files")
+import pages
+if not pages.build(write=False): fail("docs/index.html or the README grid/badge is stale: run python recipes/src/pages.py")
+m = re.search(r"badge/cards-(\d+)-", readme)
+if not m or int(m.group(1)) != len(cards): fail("README cards badge does not match the number of cards")
+if "spbkaizo.github.io/i-am-learning-to-wok" not in readme: fail("README does not link the Pages site")
+import yaml
+for f in glob.glob(os.path.join(ROOT, ".github", "ISSUE_TEMPLATE", "*.yml")) + [os.path.join(ROOT, "CITATION.cff"), os.path.join(ROOT, ".github", "dependabot.yml")]:
+    try: yaml.safe_load(open(f, encoding="utf-8"))
+    except Exception as e: fail(f"{os.path.relpath(f, ROOT)}: invalid YAML ({e})")
+for f in ("SECURITY.md", "CITATION.cff", ".github/CODEOWNERS", ".github/PULL_REQUEST_TEMPLATE.md", "LICENSE", "CONTRIBUTING.md"):
+    if not os.path.exists(os.path.join(ROOT, f)): fail(f"missing {f}")
 
 print("FAIL" if bad else "OK", bad)
 sys.exit(1 if bad else 0)

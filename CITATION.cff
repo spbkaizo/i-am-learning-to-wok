@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you share or adapt these cards, please credit them as below (CC BY 4.0)."
+title: "I am learning to wok"
+type: dataset
+authors:
+  - alias: spbkaizo
+repository-code: "https://github.com/spbkaizo/i-am-learning-to-wok"
+url: "https://spbkaizo.github.io/i-am-learning-to-wok/"
+license: CC-BY-4.0
+abstract: "Printable one-page A4 Chinese home-cooking recipe cards, metric, scaled for 1, 2, 3 or 4 people, with a staged shopping list."
+keywords: [recipes, chinese-food, wok, printable]

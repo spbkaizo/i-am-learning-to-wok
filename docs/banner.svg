@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+  <title id="t">I am learning to wok</title>
+  <desc id="d">Printable one-page Chinese home-cooking recipe cards, metric, for 1 to 4 people. A wok with steam rising.</desc>
+  <rect width="1280" height="320" rx="24" fill="#F3EDE5"/>
+  <rect width="14" height="320" rx="7" fill="#9C4A1A"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#2E2A26">
+    <text x="64" y="128" font-size="84" font-weight="700" letter-spacing="-2">I am learning to <tspan fill="#9C4A1A">wok</tspan></text>
+    <text x="66" y="176" font-size="28" fill="#5A5248">One-page A4 Chinese home-cooking cards. Metric. Scaled for 1, 2, 3 or 4.</text>
+  </g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700">
+    <rect x="64" y="212" width="248" height="44" rx="22" fill="#9C4A1A"/><text x="188" y="241" text-anchor="middle" fill="#fff">1 &#183; Starter pantry</text>
+    <rect x="328" y="212" width="248" height="44" rx="22" fill="none" stroke="#9C4A1A" stroke-width="2.5"/><text x="452" y="241" text-anchor="middle" fill="#9C4A1A">2 &#183; The Sichuan kit</text>
+    <rect x="592" y="212" width="284" height="44" rx="22" fill="none" stroke="#9C4A1A" stroke-width="2.5"/><text x="734" y="241" text-anchor="middle" fill="#9C4A1A">3 &#183; Sauces and braises</text>
+  </g>
+  <g transform="translate(0 6)">
+    <g fill="none" stroke="#9C4A1A" stroke-width="7" stroke-linecap="round" opacity=".55">
+      <path d="M1010 150 q-20 -26 0 -52 t0 -52"/>
+      <path d="M1070 150 q-20 -26 0 -52 t0 -52"/>
+      <path d="M1130 150 q-20 -26 0 -52 t0 -52"/>
+    </g>
+    <path d="M920 168 H1220 Q1210 300 1070 304 Q930 300 920 168 Z" fill="#2E2A26"/>
+    <path d="M934 176 H1206" stroke="#5A5248" stroke-width="6" stroke-linecap="round"/>
+    <path d="M1219 178 L1272 150" stroke="#2E2A26" stroke-width="16" stroke-linecap="round"/>
+    <path d="M921 178 L894 168" stroke="#2E2A26" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>

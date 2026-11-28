@@ -14,6 +14,7 @@ binder: pdfs
 
 previews: binder
 	$(PY) recipes/src/previews.py
+	$(PY) recipes/src/pages.py
 
 check: binder
 	$(PY) recipes/src/qa.py
