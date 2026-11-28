@@ -14,6 +14,10 @@ Written for a blue steel wok and a cast iron pan. Pantry items are named by the 
 | 2 | The Sichuan kit | 4 items | 2 more meals (6 of 10) |
 | 3 | Sauces and braises | 7 items | 4 more meals (10 of 10) |
 
+## Conversion chart
+
+[conversion-chart.pdf](recipes/conversion-chart.pdf): one page. Cups and spoons to ml (US 240 ml and metric 250 ml cups), plus grams to ml for the pantry (soy, oils, starch, spices, rice and more). Approximate.
+
 ## Cards
 
 | Stage | Card | PDF |

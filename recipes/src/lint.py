@@ -21,7 +21,7 @@ def run(*cmd):
 
 
 # ---- load everything
-SKIP = {"card_common", "qa", "lint", "shopping_list"}
+SKIP = {"card_common", "qa", "lint", "shopping_list", "conversion_chart"}
 cards = {}
 for path in sorted(glob.glob(os.path.join(HERE, "*.py"))):
     mod = os.path.basename(path)[:-3]
@@ -31,7 +31,7 @@ shopping = importlib.import_module("shopping_list")
 
 # ---- 1. registry: script <-> pdf <-> stage list <-> README
 print("== registry")
-pdfs = {os.path.basename(p)[:-4] for p in glob.glob(os.path.join(RECIPES, "*.pdf"))} - {"shopping-list-staged"}
+pdfs = {os.path.basename(p)[:-4] for p in glob.glob(os.path.join(RECIPES, "*.pdf"))} - {"shopping-list-staged", "conversion-chart"}
 slugs = {c.slug for c in cards.values()}
 staged = {slug: s["n"] for s in shopping.STAGES for _, slug in s["meals"]}
 readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
@@ -56,6 +56,9 @@ for link in re.findall(r"\]\(((?:recipes/)[^)#]+)\)", readme):
     if not os.path.exists(os.path.join(ROOT, link)): fail(f"README link to missing file {link}")
 titles = [c.title for c in cards.values()]
 if len(set(titles)) != len(titles): fail("duplicate card titles")
+
+if "conversion-chart.pdf" not in readme: fail("README does not link conversion-chart.pdf")
+if not re.search(r"Pages:\s+1\b", run("pdfinfo", os.path.join(RECIPES, "conversion-chart.pdf"))): fail("conversion chart must be 1 page")
 
 # ---- 2. structure of every card
 print("== structure")
@@ -88,6 +91,7 @@ BANNED = [(r"\b(oz|ounces?|lbs?|pounds?|cups?|inch(es)?|fahrenheit|quarts?|pints
           (r"\b(fish|anchov\w*|shrimp paste|prawns?|salmon|cod)\b", "no fish dishes"),
           (r"\d\s?°C", None)]
 STYLE = {c.slug: run("pdftotext", "-layout", os.path.join(RECIPES, c.slug + ".pdf"), "-") for c in cards.values()}
+# conversion-chart.pdf is exempt: it exists to convert cups
 STYLE["shopping-list-staged"] = run("pdftotext", "-layout", os.path.join(RECIPES, "shopping-list-staged.pdf"), "-")
 for slug, txt in STYLE.items():
     for pat, why in BANNED:
@@ -128,7 +132,7 @@ for c in cards.values():
 
 # ---- 6. PDF template conformity
 print("== pdf template")
-for slug in list(slugs) + ["shopping-list-staged"]:
+for slug in list(slugs) + ["shopping-list-staged", "conversion-chart"]:
     p = os.path.join(RECIPES, slug + ".pdf")
     info = run("pdfinfo", p)
     if not re.search(r"Page size:\s+595\.\d+ x 841\.\d+ pts \(A4\)", info): fail(f"{slug}: not A4")
