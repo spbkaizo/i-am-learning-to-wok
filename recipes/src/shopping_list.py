@@ -6,7 +6,7 @@ from xml.sax.saxutils import escape
 
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
-from reportlab.pdfbase.cidfonts import UnicodeCIDFont
+from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (BaseDocTemplate, Flowable, Frame, PageBreak,
                                 PageTemplate, Paragraph, Spacer, Table, TableStyle)
 from reportlab.lib.pagesizes import A4
@@ -20,9 +20,9 @@ OUT = os.path.join(cc.OUT_DIR, "shopping-list-staged.pdf")
 DATA = os.path.join(cc.OUT_DIR, "data", "purchases.json")
 ASSUMED = "Assumed in your kitchen: sugar, salt, neutral oil, long-grain rice."
 
-# Chinese characters: reportlab's built-in CID font (not embedded in the PDF).
-CJK = "STSong-Light"
-pdfmetrics.registerFont(UnicodeCIDFont(CJK))
+# Chinese characters: Noto Sans SC (SIL OFL, recipes/fonts/); reportlab embeds a subset.
+CJK = "NotoSansSC"
+pdfmetrics.registerFont(TTFont(CJK, os.path.join(cc.OUT_DIR, "fonts", "NotoSansSC-Regular.ttf")))
 
 
 import re

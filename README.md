@@ -44,7 +44,7 @@ A4, 100% scale (no "fit to page"). The cards are one-sided. The shopping list is
 
 ## Fonts
 
-Cards use Helvetica. The shopping list shows Chinese names using reportlab's built-in `STSong-Light` CID font, which is not embedded in the PDF: your PDF viewer supplies a Chinese font. If the characters show as blanks or boxes, install a Chinese font or open the PDF in another viewer.
+Cards use Helvetica. The shopping list shows Chinese names in Noto Sans SC, embedded as a subset in the PDF, so they render in every viewer. Noto Sans SC is licensed under the SIL Open Font License 1.1; the font and licence are in [`recipes/fonts/`](recipes/fonts/). The bundled `.ttf` is a TrueType conversion of Google's official static OTF, because reportlab cannot embed CFF fonts.
 
 ## Rebuilding the PDFs
 
