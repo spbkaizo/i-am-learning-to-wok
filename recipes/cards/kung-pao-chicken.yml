@@ -1,0 +1,119 @@
+slug: kung-pao-chicken
+title: Kung pao chicken
+subtitle: Sweet, sour and numbing chicken with peanuts and dried chilli. Scaled for 1, 2, 3 or 4
+prep: 15 min + 15-20 min marinade
+cook: '8 min (3-4 people: about 14 min, two batches)'
+pan: Blue steel wok
+sections:
+- heading: Marinade (15-20 min)
+  rows:
+  - name: Chicken thigh, boneless, 2 cm cubes
+    base: 400
+    unit: g
+  - name: Light soy (Kimlan)
+    base: 1
+    unit: tbsp
+  - name: Shaoxing wine (Yutaka or Taijade)
+    base: 1
+    unit: tbsp
+  - name: Potato starch (CY)
+    base: 2
+    unit: tsp
+  - name: White pepper (Easia)
+    base: 0.25
+    unit: tsp
+    q3: 1/4 tsp
+- heading: Sauce (mix first)
+  rows:
+  - name: Chinkiang vinegar (H/Shun)
+    base: 2
+    unit: tbsp
+  - name: Light soy (Kimlan)
+    base: 1
+    unit: tbsp
+  - name: Dark soy (Kimlan)
+    base: 1
+    unit: tsp
+  - name: Sugar
+    base: 2
+    unit: tsp
+  - name: Shaoxing wine
+    base: 1
+    unit: tbsp
+  - name: Potato starch (CY)
+    base: 1
+    unit: tsp
+  - name: Water
+    base: 2
+    unit: tbsp
+  - name: Sesame oil (LKK)
+    base: 0.5
+    unit: tsp
+- heading: Aromatics and finishing
+  rows:
+  - name: Dried chillies (Easia), snipped, seeds shaken out
+    base:
+    - 8
+    - 10
+    unit: x
+    q1: 4-5
+    q3: 12-15
+  - name: Sichuan peppercorns (Easia)
+    base: 1
+    unit: tsp
+  - name: Garlic cloves, sliced
+    base: 3
+    unit: x
+    q1: '2'
+    q3: '4'
+  - name: Ginger, sliced thin
+    base: 15
+    unit: g
+    q3: 25 g
+  - name: 'Spring onions: whites in 2 cm pieces, greens saved'
+    base: 3
+    unit: x
+    q1: '2'
+    q3: '4'
+  - name: Roasted unsalted peanuts
+    base: 60
+    unit: g
+  - name: Neutral oil, total
+    base: 3
+    unit: tbsp
+method:
+- title: Prep
+  text: Marinate the chicken 15-20 min. Mix the sauce, re-stir before pouring. Snip the chillies and shake out the seeds. Set everything beside the stove.
+- title: Sear the chicken
+  text: 'Heat the wok until smoking, add a third of the oil and the chicken in one layer. Leave 45-60 s, then stir-fry 2-3 min until about 90% cooked. Tip out. 3 or 4 people: two batches.'
+- title: Chillies and peppercorns
+  text: Turn to medium heat, add the remaining oil, chillies and peppercorns for 15-20 s. Stop before they blacken or they turn bitter.
+- title: Aromatics
+  text: Add garlic, ginger and spring onion whites for 15-20 s.
+- title: Sauce
+  text: Turn to high, return the chicken, pour the sauce round the wok edge. Toss 30-45 s until glossy and clinging.
+- title: Finish
+  text: Off the heat, add the peanuts and spring onion greens. Toss and serve at once.
+callouts:
+- title: Wok and heat notes
+  bullets:
+  - The peppercorns numb, they are not meant to be eaten. Push them aside on the plate.
+  - The dried chillies should darken slightly in the oil, never go black. Drop the heat or lift the wok off the burner if they colour too fast.
+  - 'Blue steel care: the sauce is acidic. Rinse the wok with hot water straight after, dry over the heat, wipe with a thin film of oil.'
+shopping:
+  chi:
+  - H/Shun Chinkiang vinegar
+  - Easia dried chillies and Sichuan peppercorns
+  - Kimlan light and dark soy
+  - Yutaka or Taijade Shaoxing wine
+  - CY potato starch
+  - Easia white pepper
+  - LKK sesame oil
+  tesco:
+  - chicken thighs
+  - roasted unsalted peanuts
+  - spring onions
+  - garlic
+  - ginger
+  - sugar
+  - neutral oil

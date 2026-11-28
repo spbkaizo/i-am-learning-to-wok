@@ -1,0 +1,116 @@
+slug: singapore-noodles
+title: Singapore noodles
+subtitle: Curried rice vermicelli with chicken, egg ribbons and vegetables. Scaled for 1, 2, 3 or 4
+prep: 15 min + 10 min draining
+cook: '10 min (3-4 people: about 18 min, two batches)'
+pan: Blue steel wok
+sections:
+- heading: Noodles
+  rows:
+  - name: Wet rice vermicelli (HDL)
+    base: 300
+    unit: g
+    note: 'dried: 120 g at 2 people, soak in hot, not boiling, water 5-8 min'
+- heading: Chicken (10 min)
+  rows:
+  - name: Chicken thigh, sliced thin
+    base: 200
+    unit: g
+  - name: Light soy (Kimlan)
+    base: 1
+    unit: tsp
+  - name: Shaoxing wine (Yutaka or Taijade)
+    base: 1
+    unit: tsp
+  - name: Potato starch (CY)
+    base: 1
+    unit: tsp
+- heading: Sauce (mix first)
+  rows:
+  - name: Madras curry powder
+    base: 1
+    unit: tbsp
+  - name: Light soy (Kimlan)
+    base: 1
+    unit: tbsp
+  - name: Oyster sauce (HBOY thick)
+    base: 1
+    unit: tsp
+  - name: Shaoxing wine
+    base: 1
+    unit: tbsp
+  - name: Sugar
+    base: 0.5
+    unit: tsp
+  - name: White pepper (Easia)
+    base: 0.25
+    unit: tsp
+    q3: 1/4 tsp
+  - name: Water or stock
+    base: 60
+    unit: ml
+- heading: Stir-fry
+  rows:
+  - name: Eggs, beaten with a pinch of salt
+    base: 2
+    unit: x
+  - name: Red or green pepper, in strips
+    base: 1
+    unit: x
+  - name: Bean sprouts
+    base: 100
+    unit: g
+  - name: Spring onions, 4 cm lengths
+    base: 3
+    unit: x
+    q1: '2'
+    q3: '4'
+  - name: Garlic cloves, sliced
+    base: 2
+    unit: x
+  - name: Neutral oil, total
+    base:
+    - 3
+    - 4
+    unit: tbsp
+  - name: Sesame oil (LKK), to finish
+    base: 0.5
+    unit: tsp
+method:
+- title: Noodles
+  text: 'Wet noodles are already hydrated: rinse, loosen by hand and drain 10 min (if the pack says boil or soak, follow it). Mix the sauce.'
+- title: Egg sheet
+  text: Heat the wok on medium, add 1/2 tbsp oil, pour in the egg in a thin layer and cook 30-45 s. Slide out, roll, slice into ribbons.
+- title: Chicken
+  text: 'Turn to high until smoking, add 1 tbsp oil and the chicken in one layer. Stir-fry 1-2 min until cooked. Tip out. 3 or 4 people: two batches.'
+- title: Veg
+  text: Add 1 tbsp oil, garlic, pepper and spring onion for 45-60 s. Add the bean sprouts for the last 15 s.
+- title: Noodles and sauce
+  text: Add the noodles and pour the sauce over. Fold and toss gently 1-2 min until the noodles are evenly yellow and the sauce is absorbed.
+- title: Finish
+  text: Return the chicken and egg, toss 20 s, then add the sesame oil off the heat. Serve at once.
+callouts:
+- title: Wok and heat notes
+  bullets:
+  - 'Fold, don''t stir hard: wet vermicelli breaks and clumps if you rush it. Lift from the bottom with a spatula and chopsticks.'
+  - 'Pour the sauce over the noodles, never onto bare hot steel: curry powder scorches in seconds.'
+  - 'Blue steel care: curry sauces attack the seasoning. Rinse the wok with hot water immediately, dry over the heat, wipe with a thin film of oil.'
+shopping:
+  chi:
+  - HDL wet rice vermicelli
+  - Kimlan light soy
+  - HBOY thick oyster sauce
+  - Yutaka or Taijade Shaoxing wine
+  - CY potato starch
+  - Easia white pepper
+  - LKK sesame oil
+  - Madras curry powder (home stock)
+  tesco:
+  - chicken thighs
+  - eggs
+  - red or green pepper
+  - bean sprouts
+  - spring onions
+  - garlic
+  - sugar
+  - neutral oil

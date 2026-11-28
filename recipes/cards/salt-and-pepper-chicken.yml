@@ -1,0 +1,121 @@
+slug: salt-and-pepper-chicken
+title: Salt and pepper chicken
+subtitle: Double-fried potato-starch crust tossed with garlic and chilli. Scaled for 1, 2, 3 or 4
+prep: 20 min + 15-20 min marinade
+cook: '20 min (3-4 people: about 30 min, fry in batches)'
+pan: Deep saucepan (fry), blue steel wok (toss)
+sections:
+- heading: Marinade (15-20 min, then pat dry)
+  rows:
+  - name: Chicken thigh, boneless, bite-size
+    base: 450
+    unit: g
+  - name: Light soy (Kimlan)
+    base: 1
+    unit: tbsp
+  - name: Shaoxing wine (Yutaka or Taijade)
+    base: 1
+    unit: tbsp
+  - name: White pepper (Easia)
+    base: 0.5
+    unit: tsp
+  - name: Garlic clove, crushed
+    base: 1
+    unit: x
+    q1: '1'
+    q2: '1'
+    q3: '2'
+    q4: '2'
+  - name: Salt
+    base: 0.25
+    unit: tsp
+    q3: 1/4 tsp
+- heading: Coating and frying oil
+  rows:
+  - name: Potato starch (CY)
+    base: 120
+    unit: g
+  - name: Egg white
+    base: 1
+    unit: x
+    q1: 1/2 (15 g)
+    q2: 1 (30 g)
+    q3: 1 1/2 (45 g)
+    q4: 2 (60 g)
+  - name: Neutral oil for frying, about 2 cm deep
+    base: 500
+    unit: ml
+    q1: 400 ml
+    q2: 500 ml
+    q3: 550 ml
+    q4: 600 ml
+- heading: Seasoning and toss
+  rows:
+  - name: White pepper (Easia)
+    base: 1
+    unit: tsp
+  - name: Five spice (Easia)
+    base: 0.25
+    unit: tsp
+    q3: 1/4 tsp
+  - name: MSG (Lotus)
+    base: 0.25
+    unit: tsp
+    q3: 1/4 tsp
+  - name: Salt
+    base: 0.5
+    unit: tsp
+  - name: Garlic cloves, minced
+    base: 2
+    unit: x
+  - name: Red chillies, finely sliced
+    base:
+    - 1
+    - 2
+    unit: x
+    q1: '1'
+    q2: 1-2
+    q3: 2-3
+    q4: 2-4
+  - name: Spring onions, thin rings
+    base: 2
+    unit: x
+  - name: Neutral oil for the toss
+    base: 1
+    unit: tbsp
+method:
+- title: Coat
+  text: Marinate 15-20 min and pat dry. Coat in the egg white, then roll in the starch and press firmly. Rest on a rack 5 min.
+- title: First fry, 160 °C
+  text: Heat the oil in a deep saucepan to 160 °C (probe thermometer). Fry in small uncrowded batches 3-4 min until pale gold. Lift onto a rack.
+- title: Rest
+  text: Rest 5 min so the crust sets. For 3 or 4 people finish every first fry before starting the second.
+- title: Second fry, 190 °C
+  text: Raise the oil to 190 °C and fry again 60-90 s until deep golden. Drain on a rack, not kitchen paper.
+- title: Toss
+  text: Mix the pepper, five spice, MSG and salt. Heat the wok until smoking, add the oil, then garlic, chilli and half the spring onion for 20-30 s.
+- title: Season
+  text: Add the chicken and seasoning, toss 30-45 s. Add the rest of the spring onion. For 3 or 4 people toss in two batches. Serve at once.
+callouts:
+- title: Wok and heat notes
+  bullets:
+  - Keep the oil at temperature. Under 150 °C the crust soaks oil, over 200 °C it burns before the centre cooks. Let it recover between batches.
+  - 'Hot oil: never leave the pan, keep a lid beside it, never put water on an oil fire. Cool fully, then strain.'
+  - Toss only when the chicken is ready. The crust softens within minutes.
+  - 'Blue steel care: wipe out the wok, dry over the heat, wipe with a thin film of oil.'
+shopping:
+  chi:
+  - CY potato starch
+  - Kimlan light soy
+  - Yutaka or Taijade Shaoxing wine
+  - Easia white pepper
+  - Easia five spice
+  - Lotus MSG
+  tesco:
+  - chicken thighs
+  - eggs
+  - garlic
+  - red chillies
+  - spring onions
+  - neutral oil (about 600 ml)
+  - salt

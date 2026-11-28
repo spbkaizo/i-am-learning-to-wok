@@ -1,9 +1,10 @@
 # Adding or changing a card
 
-1. Copy a card script in `recipes/src/` (e.g. `mapo_tofu.py`). Script name = slug with underscores.
+1. Copy a data file in `recipes/cards/` (e.g. `mapo-tofu.yml`). File name = slug. Quantities are for 2 people; add `q1`..`q4` to override a computed value.
 2. Add the meal to a stage in `recipes/src/shopping_list.py` (`fresh` and `meals`) and any new pantry item to that stage's `items`.
-3. Add a row to the card table in `README.md` and update the "N of N" counts, and the counts in `recipes/src/qa.py`.
-4. Run `make check` (builds every PDF, then runs `qa.py` and `lint.py`). CI runs the same on every push.
+3. Add a row to the card table in `README.md`, a cell in the preview grid, update the "N of N" counts, and the counts in `recipes/src/qa.py`.
+4. Run `make check` (builds every PDF, the binder and thumbnails, then runs `qa.py` and `lint.py`). The README preview grid needs a cell for it, and the binder page count in `lint.py` updates itself. CI runs the same on every push.
+5. Release: push a tag like `v1.2.0`; the Release workflow builds and publishes.
 
 ## Rules the checks enforce
 

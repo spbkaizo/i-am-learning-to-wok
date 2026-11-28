@@ -1,0 +1,91 @@
+slug: twice-cooked-pork
+title: Twice-cooked pork
+subtitle: Boiled then stir-fried belly with doubanjiang, leek and green pepper. Scaled for 1, 2, 3 or 4
+prep: 10 min + 20-25 min simmer, 30 min chill
+cook: '8 min (3-4 people: about 14 min, two batches)'
+pan: Saucepan (simmer), blue steel wok (fry)
+sections:
+- heading: Simmer (cover with cold water)
+  rows:
+  - name: Pork belly, skin-off, in one piece
+    base: 300
+    unit: g
+  - name: Ginger, 3 slices
+    base: 15
+    unit: g
+  - name: Spring onions, halved
+    base: 2
+    unit: x
+- heading: Stir-fry
+  rows:
+  - name: Leek, white and pale green, sliced on the diagonal
+    base: 150
+    unit: g
+  - name: Green pepper, 2 cm pieces
+    base: 150
+    unit: g
+  - name: Garlic cloves, sliced
+    base: 2
+    unit: x
+  - name: Neutral oil
+    base: 1
+    unit: tsp
+    note: belly renders its own fat
+- heading: Paste and seasoning
+  rows:
+  - name: Chuan Lao Hui doubanjiang
+    base: 1
+    unit: tbsp
+    note: stir the jar first
+  - name: Master sweet bean sauce
+    base: 1
+    unit: tsp
+  - name: Light soy (Kimlan)
+    base: 1
+    unit: tsp
+    note: optional, taste first
+  - name: Sugar
+    base: 1
+    unit: x
+    q1: pinch
+    q2: pinch
+    q3: pinch
+    q4: 1/4 tsp
+  - name: Shaoxing wine (Yutaka or Taijade)
+    base: 2
+    unit: tsp
+method:
+- title: Simmer
+  text: Put the pork, ginger and spring onion in a pan, cover with cold water, bring to a boil, then simmer gently 20-25 min until just cooked.
+- title: Cool and slice
+  text: Lift out, cool completely, chill 30 min. Cut 3 mm slices that do not tear.
+- title: Render
+  text: 'Heat the wok on medium-high with the oil. Fry the slices in one layer 3-4 min until the edges curl and the fat turns translucent. 3 or 4 people: two batches. Push the pork aside and spoon off all but about 1 tbsp fat.'
+- title: Paste
+  text: Stir the jar of doubanjiang, then fry it in the clear space 20-30 s until the oil turns red. Add the sweet bean sauce for 10 s and toss with the pork.
+- title: Veg
+  text: Add garlic, then leek and green pepper. Stir-fry 1-2 min on high until the leek softens but the pepper keeps a bite.
+- title: Season
+  text: Add the sugar and Shaoxing, toss 20 s. Taste. Add light soy only if it needs it. Serve at once.
+callouts:
+- title: Wok and heat notes
+  bullets:
+  - The doubanjiang is very salty. Add no salt and taste before any soy.
+  - 'Use little cooking oil. The belly renders plenty and the paste adds red oil. Keep the paste moving: it scorches in seconds and goes bitter.'
+  - Slice the pork cold. Warm belly smears.
+  - 'Blue steel care: after fermented or salty sauces, rinse with hot water immediately, dry over the heat, wipe with a thin film of oil.'
+shopping:
+  chi:
+  - Chuan Lao Hui doubanjiang
+  - Master sweet bean sauce
+  - Kimlan light soy
+  - Yutaka or Taijade Shaoxing wine
+  tesco:
+  - pork belly, skin-off
+  - leek
+  - green pepper
+  - ginger
+  - spring onions
+  - garlic
+  - sugar
+  - neutral oil

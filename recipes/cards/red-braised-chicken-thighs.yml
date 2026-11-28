@@ -1,0 +1,93 @@
+slug: red-braised-chicken-thighs
+title: Red-braised chicken thighs
+subtitle: 'Hong shao ji: bone-in thighs braised in soy, wine and rock sugar. Scaled for 1, 2, 3 or 4'
+prep: 10 min
+cook: 45-50 min
+pan: Cast iron pan or lidded saucepan (not the wok)
+sections:
+- heading: Chicken
+  rows:
+  - name: Chicken thighs, bone-in, skin-on
+    base:
+    - 500
+    - 600
+    unit: g
+  - name: Neutral oil
+    base: 1
+    unit: tbsp
+- heading: Aromatics
+  rows:
+  - name: Star anise (Easia)
+    base: 2
+    unit: x
+    q1: '1'
+    q2: '2'
+    q3: '2'
+    q4: '3'
+  - name: Cinnamon stick
+    base: 1
+    unit: x
+    q1: 1/2
+    q2: '1'
+    q3: '1'
+    q4: '1'
+  - name: Ginger, sliced
+    base: 20
+    unit: g
+  - name: Garlic cloves, smashed
+    base: 4
+    unit: x
+  - name: Spring onions, 5 cm lengths
+    base: 2
+    unit: x
+- heading: Braising liquid
+  rows:
+  - name: Yellow rock sugar, crushed to pea-size
+    base:
+    - 15
+    - 20
+    unit: g
+    q3: 25-30 g
+  - name: Shaoxing wine (Yutaka or Taijade)
+    base: 3
+    unit: tbsp
+  - name: Light soy (Kimlan)
+    base: 2
+    unit: tbsp
+  - name: Dark soy (Kimlan)
+    base: 1
+    unit: tbsp
+  - name: Water, to nearly cover
+    base: 250
+    unit: ml
+    note: thighs about 3/4 submerged
+method:
+- title: Sear
+  text: 'Pat the thighs dry. Heat the oil in the cast iron pan on medium-high. Sear skin-side down 5-6 min until golden, flip 2 min. Pour off all but 1 tbsp fat. 3 or 4 people: sear in two batches.'
+- title: Aromatics and deglaze
+  text: Add ginger, garlic, spring onion, star anise and cinnamon, stir 30-60 s. Add the Shaoxing and boil 30 s, scraping up the browned bits.
+- title: 'Method A: simmer then reduce'
+  text: Add both soys, the rock sugar and water. Bring to a boil, cover, simmer on low 20-25 min, turning once. Uncover, raise to medium-high and reduce 8-10 min, spooning sauce over, until glossy and coating a spoon.
+- title: 'Method B: caramelise first'
+  text: Before the chicken goes in, heat the crushed sugar in the oil on low 3-4 min, swirling, until amber, not dark brown. Add the seared thighs and turn 1-2 min. Add the Shaoxing, soys, aromatics and boiling water (it spits, so stand back). Cover and simmer 20-25 min, then reduce uncovered as in A.
+- title: Check and rest
+  text: The thickest thigh should reach 85 °C or more and pull from the bone. Rest 5 min. Serve with rice and greens.
+callouts:
+- title: Wok and heat notes
+  bullets:
+  - Rock sugar never goes into a cold sauce, where it will not dissolve evenly. Melt it with the hot liquid, or caramelise it in oil first.
+  - Caramel goes from amber to burnt in seconds, so pull the pan off the heat at amber. Add liquid hot, never cold, or it seizes.
+  - Use the cast iron pan or a lidded saucepan. Keep the blue steel wok out of a 45 min wet braise. After it, wash the cast iron, dry over the heat and wipe with a thin film of oil.
+  - 'If the blue steel wok ever meets an acidic or curry sauce: rinse with hot water immediately, dry over the heat, wipe with oil.'
+shopping:
+  chi:
+  - yellow rock sugar
+  - Easia star anise and cinnamon stick
+  - Yutaka or Taijade Shaoxing wine
+  - Kimlan light and dark soy
+  tesco:
+  - bone-in chicken thighs, skin-on
+  - ginger
+  - garlic
+  - spring onions
+  - neutral oil

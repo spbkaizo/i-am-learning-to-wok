@@ -246,7 +246,7 @@ def footer(canv, doc):
     canv.saveState()
     canv.setFont("Helvetica", 9)
     canv.setFillColor(MUTED)
-    txt = REPO_URL + ("   |   Prices are on pages 4-5." if doc.page <= 3 else f"   |   Page {doc.page} of 5")
+    txt = "CC BY 4.0   |   " + REPO_URL + ("   |   Prices are on pages 4-5." if doc.page <= 3 else f"   |   Page {doc.page} of 5")
     canv.drawString(MARGIN_L, 9 * mm, txt)
     canv.restoreState()
 

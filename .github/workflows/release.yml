@@ -1,0 +1,44 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      RL_invariant: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install poppler and Python deps
+        run: |
+          sudo apt-get update && sudo apt-get install -y poppler-utils
+          pip install -r requirements.txt
+
+      - name: Build and check
+        run: |
+          make PY=python all
+          python recipes/src/qa.py
+          python recipes/src/lint.py
+
+      - name: Zip the PDFs
+        run: |
+          mkdir -p dist
+          zip -j "dist/recipe-cards-${GITHUB_REF_NAME}.zip" recipes/*.pdf
+
+      - name: Create the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" recipes/*.pdf "dist/recipe-cards-${GITHUB_REF_NAME}.zip" \
+            --title "$GITHUB_REF_NAME" --generate-notes --verify-tag

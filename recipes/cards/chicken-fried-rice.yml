@@ -1,0 +1,123 @@
+slug: chicken-fried-rice
+title: Chicken fried rice
+subtitle: Wok-seared thigh, cold rice, egg and peas. Scaled for 1, 2, 3 or 4
+prep: 15 min + 15-30 min marinade. Cook the rice the day before
+cook: '10 min (3-4 people: about 18 min, two batches)'
+pan: Blue steel wok
+sections:
+- heading: Rice (cook the day before)
+  rows:
+  - name: Long-grain rice, dry
+    base: 150
+    unit: g
+    note: 400 g cooked at 2
+  - name: Water, 1:1.5 rice to water by volume
+    base: 285
+    unit: ml
+    note: 150 g ~ 190 ml
+- heading: Marinade (15-30 min)
+  rows:
+  - name: Chicken thigh, boneless, 1.5 cm dice
+    base: 400
+    unit: g
+  - name: Light soy (Kimlan)
+    base: 2
+    unit: tbsp
+  - name: Shaoxing wine (Yutaka or Taijade)
+    base: 1
+    unit: tbsp
+  - name: Sesame oil (LKK)
+    base: 1
+    unit: tsp
+  - name: Garlic cloves, crushed
+    base: 2
+    unit: x
+  - name: Potato starch (CY)
+    base: 1
+    unit: tsp
+- heading: Stir-fry
+  rows:
+  - name: Cold cooked rice
+    base: 400
+    unit: g
+  - name: Eggs, beaten
+    base: 2
+    unit: x
+  - name: Spring onions, whites/greens apart
+    base: 3
+    unit: x
+    q1: '2'
+    q3: '4'
+  - name: Garlic clove, minced
+    base: 1
+    unit: x
+    q1: '1'
+    q2: '1'
+    q3: '2'
+    q4: '2'
+  - name: Frozen peas
+    base: 80
+    unit: g
+  - name: Neutral oil, total
+    base:
+    - 2
+    - 3
+    unit: tbsp
+- heading: Seasoning
+  rows:
+  - name: Light soy (Kimlan)
+    base:
+    - 1
+    - 2
+    unit: tbsp
+  - name: Dark soy (Kimlan)
+    base: 1
+    unit: tsp
+  - name: White pepper (Easia)
+    base: 0.25
+    unit: tsp
+    q3: 1/4 tsp
+  - name: MSG (Lotus)
+    base: 0.25
+    unit: tsp
+    q3: 1/4 tsp
+  - name: Sesame oil (LKK), to finish
+    base: 1
+    unit: tsp
+method:
+- title: Heat the wok
+  text: 'Break the cold rice into loose grains with wet fingers and thaw the peas. No cast iron pre-heat: dry wok on full heat until it just smokes, 1-2 min. For 3 or 4 people cook two batches of about 2 portions.'
+- title: Sear the chicken
+  text: Add 1 tbsp oil. Spread the chicken in one layer, leave 60 s, then stir-fry 3-4 min until browned and cooked through. Tip out.
+- title: Scramble the egg
+  text: Add 1/2 tbsp oil. Pour in the egg and stir 20-30 s until 80% set. Tip out with the chicken.
+- title: Aromatics and veg
+  text: Add 1/2 tbsp oil, spring onion whites and garlic for 15 s, then the peas for 30 s.
+- title: Press the rice
+  text: Add the rice and flatten it against the wok. Leave it untouched 30-45 s to dry and toast, then toss for 1 min, breaking up clumps.
+- title: Combine and season
+  text: Return chicken and egg. Pour both soys down the side of the wok, add pepper and MSG, toss 1-2 min until every grain is coloured.
+- title: Finish
+  text: Off the heat, add the sesame oil and spring onion greens. Toss 10 s and serve.
+callouts:
+- title: Wok and heat notes
+  bullets:
+  - 'Cold, dry rice is the whole dish: warm or same-day rice steams and clumps. Salt comes from the soy, so taste before adding more.'
+  - Stay on full heat. If the wok cools and the rice sweats, stop stirring for 20 s to recover. A crowded wok stews the rice.
+  - 'Blue steel care: rinse with hot water immediately (no soap), dry over the heat, wipe with a thin film of oil.'
+shopping:
+  chi:
+  - Kimlan light and dark soy
+  - Yutaka or Taijade Shaoxing wine
+  - LKK sesame oil
+  - CY potato starch
+  - Easia white pepper
+  - Lotus MSG
+  - long-grain rice
+  tesco:
+  - chicken thighs
+  - eggs
+  - spring onions
+  - garlic
+  - frozen peas
+  - neutral oil

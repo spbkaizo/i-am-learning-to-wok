@@ -21,25 +21,24 @@ def run(*cmd):
 
 
 # ---- load everything
-SKIP = {"card_common", "qa", "lint", "shopping_list", "conversion_chart"}
+import card_common
 cards = {}
-for path in sorted(glob.glob(os.path.join(HERE, "*.py"))):
-    mod = os.path.basename(path)[:-3]
-    if mod not in SKIP:
-        cards[mod] = importlib.import_module(mod).card
+for path in sorted(glob.glob(os.path.join(card_common.CARDS_DIR, "*.yml"))):
+    c = card_common.load_card(path)
+    cards[os.path.basename(path)[:-4]] = c
 shopping = importlib.import_module("shopping_list")
 
 # ---- 1. registry: script <-> pdf <-> stage list <-> README
 print("== registry")
-pdfs = {os.path.basename(p)[:-4] for p in glob.glob(os.path.join(RECIPES, "*.pdf"))} - {"shopping-list-staged", "conversion-chart"}
+pdfs = {os.path.basename(p)[:-4] for p in glob.glob(os.path.join(RECIPES, "*.pdf"))} - {"shopping-list-staged", "conversion-chart", "recipe-binder"}
 slugs = {c.slug for c in cards.values()}
 staged = {slug: s["n"] for s in shopping.STAGES for _, slug in s["meals"]}
 readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
 readme_rows = {m.group(3): (int(m.group(1)), m.group(2)) for m in
                re.finditer(r"^\| (\d) \| ([^|]+?) \| \[([\w-]+)\.pdf\]\(recipes/\3\.pdf\) \|$", readme, re.M)}
 for mod, c in cards.items():
-    if mod != c.slug.replace("-", "_"):
-        fail(f"script {mod}.py does not match slug {c.slug!r}")
+    if mod != c.slug:
+        fail(f"data file {mod}.yml does not match slug {c.slug!r}")
     if c.slug not in pdfs: fail(f"{c.slug}: no PDF built")
     if c.slug not in staged: fail(f"{c.slug}: not in any shopping-list stage")
     if c.slug not in readme_rows: fail(f"{c.slug}: no README card-table row")
@@ -47,18 +46,22 @@ for mod, c in cards.items():
         fail(f"{c.slug}: README stage {readme_rows[c.slug][0]} != shopping list stage {staged.get(c.slug)}")
     elif readme_rows[c.slug][1] != c.title:
         fail(f"{c.slug}: README name {readme_rows[c.slug][1]!r} != card title {c.title!r}")
-for extra in (pdfs - slugs): fail(f"PDF without a card script: {extra}")
+for extra in (pdfs - slugs): fail(f"PDF without a card data file: {extra}")
 n = len(cards)
 for m in re.findall(r"\((\d+) of (\d+)\)", readme):
     if int(m[1]) != n: fail(f"README says '{m[0]} of {m[1]}' but there are {n} cards")
 if f"{n} meals" not in readme and f"{n} of {n}" not in readme: fail("README stage table total is stale")
-for link in re.findall(r"\]\(((?:recipes/)[^)#]+)\)", readme):
+for link in re.findall(r"\]\(((?:recipes/)[^)#]+)\)", readme) + re.findall(r'(?:href|src)="((?:recipes|docs)/[^"]+)', readme):
     if not os.path.exists(os.path.join(ROOT, link)): fail(f"README link to missing file {link}")
 titles = [c.title for c in cards.values()]
 if len(set(titles)) != len(titles): fail("duplicate card titles")
 
 if "conversion-chart.pdf" not in readme: fail("README does not link conversion-chart.pdf")
 if not re.search(r"Pages:\s+1\b", run("pdfinfo", os.path.join(RECIPES, "conversion-chart.pdf"))): fail("conversion chart must be 1 page")
+
+if "recipe-binder.pdf" not in readme: fail("README does not link recipe-binder.pdf")
+bp = int(re.search(r"Pages:\s+(\d+)", run("pdfinfo", os.path.join(RECIPES, "recipe-binder.pdf"))).group(1))
+if bp != 6 + len(cards): fail(f"binder has {bp} pages, expected {6 + len(cards)} (5 shopping + 1 chart + cards)")
 
 # ---- 2. structure of every card
 print("== structure")
@@ -132,17 +135,23 @@ for c in cards.values():
 
 # ---- 6. PDF template conformity
 print("== pdf template")
-for slug in list(slugs) + ["shopping-list-staged", "conversion-chart"]:
+for slug in list(slugs) + ["shopping-list-staged", "conversion-chart", "recipe-binder"]:
     p = os.path.join(RECIPES, slug + ".pdf")
     info = run("pdfinfo", p)
     if not re.search(r"Page size:\s+595\.\d+ x 841\.\d+ pts \(A4\)", info): fail(f"{slug}: not A4")
     if not re.search(r"^Author:\s+Recipe cards$", info, re.M): fail(f"{slug}: PDF author must be 'Recipe cards'")
+    if "CC BY 4.0" not in run("pdftotext", p, "-") or "github.com/spbkaizo/i-am-learning-to-wok" not in run("pdftotext", p, "-"):
+        fail(f"{slug}: missing CC BY 4.0 / repo footer")
     fonts = run("pdffonts", p)
     names = {l.split()[0].split("+")[-1] for l in fonts.splitlines()[2:] if l.strip()}
     allowed = {"Helvetica", "Helvetica-Bold", "Helvetica-Oblique", "NotoSansSC-Regular"}
     if names - allowed: fail(f"{slug}: unexpected fonts {sorted(names - allowed)}")
     for l in fonts.splitlines()[2:]:
         if "NotoSansSC" in l and " yes " not in l: fail(f"{slug}: Noto font not embedded")
+
+# ---- 6b. every PDF has a preview thumbnail
+for slug in list(slugs) + ["shopping-list-staged", "conversion-chart"]:
+    if not os.path.exists(os.path.join(ROOT, "docs", "previews", slug + ".png")): fail(f"{slug}: no docs/previews thumbnail (run previews.py)")
 
 # ---- 7. privacy hygiene (generic; personal patterns are never committed)
 print("== hygiene")
@@ -154,7 +163,8 @@ for f in tracked:
     for e in re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", t):
         if "noreply" not in e and "example" not in e: fail(f"{f}: email address {e!r}")
 for f in tracked:
-    if f.lower().endswith((".jpg", ".jpeg", ".png", ".heic")): fail(f"{f}: image committed (receipt photos?)")
+    if f.lower().endswith((".jpg", ".jpeg", ".png", ".heic")) and not re.match(r"docs/previews/[\w-]+\.png$", f):
+        fail(f"{f}: image committed (only docs/previews/*.png thumbnails are allowed)")
 for slug, txt in STYLE.items():
     if re.search(r"[\w.+-]+@[\w-]+\.[\w.]+", txt): fail(f"{slug}.pdf contains an email address")
 

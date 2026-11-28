@@ -4,6 +4,20 @@ Printable Chinese home-cooking recipe cards. Each card is one A4 page (print one
 
 Written for a blue steel wok and a cast iron pan. Pantry items are named by the brands used while testing (bought at a Chinese supermarket), but any equivalent product works. No fish dishes.
 
+## Preview
+
+Click a page to open the PDF.
+
+<table>
+<tr><td align="center" valign="top"><a href="recipes/shopping-list-staged.pdf"><img src="docs/previews/shopping-list-staged.png" width="200" alt="Shopping list"><br>Shopping list</a></td><td align="center" valign="top"><a href="recipes/conversion-chart.pdf"><img src="docs/previews/conversion-chart.png" width="200" alt="Conversion chart"><br>Conversion chart</a></td><td align="center" valign="top"><a href="recipes/chicken-fried-rice.pdf"><img src="docs/previews/chicken-fried-rice.png" width="200" alt="Chicken fried rice"><br>Chicken fried rice</a></td><td align="center" valign="top"><a href="recipes/oyster-sauce-beef-greens.pdf"><img src="docs/previews/oyster-sauce-beef-greens.png" width="200" alt="Oyster sauce beef and greens"><br>Oyster sauce beef and greens</a></td></tr>
+<tr><td align="center" valign="top"><a href="recipes/salt-and-pepper-chicken.pdf"><img src="docs/previews/salt-and-pepper-chicken.png" width="200" alt="Salt and pepper chicken"><br>Salt and pepper chicken</a></td><td align="center" valign="top"><a href="recipes/salt-and-pepper-chips.pdf"><img src="docs/previews/salt-and-pepper-chips.png" width="200" alt="Salt and pepper chips"><br>Salt and pepper chips</a></td><td align="center" valign="top"><a href="recipes/kung-pao-chicken.pdf"><img src="docs/previews/kung-pao-chicken.png" width="200" alt="Kung pao chicken"><br>Kung pao chicken</a></td><td align="center" valign="top"><a href="recipes/singapore-noodles.pdf"><img src="docs/previews/singapore-noodles.png" width="200" alt="Singapore noodles"><br>Singapore noodles</a></td></tr>
+<tr><td align="center" valign="top"><a href="recipes/mapo-tofu.pdf"><img src="docs/previews/mapo-tofu.png" width="200" alt="Mapo tofu"><br>Mapo tofu</a></td><td align="center" valign="top"><a href="recipes/red-braised-chicken-thighs.pdf"><img src="docs/previews/red-braised-chicken-thighs.png" width="200" alt="Red-braised chicken thighs"><br>Red-braised chicken thighs</a></td><td align="center" valign="top"><a href="recipes/chow-mein.pdf"><img src="docs/previews/chow-mein.png" width="200" alt="Chow mein"><br>Chow mein</a></td><td align="center" valign="top"><a href="recipes/twice-cooked-pork.pdf"><img src="docs/previews/twice-cooked-pork.png" width="200" alt="Twice-cooked pork"><br>Twice-cooked pork</a></td></tr>
+</table>
+
+## Everything in one file
+
+[recipe-binder.pdf](recipes/recipe-binder.pdf): the shopping list, conversion chart and all 10 cards in stage order (16 pages, with bookmarks). Print the whole thing, or pick pages.
+
 ## Staged shopping list
 
 [shopping-list-staged.pdf](recipes/shopping-list-staged.pdf): print pages 1-3 and take one stage per supermarket trip. Each stage page is a checklist that works on its own (Chinese supermarket items with Chinese names, fresh items grouped by meal, and the meals it unlocks). Pages 4-5 are our real purchases, with prices, grouped by trip.
@@ -56,17 +70,18 @@ Cards use Helvetica. The shopping list shows Chinese names in Noto Sans SC, embe
 ```sh
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-.venv/bin/python recipes/src/mapo_tofu.py          # one card
-.venv/bin/python recipes/src/shopping_list.py      # shopping list (data in recipes/data/purchases.json)
-.venv/bin/python recipes/src/qa.py                 # arithmetic, prices, placeholders, page counts
+make check        # builds every PDF, the binder and previews, then runs qa.py and lint.py
+make pdfs         # just the PDFs
 ```
 
-Shared layout and quantity scaling live in `recipes/src/card_common.py`. Each card is one script in `recipes/src/`. QA also needs `pdftotext` and `pdfinfo` (poppler).
+Each card is a data file in [`recipes/cards/`](recipes/cards/) (YAML: ingredients for 2 people, method, callouts, shopping). `recipes/src/card_common.py` holds the layout and quantity scaling. The shopping list data is in `recipes/src/shopping_list.py` and `recipes/data/purchases.json`. Checks need `pdftotext`, `pdfinfo` and `pdftoppm` (poppler).
 
 ## Licence
 
 [CC BY 4.0](LICENSE). Share and adapt the recipes, PDFs and scripts with credit.
 
-## CI
+## CI and releases
 
-On every push to `main` that touches `recipes/src`, `recipes/data`, `recipes/fonts` or `requirements.txt`, GitHub Actions rebuilds every PDF, runs `recipes/src/qa.py`, uploads the PDFs as a `pdfs` artifact and commits any changed PDFs back. Builds are deterministic (`RL_invariant=1`). CI also runs `lint.py`, which checks that cards, stages, README and PDFs stay consistent; run the same locally with `make check`. See [CONTRIBUTING.md](CONTRIBUTING.md). Run it by hand from the Actions tab.
+On every push to `main` that touches the recipes, source, fonts or requirements, GitHub Actions builds every PDF, the binder and the previews, runs `qa.py` and `lint.py` (consistency across cards, stages, README and PDFs), uploads them as an artifact and commits any changes back. Builds are deterministic (`RL_invariant=1`).
+
+To publish a release, push a tag: `git tag v1.2.0 && git push origin v1.2.0`. The Release workflow rebuilds and checks everything, then attaches all PDFs and a zip to a new GitHub release. See [CONTRIBUTING.md](CONTRIBUTING.md).

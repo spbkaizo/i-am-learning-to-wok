@@ -212,6 +212,19 @@ def shopping_block(chi, tesco):
         Spacer(1, 2), t])
 
 
+REPO_URL = "https://github.com/spbkaizo/i-am-learning-to-wok"
+LICENCE_LINE = "CC BY 4.0"
+
+
+def page_footer(canv, doc, left=None):
+    """Attribution footer: licence and repo URL on every PDF page."""
+    canv.saveState()
+    canv.setFont("Helvetica", 8)
+    canv.setFillColor(MUTED)
+    canv.drawString(MARGIN_L, 9 * mm, left or f"{LICENCE_LINE}  |  {REPO_URL.replace('https://', '')}")
+    canv.restoreState()
+
+
 # ---------------------------------------------------------------- card
 class Card:
     def __init__(self, slug, title, subtitle, prep, cook, pan):
@@ -253,6 +266,36 @@ class Card:
                               author="Recipe cards")
         frame = Frame(MARGIN_L, MARGIN_B, FRAME_W, PAGE_H - MARGIN_T - MARGIN_B,
                       leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
-        doc.addPageTemplates([PageTemplate(id="card", frames=[frame])])
+        doc.addPageTemplates([PageTemplate(id="card", frames=[frame], onPage=page_footer)])
         doc.build(self.head + [ingredient_table(self.sections)] + self.tail)
         return path
+
+
+# ---------------------------------------------------------------- data files
+CARDS_DIR = os.path.join(OUT_DIR, "cards")
+
+
+def load_card(path):
+    """Build a Card from a recipes/cards/<slug>.yml data file."""
+    import yaml
+    with open(path, encoding="utf-8") as f:
+        d = yaml.safe_load(f)
+    c = Card(d["slug"], d["title"], d["subtitle"], d["prep"], d["cook"], d["pan"])
+    for sec in d["sections"]:
+        rows = []
+        for r in sec["rows"]:
+            base = tuple(r["base"]) if isinstance(r["base"], list) else r["base"]
+            rows.append(R(r["name"], base, r["unit"], r.get("q1"), r.get("q2"),
+                          r.get("q3"), r.get("q4"), r.get("note")))
+        c.section(sec["heading"], rows)
+    c.method([(m["title"], m["text"]) for m in d["method"]])
+    for co in d["callouts"]:
+        c.callout(co["title"], co["bullets"])
+    c.shopping(d["shopping"]["chi"], d["shopping"]["tesco"])
+    return c
+
+
+def load_all():
+    """All cards, sorted by file name."""
+    import glob
+    return [load_card(p) for p in sorted(glob.glob(os.path.join(CARDS_DIR, "*.yml")))]

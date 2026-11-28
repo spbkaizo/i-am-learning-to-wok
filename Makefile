@@ -1,10 +1,20 @@
 PY ?= .venv/bin/python
 export RL_invariant = 1
 
-.PHONY: pdfs check
-pdfs:
-	@for f in recipes/src/*.py; do case $$f in */card_common.py|*/qa.py|*/lint.py) continue;; esac; $(PY) $$f >/dev/null || exit 1; done
+.PHONY: all pdfs binder previews check
+all: pdfs binder previews
 
-check: pdfs
+pdfs:
+	$(PY) recipes/src/build_cards.py >/dev/null
+	$(PY) recipes/src/shopping_list.py >/dev/null
+	$(PY) recipes/src/conversion_chart.py >/dev/null
+
+binder: pdfs
+	$(PY) recipes/src/binder.py
+
+previews: binder
+	$(PY) recipes/src/previews.py
+
+check: all
 	$(PY) recipes/src/qa.py
 	$(PY) recipes/src/lint.py

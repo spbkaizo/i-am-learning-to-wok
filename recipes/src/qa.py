@@ -27,11 +27,8 @@ def parse(s, unit):
 
 
 bad = 0
-for path in sorted(glob.glob(os.path.join(HERE, "*.py"))):
-    name = os.path.basename(path)[:-3]
-    if name in ("card_common", "qa", "lint", "shopping_list", "conversion_chart"):
-        continue
-    card = importlib.import_module(name).card
+import card_common
+for card in card_common.load_all():
     print(f"== {card.slug}")
     for head, rows in card.sections:
         for r in rows:
@@ -64,7 +61,7 @@ import json
 from decimal import Decimal
 shopping = importlib.import_module("shopping_list")
 cards = sorted(os.path.basename(p)[:-4] for p in glob.glob(os.path.join(HERE, "..", "*.pdf"))
-               if "shopping-list" not in p and "conversion-chart" not in p)
+               if "shopping-list" not in p and "conversion-chart" not in p and "recipe-binder" not in p)
 print("== shopping-list-staged")
 if len(cards) != 10:
     print(f"  EXPECTED 10 card PDFs, found {len(cards)}: {cards}"); bad += 1

@@ -1,0 +1,113 @@
+slug: oyster-sauce-beef-greens
+title: Oyster sauce beef and greens
+subtitle: Sliced beef and crisp greens in a glossy sauce. Scaled for 1, 2, 3 or 4
+prep: 20 min + 15-20 min marinade
+cook: '10 min (3-4 people: about 16 min, beef in batches)'
+pan: Blue steel wok
+sections:
+- heading: Beef marinade (15-20 min)
+  rows:
+  - name: Sirloin, rump or flank, 3 mm slices against the grain
+    base: 350
+    unit: g
+  - name: Light soy (Kimlan)
+    base: 1
+    unit: tbsp
+  - name: Shaoxing wine (Yutaka or Taijade)
+    base: 1
+    unit: tbsp
+  - name: Potato starch (CY)
+    base: 1
+    unit: tsp
+  - name: Sesame oil (LKK)
+    base: 0.5
+    unit: tsp
+  - name: Water
+    base: 1
+    unit: tbsp
+- heading: Sauce (re-stir before using)
+  rows:
+  - name: Oyster sauce (HBOY thick)
+    base: 2
+    unit: tbsp
+  - name: Light soy (Kimlan)
+    base: 1
+    unit: tbsp
+  - name: Dark soy (Kimlan)
+    base: 0.5
+    unit: tsp
+  - name: Shaoxing wine
+    base: 1
+    unit: tbsp
+  - name: White pepper (Easia)
+    base: 0.25
+    unit: tsp
+    q3: 1/4 tsp
+  - name: Sugar
+    base: 0.5
+    unit: tsp
+  - name: Water or stock
+    base: 3
+    unit: tbsp
+  - name: Potato starch (CY)
+    base: 1
+    unit: tsp
+- heading: Greens, aromatics and oil
+  rows:
+  - name: Pak choi, broccoli or tenderstem
+    base:
+    - 200
+    - 250
+    unit: g
+    note: bite-size
+  - name: Garlic cloves, sliced
+    base: 2
+    unit: x
+  - name: Ginger, sliced thin
+    base: 15
+    unit: g
+    q3: 25 g
+    note: a thumb
+  - name: Spring onions, 4 cm lengths
+    base: 2
+    unit: x
+  - name: Neutral oil, total
+    base:
+    - 2
+    - 3
+    unit: tbsp
+method:
+- title: Prep
+  text: Mix the beef with its marinade, starch last, and leave 15-20 min. Mix the sauce. For 3 or 4 people sear the beef in two batches of up to 350 g.
+- title: Blanch hard greens
+  text: 'Broccoli or tenderstem only: boil 30-45 s, drain, shake dry. Pak choi goes in raw.'
+- title: Sear the beef
+  text: Heat the wok until smoking, add 1 tbsp oil and a batch of beef in one layer. Sear 30-45 s per side, tip out while still pink. Wipe the wok and repeat.
+- title: Aromatics
+  text: Add 1 tbsp oil, then garlic, ginger and spring onion for 20-30 s, no browning.
+- title: Greens
+  text: Add the greens and stir-fry 1-2 min on full heat. Add a splash of water if the wok is dry.
+- title: Return and sauce
+  text: Return the beef with its juices. Re-stir the sauce and pour it round the wok edge. Toss 30-60 s until glossy. Serve with rice.
+callouts:
+- title: Wok and heat notes
+  bullets:
+  - Slice the beef while part-frozen (30 min in the freezer). Sear in batches, because crowded beef stews and goes grey. Keep the wok smoking between batches.
+  - Sauce goes in last. Its sugar and starch scorch on a dry wok. Oyster sauce is salty, so add no salt and taste before extra soy.
+  - 'Blue steel care: rinse with hot water immediately, dry over the heat, wipe with a thin film of oil.'
+shopping:
+  chi:
+  - HBOY thick oyster sauce
+  - Kimlan light and dark soy
+  - Yutaka or Taijade Shaoxing wine
+  - LKK sesame oil
+  - CY potato starch
+  - Easia white pepper
+  tesco:
+  - beef sirloin, rump or flank
+  - pak choi, broccoli or tenderstem
+  - garlic
+  - ginger
+  - spring onions
+  - sugar
+  - neutral oil

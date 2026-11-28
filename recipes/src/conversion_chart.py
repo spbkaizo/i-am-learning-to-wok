@@ -9,7 +9,7 @@ from reportlab.platypus import (BaseDocTemplate, Frame, PageTemplate, Paragraph,
                                 Spacer, Table, TableStyle)
 
 from card_common import (FRAME_W, MARGIN_B, MARGIN_L, MARGIN_R, MARGIN_T, OUT_DIR,
-                         PAGE_H, RULE, ST, callout_box, rule)
+                         PAGE_H, RULE, ST, callout_box, page_footer, rule)
 
 US_CUP, METRIC_CUP = 240, 250
 
@@ -85,7 +85,7 @@ def build():
                           title="Conversion chart", author="Recipe cards")
     frame = Frame(MARGIN_L, MARGIN_B, FRAME_W, PAGE_H - MARGIN_T - MARGIN_B,
                   leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
-    doc.addPageTemplates([PageTemplate(id="chart", frames=[frame])])
+    doc.addPageTemplates([PageTemplate(id="chart", frames=[frame], onPage=page_footer)])
     doc.build(story)
     return path
 
