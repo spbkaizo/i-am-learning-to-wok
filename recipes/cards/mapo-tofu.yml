@@ -5,12 +5,12 @@ prep: 10 min
 cook: '15 min (3-4 people: 20 min)'
 pan: Blue steel wok
 sections:
-- heading: Base (3 tbsp per 2 people is a start)
+- heading: Base
   rows:
   - name: LKK Spicy Bean Ma Po sauce
-    base: 3
+    base: 4
     unit: tbsp
-    note: see jar guide
+    note: stir the jar first
   - name: Silken tofu (Yutaka 308 g carton; ambient, keeps in the cupboard)
     base: 1
     unit: x
@@ -24,8 +24,14 @@ sections:
     unit: g
     note: raw weight
   - name: Water or stock
-    base: 150
-    unit: ml
+    base:
+    - 3
+    - 4
+    unit: tbsp
+    q1: 2 tbsp
+    q2: 3-4 tbsp
+    q3: 5 tbsp
+    q4: 6 tbsp
 - heading: Aromatics and extras
   rows:
   - name: Garlic cloves, minced
@@ -47,17 +53,14 @@ sections:
   - name: Spring onions, thin rings
     base: 2
     unit: x
-- heading: Thickener and seasoning
+- heading: Optional thickener and seasoning
   rows:
-  - name: Potato starch (CY)
-    base: 2
-    unit: tsp
-  - name: Cold water, for the slurry
-    base: 2
-    unit: tbsp
-  - name: Light soy (Kimlan), only if needed
+  - name: Potato starch (CY), optional
     base: 1
     unit: tsp
+  - name: Cold water, for the slurry (optional)
+    base: 1
+    unit: tbsp
   - name: MSG (Lotus), only if flat
     base: 0.25
     unit: tsp
@@ -74,16 +77,16 @@ method:
 - title: Sauce and tofu
   text: Add the Ma Po sauce and water, simmer 1 min. Slide in the tofu and simmer on medium-low 4-5 min. In the sauce, push the tofu with the back of the spatula instead of stirring.
 - title: Thicken
-  text: Mix starch and cold water. Stir in three additions, 20 s apart, until the sauce clings.
+  text: Optional, if the sauce is thin. Mix the starch and cold water and stir in three additions, 20 s apart, until the sauce clings.
 - title: Taste and finish
-  text: Taste. Add light soy only if it needs salt, and a pinch of MSG if flat. Stir in half the spring onion. Plate, then scatter ground Sichuan pepper and the rest of the onion.
+  text: Taste; add a pinch of MSG only if flat. No soy. Stir in half the spring onion. Plate, then scatter ground Sichuan pepper and the rest of the onion.
 callouts:
 - title: Meat-free
   bullets:
   - 100 g finely chopped shiitake or chestnut mushrooms per 2 people, fried until browned and dry. The LKK Ma Po sauce is already vegan.
 - title: Wok and heat notes
   bullets:
-  - 'The sauce is pre-seasoned, and doubanjiang is salty: taste before adding soy. Sichuan pepper goes in at the end or it turns bitter.'
+  - 'No added soy: the sauce is already 7.9 g salt per 100 g, and doubanjiang is salty too. Sichuan pepper goes in at the end or it turns bitter.'
   - 'Blue steel care: salty, fermented sauces attack the seasoning. Rinse with hot water, dry over the heat, wipe with a thin film of oil.'
 shopping:
   chi:
@@ -91,7 +94,6 @@ shopping:
   - Chuan Lao Hui doubanjiang (optional)
   - Easia Sichuan peppercorns
   - CY potato starch
-  - Kimlan light soy
   - Lotus MSG
   tesco:
   - silken tofu (Yutaka 308 g carton)
