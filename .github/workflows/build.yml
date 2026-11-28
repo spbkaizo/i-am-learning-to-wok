@@ -23,7 +23,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      REPORTLAB_INVARIANT: "1"   # fixed PDF timestamps/IDs: identical input, identical bytes
+      RL_invariant: "1"   # fixed PDF timestamps/IDs: identical input, identical bytes
     steps:
       - uses: actions/checkout@v4
 
