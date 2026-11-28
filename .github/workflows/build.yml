@@ -49,6 +49,10 @@ jobs:
       - name: Lint (consistency across cards, README, shopping list)
         run: python recipes/src/lint.py
 
+      - name: PRs must include rebuilt PDFs
+        if: github.event_name == 'pull_request'
+        run: git diff --exit-code --stat -- 'recipes/*.pdf' || { echo "Run make check and commit the rebuilt PDFs"; exit 1; }
+
       - name: Upload PDFs
         uses: actions/upload-artifact@v4
         with:
@@ -64,8 +68,13 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add recipes/*.pdf docs/previews/*.png
-            git commit -m "Rebuild PDFs and previews [skip ci]"
-            git push
+            git commit -m "Rebuild PDFs and previews"
+            # no [skip ci]: it would also suppress a tag pushed on this commit.
+            # No loop risk: the paths filter ignores PDFs and previews.
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              sleep $((i * 5))
+            done
           else
             echo "PDFs unchanged"
           fi

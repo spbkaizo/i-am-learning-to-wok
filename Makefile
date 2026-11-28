@@ -15,6 +15,6 @@ binder: pdfs
 previews: binder
 	$(PY) recipes/src/previews.py
 
-check: all
+check: binder
 	$(PY) recipes/src/qa.py
 	$(PY) recipes/src/lint.py

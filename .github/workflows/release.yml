@@ -48,5 +48,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$TAG" recipes/*.pdf "dist/recipe-cards-${TAG}.zip" \
-            --title "$TAG" --generate-notes --verify-tag
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" recipes/*.pdf "dist/recipe-cards-${TAG}.zip" --clobber
+          else
+            gh release create "$TAG" recipes/*.pdf "dist/recipe-cards-${TAG}.zip" \
+              --title "$TAG" --generate-notes --verify-tag
+          fi

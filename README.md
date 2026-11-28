@@ -72,7 +72,7 @@ Cards use Helvetica. The shopping list shows Chinese names in Noto Sans SC, embe
 ```sh
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-make check        # builds every PDF, the binder and previews, then runs qa.py and lint.py
+make check        # builds every PDF and the binder, then runs qa.py and lint.py
 make pdfs         # just the PDFs
 ```
 
