@@ -83,8 +83,7 @@ STAGES = [
              ("Pixian doubanjiang", "郫县豆瓣", "Look for 郫县 on the label; not the same as the Ma Po jar. Oil sits on top: stir first. Salty. We use Chuan Lao Hui red-oil.", False),
              ("Sweet bean sauce", "甜面酱", "Dark, sweet, thick paste. Refrigerate after opening. We use Master.", False),
              ("Yellow rock sugar", "黄冰糖", "Amber lumps, crush before using. We use New South.", False),
-             ("Star anise and cinnamon stick", "八角, 桂皮", "Whole spices in small packets.", False),
-             ("Dried egg noodles", "蛋面", "Dried yellow noodle nests. Check the pack's boil time.", False),
+             ("Star anise and cassia bark or a cinnamon stick", "八角, 桂皮", "Look for rough, thick curled bark; often sold as cassia. We use FUDCO star anise.", False),
              ("Lao Gan Ma chilli crisp", "老干妈", "Crunchy chilli in oil. Table condiment.", True),
          ],
          extra_optional=("Larger bottle of Shaoxing wine", "绍兴酒", "For braising; handy if you cook the red-braise often.", True),
@@ -92,7 +91,7 @@ STAGES = [
          fresh=[("Mapo tofu", ["tofu (soft or firm)", "minced pork or beef"]),
                 ("Red-braised chicken thighs", ["bone-in chicken thighs", "ginger"]),
                 ("Twice-cooked pork", ["pork belly", "leek", "green pepper"]),
-                ("Chow mein", ["chicken or beef", "bean sprouts", "spring onion"])],
+                ("Chow mein", ["chicken or beef", "bean sprouts", "spring onion", "fine egg noodles (dried)"])],
          meals=[("Mapo tofu", "mapo-tofu"),
                 ("Red-braised chicken thighs", "red-braised-chicken-thighs"),
                 ("Chow mein", "chow-mein"),
@@ -200,15 +199,15 @@ def money(v):
 
 
 def trip_table(trip):
-    hdr = f"Trip {trip['id']}: {trip['date']}, {trip['shop']}"
+    hdr = trip.get("title") or f"Trip {trip['id']}: {trip['date']}, {trip['shop']}"
     total = (f"receipt total {money(trip['receipt_total'])}" if trip["receipt_total"] is not None
-             else trip.get("note", "receipt not available").rstrip("."))
-    data = [[Paragraph(f"{escape(hdr)} — {escape(total)}", ST["sec"]), "", "", ""],
+             else trip.get("note", "").rstrip("."))
+    data = [[Paragraph(f"{escape(hdr)}" + (f" — {escape(total)}" if total else ""), ST["sec"]), "", "", ""],
             [Paragraph(h, ST["hdr"]) for h in
              ("Item", "What it is and what we use it for", "Price", "Stage")]]
     for it in trip["items"]:
         item = f"<b>{escape(it['name'])}</b>" + (f"<br/>{zh(it['zh'])}" if it["zh"] else "")
-        data.append([Paragraph(item, ST["cell"]), Paragraph(escape(it["desc"]), ST["cell"]),
+        data.append([Paragraph(item, ST["cell"]), Paragraph(rich(it["desc"]), ST["cell"]),
                      Paragraph(money(it["price"]), ST["cell"]), Paragraph(escape(it["stage"]), ST["cell"])])
     t = Table(data, colWidths=[62 * mm, 66 * mm, 18 * mm, 24 * mm], repeatRows=2)
     t.setStyle(TableStyle([
@@ -235,10 +234,9 @@ def purchase_pages(data):
     story += [Paragraph("What we bought, continued", ST["title"]),
               Paragraph("Stage column: the shopping stage the item belongs to", ST["subtitle"]),
               cc.rule(), Spacer(1, 4)]
-    for tid in "CD":
+    for tid in "CDE":
         story += [trip_table(trips[tid]), Spacer(1, 14)]
-    story.append(Paragraph("n/r = price not recorded. Trip D has no receipt; the doubanjiang price is "
-                           "the shelf tag.", ST["note"]))
+    story.append(Paragraph("n/r = not recorded. The late-Nov items have no receipt.", ST["note"]))
     return story
 
 

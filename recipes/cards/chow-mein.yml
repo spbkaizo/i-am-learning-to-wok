@@ -7,7 +7,7 @@ pan: Blue steel wok
 sections:
 - heading: Noodles
   rows:
-  - name: Dried egg noodles
+  - name: Fine egg noodles, dried
     base: 200
     unit: g
     note: 100 g per person
@@ -96,7 +96,6 @@ callouts:
   - 'Blue steel care: soy and oyster sauce are salty. Rinse with hot water immediately, dry over the heat, wipe with a thin film of oil.'
 shopping:
   chi:
-  - dried egg noodles
   - Kimlan light and dark soy
   - HBOY thick oyster sauce
   - LKK sesame oil
@@ -104,6 +103,7 @@ shopping:
   - CY potato starch
   - Easia white pepper
   tesco:
+  - fine egg noodles (dried)
   - chicken thighs or beef
   - bean sprouts
   - spring onions

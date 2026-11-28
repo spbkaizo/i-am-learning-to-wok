@@ -30,21 +30,25 @@
         {"name": "Taijade Shaoxing wine 600 ml", "zh": "台湾绍兴酒", "desc": "Larger bottle for braising.", "price": 8.95, "stage": "3, optional"},
         {"name": "LKK Spicy Bean (Ma Po) sauce 340 g", "zh": "麻婆酱", "desc": "Ready-made mapo tofu sauce; vegan, no MSG added per label.", "price": 3.85, "stage": "3"},
         {"name": "Master sweet bean sauce 250 g", "zh": "甜面酱", "desc": "Sweet, savoury fermented bean paste.", "price": 2.35, "stage": "3"},
-        {"name": "New South yellow rock sugar", "zh": "黄冰糖", "desc": "Slow-melting, mellow sugar for the red-braise glaze.", "price": 1.60, "stage": "3"},
+        {"name": "New South yellow rock sugar 400 g box", "zh": "黄冰糖", "desc": "Slow-melting, mellow sugar for the red-braise glaze.", "price": 1.60, "stage": "3"},
         {"name": "Lotus MSG 100 g x2", "zh": "味精", "desc": "A duplicate of Trip A; one pack is enough.", "price": 3.50, "stage": "extra"},
         {"name": "CY glutinous rice 2 kg", "zh": "糯米", "desc": "Sticky rice; not used in any card here.", "price": 4.05, "stage": "unused"},
         {"name": "Carrier bag", "zh": "", "desc": "", "price": 0.10, "stage": "-"}
       ]
     },
     {
-      "id": "D", "date": "26 Nov 2026", "shop": "Chi Yip Market, Altrincham", "receipt_total": null,
-      "note": "Receipt not available.",
+      "id": "D", "date": "26 Nov 2026", "shop": "Chi Yip Market, Altrincham", "receipt_total": 4.55,
       "items": [
-        {"name": "Chuan Lao Hui red-oil Pixian doubanjiang 500 g", "zh": "川老汇 红油郫县豆瓣", "desc": "Fermented broad bean and chilli paste, brewed 270 days; stir first, salty. Price is the shelf tag (500 g per the tag).", "price": 1.65, "stage": "3"},
-        {"name": "Dried egg noodles", "zh": "蛋面", "desc": "Dried noodle nests for chow mein.", "price": null, "stage": "3"},
-        {"name": "Star anise", "zh": "八角", "desc": "Whole spice for the red-braise.", "price": null, "stage": "3"},
-        {"name": "Cinnamon stick", "zh": "桂皮", "desc": "Whole spice for the red-braise.", "price": null, "stage": "3"},
-        {"name": "Lao Gan Ma chilli crisp", "zh": "老干妈", "desc": "Crunchy chilli in oil; optional table condiment.", "price": null, "stage": "3, optional"}
+        {"name": "Chuan Lao Hui red-oil Pixian doubanjiang 500 g", "zh": "川老汇 红油郫县豆瓣", "desc": "Fermented broad bean and chilli paste, brewed 270 days, no additives (零添加). Stir first; salty.", "price": 1.65, "stage": "3"},
+        {"name": "Lao Gan Ma crispy chilli in oil 210 g", "zh": "老干妈 香辣脆油辣椒", "desc": "Chilli crisp: crunchy fried chilli, garlic and soybean in oil. A spoonful on noodles, rice or eggs.", "price": 2.80, "stage": "3, optional"},
+        {"name": "Carrier bag", "zh": "", "desc": "", "price": 0.10, "stage": "-"}
+      ]
+    },
+    {
+      "id": "E", "title": "Also bought, late Nov 2026 (no receipt)", "date": "late Nov 2026", "shop": "", "receipt_total": null,
+      "items": [
+        {"name": "Fine egg noodles", "zh": "蛋面", "desc": "Sainsbury's own brand. Ordinary supermarket fine egg noodles work for chow mein.", "price": null, "stage": "3"},
+        {"name": "Star anise 50 g, FUDCO", "zh": "八角", "desc": "Whole spice for the red-braise. Shop not recorded.", "price": null, "stage": "3"}
       ]
     }
   ]

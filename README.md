@@ -26,7 +26,7 @@ Click a page to open the PDF.
 |---|---|---|---|
 | 1 | Starter pantry | 9 items | 4 meals (4 of 10) |
 | 2 | The Sichuan kit | 4 items | 2 more meals (6 of 10) |
-| 3 | Sauces and braises | 7 items | 4 more meals (10 of 10) |
+| 3 | Sauces and braises | 6 items | 4 more meals (10 of 10) |
 
 ## Conversion chart
 
@@ -56,7 +56,7 @@ A4, 100% scale (no "fit to page"). The cards are one-sided. The shopping list is
 ## Scaling notes
 
 - Base recipes serve 2. Columns are x0.5, x1, x1.5 and x2, rounded to sensible kitchen measures (g, ml, tbsp, tsp, pinch).
-- A few rows are set by hand where straight maths is wrong, for example star anise, cinnamon and frying oil depth.
+- A few rows are set by hand where straight maths is wrong, for example star anise, cassia and frying oil depth.
 - For 3 or 4 people the stir-fries are cooked in two batches so the wok stays hot.
 - Check the salt yourself. Doubanjiang, oyster sauce and soy vary a lot between brands.
 - Prices on the shopping list are what we paid in the UK in Sep-Nov 2026. They will change. "n/r" means not recorded.

@@ -24,10 +24,10 @@ sections:
     q2: '2'
     q3: '2'
     q4: '3'
-  - name: Cinnamon stick
+  - name: Cassia bark (~5 cm piece) or cinnamon stick
     base: 1
     unit: x
-    q1: 1/2
+    q1: '1'
     q2: '1'
     q3: '1'
     q4: '1'
@@ -65,7 +65,7 @@ method:
 - title: Sear
   text: 'Pat the thighs dry. Heat the oil in the cast iron pan on medium-high. Sear skin-side down 5-6 min until golden, flip 2 min. Pour off all but 1 tbsp fat. 3 or 4 people: sear in two batches.'
 - title: Aromatics and deglaze
-  text: Add ginger, garlic, spring onion, star anise and cinnamon, stir 30-60 s. Add the Shaoxing and boil 30 s, scraping up the browned bits.
+  text: Add ginger, garlic, spring onion, star anise and cassia (or cinnamon), stir 30-60 s. Add the Shaoxing and boil 30 s, scraping up the browned bits.
 - title: 'Method A: simmer then reduce'
   text: Add both soys, the rock sugar and water. Bring to a boil, cover, simmer on low 20-25 min, turning once. Uncover, raise to medium-high and reduce 8-10 min, spooning sauce over, until glossy and coating a spoon.
 - title: 'Method B: caramelise first'
@@ -82,7 +82,7 @@ callouts:
 shopping:
   chi:
   - yellow rock sugar
-  - Easia star anise and cinnamon stick
+  - Easia star anise and cassia bark (or a cinnamon stick)
   - Yutaka or Taijade Shaoxing wine
   - Kimlan light and dark soy
   tesco:

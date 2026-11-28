@@ -66,7 +66,7 @@ print("== shopping-list-staged")
 if len(cards) != 10:
     print(f"  EXPECTED 10 card PDFs, found {len(cards)}: {cards}"); bad += 1
 data = json.load(open(os.path.join(HERE, "..", "data", "purchases.json"), encoding="utf-8"))
-expected_totals = {"A": "27.70", "B": "7.65", "C": "24.40"}
+expected_totals = {"A": "27.70", "B": "7.65", "C": "24.40", "D": "4.55"}
 nr = []
 for trip in data["trips"]:
     tot = sum((Decimal(str(i["price"])) for i in trip["items"] if i["price"] is not None), Decimal(0))
@@ -79,6 +79,10 @@ for trip in data["trips"]:
     else:
         print(f"  trip {trip['id']}: no receipt total (items listed sum {tot})")
 print("  n/r prices:", ", ".join(nr))
+if sorted(nr) != ["Fine egg noodles", "Star anise 50 g, FUDCO"]:
+    print("  N/R LIST WRONG"); bad += 1
+if any(re.search(r"cinnamon|cassia", i["name"], re.I) for t in data["trips"] for i in t["items"]):
+    print("  cinnamon/cassia must not be in purchases"); bad += 1
 counts = [shopping.cumulative(s["n"]) for s in shopping.STAGES]
 print("  cumulative meals:", counts)
 if counts != [4, 6, 10]:
@@ -101,6 +105,9 @@ for n in range(1, pages + 1):
     for pat in (r"TODO", r"TBD", r"XXX", r"lorem", r"\{", r"\}", r"None", r"nan\b"):
         if re.search(pat, t, re.I if pat in ("lorem", "TBD", "TODO") else 0):
             print(f"  page {n}: odd text matches {pat!r}"); bad += 1
+    if n == 5:
+        for need in ("Also bought, late Nov 2026 (no receipt)", "4.55"):
+            if need not in t: print(f"  page 5 missing {need!r}"); bad += 1
     if not re.search(r"[\u4e00-\u9fff]", t) and n in (1, 2, 3, 4, 5):
         print(f"  page {n}: no Chinese characters extracted"); bad += 1
 print("FAIL" if bad else "OK", bad)
