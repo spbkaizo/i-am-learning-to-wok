@@ -61,3 +61,7 @@ Shared layout and quantity scaling live in `recipes/src/card_common.py`. Each ca
 ## Licence
 
 [CC BY 4.0](LICENSE). Share and adapt the recipes, PDFs and scripts with credit.
+
+## CI
+
+On every push to `main` that touches `recipes/src`, `recipes/data`, `recipes/fonts` or `requirements.txt`, GitHub Actions rebuilds every PDF, runs `recipes/src/qa.py`, uploads the PDFs as a `pdfs` artifact and commits any changed PDFs back. Builds are deterministic (`RL_invariant=1`). Run it by hand from the Actions tab.
