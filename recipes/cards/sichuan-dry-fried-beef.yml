@@ -1,0 +1,119 @@
+slug: sichuan-dry-fried-beef
+title: Sichuan dry-fried beef
+subtitle: Chewy, crisp-edged beef strips with celery, carrot, doubanjiang, dried chilli and numbing pepper. Scaled for 1, 2, 3 or 4
+prep: 20 min + 15 min marinade
+cook: '15 min (3-4 people: about 25 min, beef in two batches)'
+pan: Blue steel wok
+sections:
+- heading: Beef and marinade (15 min)
+  rows:
+  - name: Flank, skirt or rump steak, 3 mm x 5 cm strips against the grain
+    base: 300
+    unit: g
+  - name: Light soy (Kimlan)
+    base: 1
+    unit: tbsp
+  - name: Shaoxing wine (Yutaka or Taijade)
+    base: 1
+    unit: tbsp
+  - name: Ginger, 2 thin slices
+    base: 2
+    unit: x
+    q1: '1'
+    q3: '3'
+    q4: '4'
+- heading: Aromatics and veg
+  rows:
+  - name: Celery stalks, matchsticks 5 cm long
+    base: 2
+    unit: x
+  - name: Carrot, matchsticks 5 cm long
+    base: 0.5
+    unit: x
+    q1: 1/4
+    q2: 1/2
+    q3: 3/4
+    q4: '1'
+  - name: Garlic cloves, minced
+    base: 2
+    unit: x
+  - name: Ginger, minced
+    base: 10
+    unit: g
+    q3: 15 g
+  - name: Spring onions, thin rings
+    base: 2
+    unit: x
+- heading: Spice and sauce
+  rows:
+  - name: Dried chillies (Easia), snipped, seeds shaken out
+    base:
+    - 8
+    - 10
+    unit: x
+    q1: 4-5
+    q3: 12-15
+  - name: Sichuan peppercorns (Easia), toasted and ground
+    base: 1
+    unit: tsp
+  - name: Pixian doubanjiang, chopped fine
+    base: 1
+    unit: tbsp
+  - name: Sugar
+    base: 0.5
+    unit: tsp
+    q1: pinch
+    q3: 1/2 tsp
+  - name: Light soy (Kimlan), to finish
+    base: 1
+    unit: tsp
+  - name: Shaoxing wine, to finish
+    base: 1
+    unit: tbsp
+  - name: Sesame oil (LKK), off the heat
+    base: 0.5
+    unit: tsp
+    q3: 1/2 tsp
+- heading: Oil
+  rows:
+  - name: Neutral oil, total
+    base: 4
+    unit: tbsp
+method:
+- title: Marinate
+  text: Firm the steak in the freezer 30 min, then slice 3 mm thin against the grain, 5 cm long. Mix with the soy, Shaoxing and ginger slices and leave 15 min. Pat the strips dry, wet beef will steam instead of browning.
+- title: Prep
+  text: Toast the peppercorns in a dry pan on low 1-2 min, then grind coarse. Snip the chillies and shake out the seeds. Cut the celery and carrot into 5 cm matchsticks. Set everything beside the stove.
+- title: Dry-fry the beef
+  text: Heat the wok on medium-high with half the oil. Add the beef in one layer, leave 1 min, then stir and press for 6-8 min until the liquid has gone, the strips shrink and the edges brown and crisp. 3 or 4 people, two batches. Push aside or tip out.
+- title: Paste and chilli
+  text: Add the remaining oil, turn to medium and fry the doubanjiang 20-30 s until the oil turns red. Add the dried chillies for 15 s, then garlic, ginger and spring onion whites for 15 s. Keep it moving, the paste scorches in seconds.
+- title: Veg
+  text: Add the carrot and celery, turn to high and stir-fry 1-2 min. The celery should lose its raw edge but keep a bite.
+- title: Season and finish
+  text: Return the beef. Add the sugar, soy and Shaoxing, toss 30 s until the pan is dry and the beef is glossy. Off the heat, add the sesame oil, ground Sichuan pepper and the spring onion greens. Toss and serve at once.
+callouts:
+- title: What dry-fried means
+  bullets:
+  - The beef cooks until its liquid has gone. It ends up chewy and concentrated with browned edges, not tender and saucy. This is correct.
+- title: Wok and heat notes
+  bullets:
+  - Ground Sichuan pepper goes in at the end, or it turns bitter. Doubanjiang is salty, so taste before extra soy.
+  - Dried chillies should darken slightly in the oil, never go black. Lift the wok off the heat if they colour too fast.
+  - 'Blue steel care: salty, fermented sauces attack the seasoning. Rinse with hot water immediately, dry over the heat, wipe with a thin film of oil.'
+shopping:
+  chi:
+  - Kimlan light soy
+  - Yutaka or Taijade Shaoxing wine
+  - Easia dried chillies and Sichuan peppercorns
+  - Chuan Lao Hui red-oil Pixian doubanjiang
+  - LKK sesame oil
+  tesco:
+  - flank, skirt or rump steak
+  - celery
+  - carrot
+  - garlic
+  - ginger
+  - spring onions
+  - sugar
+  - neutral oil

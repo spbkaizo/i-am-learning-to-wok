@@ -80,10 +80,10 @@ STAGES = [
     dict(n=3, name="Sauces and braises",
          items=[
              ("Ma Po sauce, ready-made", "麻婆酱", "Jar of mapo tofu sauce. We use LKK Spicy Bean, 340 g.", False),
-             ("Pixian doubanjiang", "郫县豆瓣", "Look for 郫县. Stir first; salty. We use Chuan Lao Hui.", False),
+             ("Pixian doubanjiang", "郫县豆瓣", "Stir first; salty. We use Chuan Lao Hui.", False),
              ("Sweet bean sauce", "甜面酱", "Dark, sweet, thick paste. Refrigerate after opening. We use Master.", False),
              ("Yellow rock sugar", "黄冰糖", "Amber lumps, crush before using. We use New South.", False),
-             ("Star anise, cassia or cinnamon stick", "八角, 桂皮", "Curled bark is cassia. We use FUDCO star anise.", False),
+             ("Star anise, cassia or cinnamon stick", "八角, 桂皮", "Curled bark is cassia. We use FUDCO.", False),
              ("Glutinous rice", "糯米", "Sticky rice, also toasted for rice powder. We use CY, 2 kg.", False),
              ("Fish sauce", "鱼露", "Light soy plus a pinch of MSG works instead.", True),
              ("Lao Gan Ma chilli crisp", "老干妈", "Crunchy chilli in oil. Table condiment.", True),
@@ -95,13 +95,15 @@ STAGES = [
                 ("Twice-cooked pork", ["pork belly", "leek", "green pepper"]),
                 ("Chow mein", ["chicken or beef", "bean sprouts", "spring onion", "fine egg noodles (dried)"]),
                 ("Weeping tiger", ["sirloin or rump steak", "limes", "shallot", "coriander"]),
-                ("Crispy chilli beef", ["rump or sirloin steak", "sweet chilli sauce", "eggs", "red pepper and carrot"])],
+                ("Crispy chilli beef", ["rump or sirloin steak", "sweet chilli sauce", "eggs", "red pepper and carrot"]),
+                ("Sichuan dry-fried beef", ["flank or skirt steak", "celery"])],
          meals=[("Mapo tofu", "mapo-tofu"),
                 ("Red-braised chicken thighs", "red-braised-chicken-thighs"),
                 ("Chow mein", "chow-mein"),
                 ("Twice-cooked pork", "twice-cooked-pork"),
                 ("Weeping tiger", "weeping-tiger"),
-                ("Crispy chilli beef", "crispy-chilli-beef")],
+                ("Crispy chilli beef", "crispy-chilli-beef"),
+                ("Sichuan dry-fried beef", "sichuan-dry-fried-beef")],
          prep=[("Crispy beef mince", "crispy-beef-mince")],
          next=("Next", "Fresh ho fun (河粉), chilled; buy it the day you cook. For beef chow fun: parked, no card yet.")),
 ]
@@ -131,8 +133,8 @@ def check_table(lines):
     t = Table(rows, colWidths=[8 * mm, FRAME_W - 8 * mm])
     t.setStyle(TableStyle([
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
-        ("TOPPADDING", (0, 0), (-1, -1), 2),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 2),
+        ("TOPPADDING", (0, 0), (-1, -1), 1.2),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 1.2),
         ("LEFTPADDING", (0, 0), (-1, -1), 2),
         ("LINEBELOW", (0, 0), (-1, -1), 0.4, RULE),
     ]))
@@ -182,8 +184,19 @@ def stage_page(s):
     cum = cumulative(s["n"])
     story.append(Paragraph(f"You can now cook ({cum} of {TOTAL_MEALS} meals)", ST["h"]))
     prev = cum - n_meals
-    for m, _ in s["meals"]:
-        story.append(Paragraph(escape(m), BIG, bulletText="•", ))
+    if n_meals > 5:   # two columns keep a long meal list on the page
+        names = [Paragraph(escape(m), BIG, bulletText="•") for m, _ in s["meals"]]
+        half = (len(names) + 1) // 2
+        rows = [[names[i], names[i + half] if i + half < len(names) else ""] for i in range(half)]
+        mt = Table(rows, colWidths=[FRAME_W / 2, FRAME_W / 2])
+        mt.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"),
+                                ("LEFTPADDING", (0, 0), (-1, -1), 0),
+                                ("TOPPADDING", (0, 0), (-1, -1), 0),
+                                ("BOTTOMPADDING", (0, 0), (-1, -1), 0)]))
+        story.append(mt)
+    else:
+        for m, _ in s["meals"]:
+            story.append(Paragraph(escape(m), BIG, bulletText="•", ))
     if prev:
         story.append(Paragraph(f"Plus the {prev} meals from the earlier stages.", ST["note"]))
     if s.get("prep"):
@@ -196,9 +209,9 @@ def stage_page(s):
                     colWidths=[FRAME_W])
         box.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), CALLOUT),
                                  ("LEFTPADDING", (0, 0), (-1, -1), 10),
-                                 ("TOPPADDING", (0, 0), (-1, -1), 3),
-                                 ("BOTTOMPADDING", (0, 0), (-1, -1), 3)]))
-        story += [Spacer(1, 3), box]
+                                 ("TOPPADDING", (0, 0), (-1, -1), 1),
+                                 ("BOTTOMPADDING", (0, 0), (-1, -1), 1)]))
+        story += [Spacer(1, 2), box]
     story += [Spacer(1, 3), Paragraph(ASSUMED, ST["note"])]
     return story
 
