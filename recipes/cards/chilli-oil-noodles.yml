@@ -1,0 +1,95 @@
+slug: chilli-oil-noodles
+title: Chilli oil noodles
+subtitle: Egg noodles under sizzling oil, dried chilli, Sichuan pepper and black vinegar. Scaled for 1, 2, 3 or 4
+prep: 10 min
+cook: 10 min
+pan: Saucepan (noodles), small pan (hot oil)
+sections:
+- heading: Noodles
+  rows:
+  - name: Fine egg noodles, dried
+    base: 200
+    unit: g
+    note: 100 g per person
+  - name: Eggs, fried (optional)
+    base: 2
+    unit: x
+- heading: Chilli base (in a heatproof bowl)
+  rows:
+  - name: Dried chillies (Easia), snipped, seeds shaken out, crushed to flakes
+    base: 6
+    unit: x
+  - name: Sichuan peppercorns (Easia), toasted and ground
+    base: 1
+    unit: tsp
+  - name: Garlic cloves, minced
+    base: 3
+    unit: x
+    q1: '2'
+    q2: '3'
+    q3: '4'
+    q4: '6'
+  - name: Spring onions, thin rings, whites and greens kept apart
+    base: 2
+    unit: x
+  - name: Salt
+    base: 0.25
+    unit: tsp
+    q1: pinch
+    q3: 1/4 tsp
+- heading: Hot oil and dressing
+  rows:
+  - name: Neutral oil
+    base: 4
+    unit: tbsp
+  - name: Light soy (Kimlan)
+    base: 2
+    unit: tbsp
+  - name: Chinkiang vinegar (H/Shun)
+    base: 1
+    unit: tbsp
+  - name: Sugar
+    base: 0.5
+    unit: tsp
+    q1: pinch
+    q3: 1/2 tsp
+  - name: Sesame oil (LKK)
+    base: 1
+    unit: tsp
+  - name: Noodle cooking water
+    base: 2
+    unit: tbsp
+method:
+- title: Prep the bowl
+  text: Toast the peppercorns in a dry pan on low 1-2 min until fragrant, then grind coarse. Put the chillies, peppercorns, garlic, spring onion whites and salt in a heatproof bowl. Mix the soy, vinegar, sugar and sesame oil in a small bowl.
+- title: Cook the noodles
+  text: Boil in plenty of water for the time on the pack. Scoop out 2 tbsp of the water, drain the noodles and shake them dry.
+- title: Heat the oil
+  text: Heat the oil in a small pan on medium until a pinch of chilli flake sizzles at once and a wooden chopstick bubbles, about 180 °C. Do not let it smoke.
+- title: Pour
+  text: Pour the hot oil over the chilli base. It will sizzle hard. Stir at once, and leave it 10 s so the garlic cooks and the chilli blooms without burning.
+- title: Dress and toss
+  text: Add the dressing and noodle water, then the noodles. Toss until every strand is red and glossy. Top with the spring onion greens and a fried egg if you like. Serve at once.
+callouts:
+- title: Hot oil notes
+  bullets:
+  - Hot oil spits on contact. Use a deep, heatproof bowl, keep your face back, and pour slowly away from you.
+  - 'Hot oil: never leave the pan, keep a lid beside it, never put water on an oil fire. Cool fully before moving it.'
+  - Oil that smokes burns the chilli and turns it bitter. If it smokes, take it off the heat for 20 s first.
+- title: Taste and adjust
+  bullets:
+  - 'Salt comes from the soy. Taste a strand before adding more soy: it should be hot, sour, savoury and a little sweet, in that order.'
+  - 'Blue steel care: the wok is not used here. If you borrow it for the egg, rinse with hot water, dry over the heat and wipe with a thin film of oil.'
+shopping:
+  chi:
+  - Easia dried chillies and Sichuan peppercorns
+  - Kimlan light soy
+  - H/Shun Chinkiang vinegar
+  - LKK sesame oil
+  tesco:
+  - fine egg noodles (dried)
+  - eggs
+  - garlic
+  - spring onions
+  - sugar
+  - neutral oil

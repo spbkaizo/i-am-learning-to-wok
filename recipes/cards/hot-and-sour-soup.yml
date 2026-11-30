@@ -1,0 +1,103 @@
+slug: hot-and-sour-soup
+title: Hot and sour soup
+subtitle: Silken tofu, mushroom and egg ribbons in a peppery, tangy soup. Scaled for 1, 2, 3 or 4
+prep: 10 min
+cook: '15 min (3-4 people: 20 min)'
+pan: Saucepan
+sections:
+- heading: Soup
+  rows:
+  - name: Chicken or vegetable stock
+    base: 600
+    unit: ml
+  - name: Silken tofu (Yutaka 308 g carton; ambient, keeps in the cupboard), 1.5 cm cubes
+    base: 1
+    unit: x
+    q1: 1/2 carton
+    q2: 1 carton
+    q3: 1 1/2 cartons
+    q4: 2 cartons
+  - name: Mushrooms (chestnut or shiitake), sliced
+    base: 100
+    unit: g
+  - name: Ginger, cut into thin shreds
+    base: 10
+    unit: g
+    q3: 15 g
+  - name: Spring onions, thin rings
+    base: 2
+    unit: x
+- heading: Seasoning
+  rows:
+  - name: Light soy (Kimlan)
+    base: 1
+    unit: tbsp
+  - name: Dark soy (Kimlan)
+    base: 1
+    unit: tsp
+  - name: Sugar
+    base: 0.5
+    unit: tsp
+    q1: pinch
+    q3: 1/2 tsp
+  - name: White pepper (Easia)
+    base: 1
+    unit: tsp
+  - name: Chinkiang vinegar (H/Shun)
+    base: 2
+    unit: tbsp
+  - name: Sesame oil (LKK)
+    base: 1
+    unit: tsp
+- heading: Thickener and egg
+  rows:
+  - name: Potato starch (CY)
+    base: 12
+    unit: g
+  - name: Cold water, to mix with the starch
+    base: 45
+    unit: ml
+  - name: Egg, beaten
+    base: 1
+    unit: x
+    q1: 1/2 (25 g)
+    q2: 1 (50 g)
+    q3: 1 1/2 (75 g)
+    q4: 2 (100 g)
+method:
+- title: Prep
+  text: Mix the starch and cold water in a small bowl. Beat the egg. Mix the vinegar, sesame oil and white pepper in a small bowl and keep it by the stove.
+- title: Simmer the base
+  text: Bring the stock to a simmer with the ginger and mushrooms and cook 4-5 min until the mushrooms soften.
+- title: Season
+  text: Stir in the light soy, dark soy and sugar. Slide in the tofu and simmer gently 2 min, without stirring hard or it breaks.
+- title: Thicken
+  text: Re-stir the starch water and pour it in a steady stream while you stir gently. Simmer 30 s until the soup turns glossy and just coats the spoon.
+- title: Egg ribbons
+  text: Turn the heat to low. Pour the egg in a thin stream from a height, drawing a slow circle. Leave it 20 s to set, then stir once, gently.
+- title: Sour and finish
+  text: Off the heat, stir in the vinegar mix and the spring onion. Taste for heat from the pepper and sourness from the vinegar. Serve at once.
+callouts:
+- title: Hot, then sour
+  bullets:
+  - Add the vinegar off the heat. Boiled vinegar goes flat and loses its sharpness.
+  - White pepper gives the heat in this soup, not chilli. Add more a pinch at a time. The stock and soy bring the salt, so taste before adding any.
+  - The soup thickens as it cools. If it is too thick, loosen it with a splash of hot stock.
+- title: Wok and pan notes
+  bullets:
+  - 'Blue steel care: the wok is not used here. Vinegar and a long simmer do not suit it, so use a saucepan. If the wok ever meets vinegar, rinse with hot water, dry over the heat and wipe with a thin film of oil.'
+shopping:
+  chi:
+  - Kimlan light and dark soy
+  - H/Shun Chinkiang vinegar
+  - Easia white pepper
+  - CY potato starch
+  - LKK sesame oil
+  tesco:
+  - silken tofu (Yutaka 308 g carton)
+  - chicken or vegetable stock
+  - mushrooms
+  - eggs
+  - ginger
+  - spring onions
+  - sugar
