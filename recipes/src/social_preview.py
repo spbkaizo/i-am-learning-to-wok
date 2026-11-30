@@ -23,7 +23,7 @@ def main():
     d.text((72, 376), "home-cooking cards. Metric.", font=font(36), fill=MUTED)
     d.text((72, 422), "For 1, 2, 3 or 4 people.", font=font(36), fill=MUTED)
     x = 72
-    for label in ("14 cards", "A4", "CC BY 4.0"):
+    for label in ("15 cards", "A4", "CC BY 4.0"):
         w = int(d.textlength(label, font=font(26))) + 40
         d.rounded_rectangle([x, 520, x + w, 574], radius=27, outline=ACCENT, width=3)
         d.text((x + 20, 530), label, font=font(26), fill=ACCENT)
