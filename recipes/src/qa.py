@@ -62,7 +62,7 @@ import json
 from decimal import Decimal
 shopping = importlib.import_module("shopping_list")
 cards = sorted(os.path.basename(p)[:-4] for p in glob.glob(os.path.join(HERE, "..", "*.pdf"))
-               if "shopping-list" not in p and "conversion-chart" not in p and "recipe-binder" not in p)
+               if "shopping-list" not in p and "conversion-chart" not in p and "recipe-binder" not in p and "title-page" not in p)
 print("== shopping-list-staged")
 if len(cards) != 15:
     print(f"  EXPECTED 15 card (14 meals + 1 prep card) PDFs, found {len(cards)}: {cards}"); bad += 1

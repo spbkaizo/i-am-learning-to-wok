@@ -30,7 +30,7 @@ shopping = importlib.import_module("shopping_list")
 
 # ---- 1. registry: script <-> pdf <-> stage list <-> README
 print("== registry")
-pdfs = {os.path.basename(p)[:-4] for p in glob.glob(os.path.join(RECIPES, "*.pdf"))} - {"shopping-list-staged", "conversion-chart", "recipe-binder"}
+pdfs = {os.path.basename(p)[:-4] for p in glob.glob(os.path.join(RECIPES, "*.pdf"))} - {"shopping-list-staged", "conversion-chart", "recipe-binder", "title-page"}
 slugs = {c.slug for c in cards.values()}
 staged = {slug: s["n"] for s in shopping.STAGES for _, slug in s["meals"]}
 prep_cards = {slug: s["n"] for s in shopping.STAGES for _, slug in s.get("prep", [])}
@@ -67,7 +67,7 @@ if not re.search(r"Pages:\s+1\b", run("pdfinfo", os.path.join(RECIPES, "conversi
 if "recipe-binder.pdf" not in readme: fail("README does not link recipe-binder.pdf")
 bp = int(re.search(r"Pages:\s+(\d+)", run("pdfinfo", os.path.join(RECIPES, "recipe-binder.pdf"))).group(1))
 card_pages = sum(int(re.search(r"Pages:\s+(\d+)", run("pdfinfo", os.path.join(RECIPES, c + ".pdf"))).group(1)) for c in cards)
-if bp != 6 + card_pages: fail(f"binder has {bp} pages, expected {6 + card_pages} (5 shopping + 1 chart + {card_pages} card pages)")
+if bp != 7 + card_pages: fail(f"binder has {bp} pages, expected {7 + card_pages} (1 title + 5 shopping + 1 chart + {card_pages} card pages)")
 
 # ---- 2. structure of every card
 print("== structure")
@@ -143,7 +143,7 @@ for c in cards.values():
 
 # ---- 6. PDF template conformity
 print("== pdf template")
-for slug in list(slugs) + ["shopping-list-staged", "conversion-chart", "recipe-binder"]:
+for slug in list(slugs) + ["shopping-list-staged", "conversion-chart", "recipe-binder", "title-page"]:
     p = os.path.join(RECIPES, slug + ".pdf")
     info = run("pdfinfo", p)
     if not re.search(r"Page size:\s+595\.\d+ x 841\.\d+ pts \(A4\)", info): fail(f"{slug}: not A4")

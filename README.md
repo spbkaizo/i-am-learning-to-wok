@@ -21,7 +21,7 @@ Printable Chinese home-cooking recipe cards. Each card is one or two A4 pages (p
 
 | I want to... | Open |
 |---|---|
-| Print everything in one go | [recipe-binder.pdf](recipes/recipe-binder.pdf) (23 pages, with bookmarks) |
+| Print everything in one go | [recipe-binder.pdf](recipes/recipe-binder.pdf) (24 pages, with bookmarks) |
 | Know what to buy first | [shopping-list-staged.pdf](recipes/shopping-list-staged.pdf), one stage per trip |
 | Cook one dish tonight | the [card table](#cards) below |
 | Convert cups to ml | [conversion-chart.pdf](recipes/conversion-chart.pdf) |
@@ -45,7 +45,7 @@ Click a page to open the PDF.
 
 ## Everything in one file
 
-[recipe-binder.pdf](recipes/recipe-binder.pdf): the shopping list, conversion chart and all 15 cards in stage order (23 pages, with bookmarks). Print the whole thing, or pick pages.
+[recipe-binder.pdf](recipes/recipe-binder.pdf): a title page with contents, the shopping list, conversion chart and all 15 cards in stage order (24 pages, with bookmarks). Print the whole thing, or pick pages.
 
 ## Staged shopping list
 
