@@ -8,7 +8,7 @@
 
 ## Rules the checks enforce
 
-- One A4 page per card and for the conversion chart (the only file allowed to mention cups), shopping list exactly 5 pages, Helvetica only (Noto Sans SC embedded for Chinese).
+- One or two A4 pages per card (one page unless the recipe needs more), one page for the conversion chart (the only file allowed to mention cups), shopping list exactly 5 pages, Helvetica only (Noto Sans SC embedded for Chinese).
 - 1/2/3/4 person columns; quantities within tolerance of the 2-person base (hand overrides are listed, not errors).
 - Metric only: g, ml, tsp, tbsp, `160 °C`. No imperial units, no fish.
 - Every card: 2+ ingredient sections, 3+ method steps, a callout with a blue steel care note, a Chi Yip and a Tesco list, subtitle ending "Scaled for 1, 2, 3 or 4".

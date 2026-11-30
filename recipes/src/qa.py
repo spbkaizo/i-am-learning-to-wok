@@ -55,7 +55,7 @@ for card in card_common.load_all():
             print(f"  PLACEHOLDER/odd text matches {pat!r}"); bad += 1
     pages = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", pdf], capture_output=True, text=True).stdout).group(1))
     print(f"  pages={pages}")
-    if pages > 1: print("  MORE THAN ONE PAGE"); bad += 1
+    if pages > 2: print("  MORE THAN TWO PAGES"); bad += 1
 
 # ---- shopping list checks
 import json
@@ -64,8 +64,8 @@ shopping = importlib.import_module("shopping_list")
 cards = sorted(os.path.basename(p)[:-4] for p in glob.glob(os.path.join(HERE, "..", "*.pdf"))
                if "shopping-list" not in p and "conversion-chart" not in p and "recipe-binder" not in p)
 print("== shopping-list-staged")
-if len(cards) != 12:
-    print(f"  EXPECTED 12 card (11 meals + 1 prep card) PDFs, found {len(cards)}: {cards}"); bad += 1
+if len(cards) != 13:
+    print(f"  EXPECTED 13 card (12 meals + 1 prep card) PDFs, found {len(cards)}: {cards}"); bad += 1
 data = json.load(open(os.path.join(HERE, "..", "data", "purchases.json"), encoding="utf-8"))
 expected_totals = {"A": "27.70", "B": "7.65", "C": "24.40", "D": "4.55"}
 nr = []
@@ -86,7 +86,7 @@ if any(re.search(r"cinnamon|cassia", i["name"], re.I) for t in data["trips"] for
     print("  cinnamon/cassia must not be in purchases"); bad += 1
 counts = [shopping.cumulative(s["n"]) for s in shopping.STAGES]
 print("  cumulative meals:", counts)
-if counts != [4, 6, 11]:
+if counts != [4, 6, 12]:
     print("  CUMULATIVE COUNTS WRONG"); bad += 1
 named = [slug for s in shopping.STAGES for _, slug in s["meals"]]
 for slug in named:
@@ -102,7 +102,7 @@ if pages != 5: print("  SHOPPING LIST MUST BE 5 PAGES"); bad += 1
 for n in range(1, pages + 1):
     t = subprocess.run(["pdftotext", "-f", str(n), "-l", str(n), "-layout", spdf, "-"], capture_output=True, text=True).stdout
     if n <= 3:
-        for need in (f"Stage {n}:", f"of 11 meals", "Prices are on pages 4-5", "Assumed in your kitchen"):
+        for need in (f"Stage {n}:", f"of 12 meals", "Prices are on pages 4-5", "Assumed in your kitchen"):
             if need not in t: print(f"  page {n} missing {need!r}"); bad += 1
     for pat in (r"TODO", r"TBD", r"XXX", r"lorem", r"\{", r"\}", r"None", r"nan\b"):
         if re.search(pat, t, re.I if pat in ("lorem", "TBD", "TODO") else 0):

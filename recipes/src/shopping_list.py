@@ -80,26 +80,28 @@ STAGES = [
     dict(n=3, name="Sauces and braises",
          items=[
              ("Ma Po sauce, ready-made", "麻婆酱", "Jar of mapo tofu sauce. We use LKK Spicy Bean, 340 g.", False),
-             ("Pixian doubanjiang", "郫县豆瓣", "Look for 郫县 on the label; not the same as the Ma Po jar. Oil sits on top: stir first. Salty. We use Chuan Lao Hui red-oil.", False),
+             ("Pixian doubanjiang", "郫县豆瓣", "Look for 郫县. Stir first; salty. We use Chuan Lao Hui.", False),
              ("Sweet bean sauce", "甜面酱", "Dark, sweet, thick paste. Refrigerate after opening. We use Master.", False),
              ("Yellow rock sugar", "黄冰糖", "Amber lumps, crush before using. We use New South.", False),
-             ("Star anise and cassia bark or a cinnamon stick", "八角, 桂皮", "Look for rough, thick curled bark; often sold as cassia. We use FUDCO star anise.", False),
+             ("Star anise, cassia or cinnamon stick", "八角, 桂皮", "Curled bark is cassia. We use FUDCO star anise.", False),
              ("Glutinous rice", "糯米", "Sticky rice, also toasted for rice powder. We use CY, 2 kg.", False),
              ("Fish sauce", "鱼露", "Light soy plus a pinch of MSG works instead.", True),
              ("Lao Gan Ma chilli crisp", "老干妈", "Crunchy chilli in oil. Table condiment.", True),
          ],
-         extra_optional=("Larger bottle of Shaoxing wine", "绍兴酒", "For braising; handy if you cook the red-braise often.", True),
+         extra_optional=("Larger bottle of Shaoxing wine", "绍兴酒", "For braising; handy for the red-braise.", True),
          home=[],
          fresh=[("Mapo tofu", ["silken tofu (Yutaka 308 g carton)", "beef steak mince 15% fat"]),
                 ("Red-braised chicken thighs", ["bone-in chicken thighs", "ginger"]),
                 ("Twice-cooked pork", ["pork belly", "leek", "green pepper"]),
                 ("Chow mein", ["chicken or beef", "bean sprouts", "spring onion", "fine egg noodles (dried)"]),
-                ("Weeping tiger", ["sirloin or rump steak", "limes", "shallot", "coriander"])],
+                ("Weeping tiger", ["sirloin or rump steak", "limes", "shallot", "coriander"]),
+                ("Crispy chilli beef", ["rump or sirloin steak", "sweet chilli sauce", "eggs", "red pepper and carrot"])],
          meals=[("Mapo tofu", "mapo-tofu"),
                 ("Red-braised chicken thighs", "red-braised-chicken-thighs"),
                 ("Chow mein", "chow-mein"),
                 ("Twice-cooked pork", "twice-cooked-pork"),
-                ("Weeping tiger", "weeping-tiger")],
+                ("Weeping tiger", "weeping-tiger"),
+                ("Crispy chilli beef", "crispy-chilli-beef")],
          prep=[("Crispy beef mince", "crispy-beef-mince")],
          next=("Next", "Fresh ho fun (河粉), chilled; buy it the day you cook. For beef chow fun: parked, no card yet.")),
 ]
@@ -129,8 +131,8 @@ def check_table(lines):
     t = Table(rows, colWidths=[8 * mm, FRAME_W - 8 * mm])
     t.setStyle(TableStyle([
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
-        ("TOPPADDING", (0, 0), (-1, -1), 3.5),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 3.5),
+        ("TOPPADDING", (0, 0), (-1, -1), 2),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 2),
         ("LEFTPADDING", (0, 0), (-1, -1), 2),
         ("LINEBELOW", (0, 0), (-1, -1), 0.4, RULE),
     ]))
@@ -144,7 +146,7 @@ def fresh_table(groups):
         r = len(data)
         data.append([Paragraph(f'<font color="#9C4A1A"><b>{escape(meal)}</b></font>', BIG), "", "", ""])
         cmds += [("SPAN", (0, r), (-1, r)), ("TEXTCOLOR", (0, r), (-1, r), ACCENT),
-                 ("TOPPADDING", (0, r), (-1, r), 5)]
+                 ("TOPPADDING", (0, r), (-1, r), 2)]
         for i in range(0, len(items), 2):
             pair = items[i:i + 2]
             row = []
@@ -196,8 +198,8 @@ def stage_page(s):
                                  ("LEFTPADDING", (0, 0), (-1, -1), 10),
                                  ("TOPPADDING", (0, 0), (-1, -1), 3),
                                  ("BOTTOMPADDING", (0, 0), (-1, -1), 3)]))
-        story += [Spacer(1, 6), box]
-    story += [Spacer(1, 6), Paragraph(ASSUMED, ST["note"])]
+        story += [Spacer(1, 3), box]
+    story += [Spacer(1, 3), Paragraph(ASSUMED, ST["note"])]
     return story
 
 

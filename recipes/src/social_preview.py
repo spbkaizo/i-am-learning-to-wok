@@ -19,11 +19,11 @@ def main():
     d.rectangle([0, 0, 18, 640], fill=ACCENT)
     d.text((70, 90), "I am learning", font=font(92), fill=DARK)
     d.text((70, 196), "to wok", font=font(92), fill=ACCENT)
-    d.text((72, 330), "Printable one-page Chinese", font=font(36), fill=MUTED)
+    d.text((72, 330), "Printable Chinese", font=font(36), fill=MUTED)
     d.text((72, 376), "home-cooking cards. Metric.", font=font(36), fill=MUTED)
     d.text((72, 422), "For 1, 2, 3 or 4 people.", font=font(36), fill=MUTED)
     x = 72
-    for label in ("12 cards", "A4", "CC BY 4.0"):
+    for label in ("13 cards", "A4", "CC BY 4.0"):
         w = int(d.textlength(label, font=font(26))) + 40
         d.rounded_rectangle([x, 520, x + w, 574], radius=27, outline=ACCENT, width=3)
         d.text((x + 20, 530), label, font=font(26), fill=ACCENT)

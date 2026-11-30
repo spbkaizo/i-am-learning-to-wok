@@ -66,7 +66,8 @@ if not re.search(r"Pages:\s+1\b", run("pdfinfo", os.path.join(RECIPES, "conversi
 
 if "recipe-binder.pdf" not in readme: fail("README does not link recipe-binder.pdf")
 bp = int(re.search(r"Pages:\s+(\d+)", run("pdfinfo", os.path.join(RECIPES, "recipe-binder.pdf"))).group(1))
-if bp != 6 + len(cards): fail(f"binder has {bp} pages, expected {6 + len(cards)} (5 shopping + 1 chart + cards)")
+card_pages = sum(int(re.search(r"Pages:\s+(\d+)", run("pdfinfo", os.path.join(RECIPES, c + ".pdf"))).group(1)) for c in cards)
+if bp != 6 + card_pages: fail(f"binder has {bp} pages, expected {6 + card_pages} (5 shopping + 1 chart + {card_pages} card pages)")
 
 # ---- 2. structure of every card
 print("== structure")

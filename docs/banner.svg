@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
   <title id="t">I am learning to wok</title>
-  <desc id="d">Printable one-page Chinese home-cooking recipe cards, metric, for 1 to 4 people. A wok with steam rising.</desc>
+  <desc id="d">Printable Chinese home-cooking recipe cards, metric, for 1 to 4 people. A wok with steam rising.</desc>
   <rect width="1280" height="320" rx="24" fill="#F3EDE5"/>
   <rect width="14" height="320" rx="7" fill="#9C4A1A"/>
   <g font-family="Helvetica, Arial, sans-serif" fill="#2E2A26">
     <text x="64" y="128" font-size="84" font-weight="700" letter-spacing="-2">I am learning to <tspan fill="#9C4A1A">wok</tspan></text>
-    <text x="66" y="176" font-size="28" fill="#5A5248">One-page A4 Chinese home-cooking cards. Metric. Scaled for 1, 2, 3 or 4.</text>
+    <text x="66" y="176" font-size="28" fill="#5A5248">A4 Chinese home-cooking cards. Metric. Scaled for 1, 2, 3 or 4.</text>
   </g>
   <g font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700">
     <rect x="64" y="212" width="248" height="44" rx="22" fill="#9C4A1A"/><text x="188" y="241" text-anchor="middle" fill="#fff">1 &#183; Starter pantry</text>

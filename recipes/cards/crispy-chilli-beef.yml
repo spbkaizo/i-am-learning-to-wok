@@ -1,0 +1,165 @@
+slug: crispy-chilli-beef
+title: Crispy chilli beef
+subtitle: Double-fried steak strips in a sticky sweet-sour chilli glaze. Scaled for 1, 2, 3 or 4
+prep: 25 min + 15 min marinade
+cook: '20 min (3-4 people: about 30 min, fry in batches)'
+pan: Deep saucepan (fry), blue steel wok (glaze)
+sections:
+- heading: Beef and marinade (15 min, then pat dry)
+  rows:
+  - name: Rump or sirloin steak, 5 mm x 6 cm strips against the grain
+    base: 300
+    unit: g
+  - name: Light soy (Kimlan)
+    base: 1
+    unit: tbsp
+  - name: Shaoxing wine (Yutaka or Taijade)
+    base: 1
+    unit: tbsp
+  - name: White pepper (Easia)
+    base: 0.25
+    unit: tsp
+    q3: 1/4 tsp
+  - name: Potato starch (CY)
+    base: 1
+    unit: tsp
+  - name: Neutral oil
+    base: 1
+    unit: tsp
+- heading: Coating and frying oil
+  rows:
+  - name: Egg white
+    base: 1
+    unit: x
+    q1: 1/2 (15 g)
+    q2: 1 (30 g)
+    q3: 1 1/2 (45 g)
+    q4: 2 (60 g)
+  - name: Potato starch (CY)
+    base: 100
+    unit: g
+  - name: Neutral oil for frying, about 2 cm deep
+    base: 500
+    unit: ml
+    q1: 400 ml
+    q2: 500 ml
+    q3: 550 ml
+    q4: 600 ml
+- heading: Glaze (mix first)
+  rows:
+  - name: Sweet chilli sauce
+    base: 4
+    unit: tbsp
+  - name: Light soy (Kimlan)
+    base: 1
+    unit: tbsp
+  - name: Dark soy (Kimlan)
+    base: 1
+    unit: tsp
+  - name: Chinkiang vinegar (H/Shun)
+    base: 1
+    unit: tbsp
+  - name: Pixian doubanjiang, chopped fine
+    base: 1
+    unit: tsp
+    q1: 1/2 tsp
+    q3: 1 1/2 tsp
+  - name: Sugar
+    base: 1
+    unit: tsp
+  - name: Water
+    base: 100
+    unit: ml
+  - name: Potato starch (CY), for thickening
+    base: 2
+    unit: tsp
+  - name: Sesame oil (LKK)
+    base: 0.5
+    unit: tsp
+    q3: 1/2 tsp
+- heading: Aromatics and veg
+  rows:
+  - name: Garlic cloves, minced
+    base: 2
+    unit: x
+  - name: Ginger, minced
+    base: 10
+    unit: g
+    q3: 15 g
+  - name: Red chilli, sliced
+    base:
+    - 1
+    - 2
+    unit: x
+    q1: '1'
+    q2: 1-2
+    q3: 2-3
+    q4: 2-4
+  - name: Red pepper, thin strips
+    base: 0.5
+    unit: x
+    q1: 1/4
+    q2: 1/2
+    q3: 3/4
+    q4: '1'
+  - name: Carrot, matchsticks
+    base: 0.5
+    unit: x
+    q1: 1/4
+    q2: 1/2
+    q3: 3/4
+    q4: '1'
+  - name: Spring onions, thin rings
+    base: 2
+    unit: x
+  - name: Neutral oil for the glaze
+    base: 1
+    unit: tbsp
+method:
+- title: Slice and marinate
+  text: Firm the steak in the freezer 30 min, then slice 5 mm thin against the grain. Mix with the soy, Shaoxing, pepper, 1 tsp starch and 1 tsp oil. Leave 15 min, then pat dry.
+- title: Coat
+  text: Mix the glaze and re-stir before using. Coat the beef in the egg white, then roll in the starch and press firmly. Rest on a rack 5 min so the coating sets.
+- title: First fry, 160 °C
+  text: Heat the oil in a deep saucepan to 160 °C (probe thermometer). Fry in small uncrowded batches 90 s until pale and just set. Lift onto a rack.
+- title: Second fry, 190 °C
+  text: Raise the oil to 190 °C and fry again 45-60 s until deep golden and crisp. Drain on a rack, not kitchen paper. For 3 or 4 people finish every first fry before starting the second.
+- title: Aromatics and veg
+  text: Heat the wok until smoking, add the oil, then garlic, ginger and chilli for 15 s. Add the pepper and carrot for 1 min.
+- title: Glaze
+  text: Re-stir the glaze and pour it in. Bubble 30-45 s until it thickens and turns glossy, then turn the heat to low.
+- title: Toss
+  text: Add the beef and half the spring onion. Toss 20-30 s only, until just coated. Add the rest of the spring onion and serve at once. 3 or 4 people toss in two batches.
+callouts:
+- title: Keeping it crisp
+  bullets:
+  - Glaze first, beef last. The crust softens within minutes once wet, so toss only when everyone is at the table.
+  - A thick glaze coats the crust instead of soaking in. If it runs thin, add a pinch more starch slurry.
+  - Optional heat and crunch, a spoonful of Lao Gan Ma chilli crisp stirred in with the glaze.
+- title: Wok and heat notes
+  bullets:
+  - Keep the oil at temperature. Under 150 °C the crust soaks oil, over 200 °C it burns before the centre cooks. Let it recover between batches.
+  - 'Hot oil: never leave the pan, keep a lid beside it, never put water on an oil fire. Cool fully, then strain.'
+  - Doubanjiang is salty. Taste the glaze before adding any extra soy.
+  - 'Blue steel care: the glaze is sweet and acidic. Rinse the wok with hot water straight after, dry over the heat, wipe with a thin film of oil.'
+shopping:
+  chi:
+  - CY potato starch
+  - Kimlan light and dark soy
+  - Yutaka or Taijade Shaoxing wine
+  - Easia white pepper
+  - H/Shun Chinkiang vinegar
+  - Chuan Lao Hui red-oil Pixian doubanjiang
+  - LKK sesame oil
+  tesco:
+  - rump or sirloin steak
+  - sweet chilli sauce
+  - eggs
+  - red pepper
+  - carrot
+  - garlic
+  - ginger
+  - red chillies
+  - spring onions
+  - sugar
+  - neutral oil (about 600 ml)

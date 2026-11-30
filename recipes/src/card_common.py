@@ -216,12 +216,14 @@ REPO_URL = "https://github.com/spbkaizo/i-am-learning-to-wok"
 LICENCE_LINE = "CC BY 4.0"
 
 
-def page_footer(canv, doc, left=None):
-    """Attribution footer: licence and repo URL on every PDF page."""
+def page_footer(canv, doc, left=None, total=None):
+    """Attribution footer: licence and repo URL on every PDF page; 'Page n of m' on multi-page cards."""
     canv.saveState()
     canv.setFont("Helvetica", 8)
     canv.setFillColor(MUTED)
     canv.drawString(MARGIN_L, 9 * mm, left or f"{LICENCE_LINE}  |  {REPO_URL.replace('https://', '')}")
+    if total and total > 1:
+        canv.drawRightString(PAGE_W - MARGIN_R, 9 * mm, f"Page {doc.page} of {total}")
     canv.restoreState()
 
 
@@ -261,14 +263,20 @@ class Card:
 
     def build(self):
         path = os.path.join(OUT_DIR, f"{self.slug}.pdf")
-        doc = BaseDocTemplate(path, pagesize=A4, leftMargin=MARGIN_L,
-                              rightMargin=MARGIN_R, topMargin=MARGIN_T,
-                              bottomMargin=MARGIN_B, title=self.title,
-                              author="Recipe cards")
-        frame = Frame(MARGIN_L, MARGIN_B, FRAME_W, PAGE_H - MARGIN_T - MARGIN_B,
-                      leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
-        doc.addPageTemplates([PageTemplate(id="card", frames=[frame], onPage=page_footer)])
-        doc.build(self.head + [ingredient_table(self.sections, self.columns)] + self.tail)
+        def run(total):
+            doc = BaseDocTemplate(path, pagesize=A4, leftMargin=MARGIN_L,
+                                  rightMargin=MARGIN_R, topMargin=MARGIN_T,
+                                  bottomMargin=MARGIN_B, title=self.title,
+                                  author="Recipe cards")
+            frame = Frame(MARGIN_L, MARGIN_B, FRAME_W, PAGE_H - MARGIN_T - MARGIN_B,
+                          leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
+            doc.addPageTemplates([PageTemplate(id="card", frames=[frame],
+                                               onPage=lambda c, d: page_footer(c, d, total=total))])
+            doc.build(self.head + [ingredient_table(self.sections, self.columns)] + self.tail)
+            return doc.page
+        pages = run(None)
+        if pages > 1:
+            run(pages)   # second pass so the footer can say 'Page n of m'
         return path
 
 

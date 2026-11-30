@@ -1,11 +1,11 @@
-<p align="center"><img src="docs/banner.svg" alt="I am learning to wok: printable one-page Chinese home-cooking cards, metric, for 1 to 4 people" width="100%"></p>
+<p align="center"><img src="docs/banner.svg" alt="I am learning to wok: printable Chinese home-cooking cards, metric, for 1 to 4 people" width="100%"></p>
 
 <p align="center">
 <a href="https://github.com/spbkaizo/i-am-learning-to-wok/actions/workflows/build.yml"><img src="https://github.com/spbkaizo/i-am-learning-to-wok/actions/workflows/build.yml/badge.svg" alt="Build status"></a>
 <a href="https://github.com/spbkaizo/i-am-learning-to-wok/releases/latest"><img src="https://img.shields.io/github/v/release/spbkaizo/i-am-learning-to-wok?color=9C4A1A&label=release" alt="Latest release"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/licence-CC%20BY%204.0-9C4A1A" alt="Licence: CC BY 4.0"></a>
-<img src="https://img.shields.io/badge/cards-12-9C4A1A" alt="12 cards">
-<img src="https://img.shields.io/badge/print-A4%2C%20one%20page%20each-5A5248" alt="A4, one page each">
+<img src="https://img.shields.io/badge/cards-13-9C4A1A" alt="13 cards">
+<img src="https://img.shields.io/badge/print-A4%2C%20one%20or%20two%20pages-5A5248" alt="A4, one or two pages each">
 <img src="https://img.shields.io/badge/units-metric%20only-5A5248" alt="Metric only">
 <img src="https://img.shields.io/badge/fish-none-5A5248" alt="No fish dishes">
 <a href="https://github.com/spbkaizo/i-am-learning-to-wok/commits/main"><img src="https://img.shields.io/github/last-commit/spbkaizo/i-am-learning-to-wok?color=5A5248" alt="Last commit"></a>
@@ -13,7 +13,7 @@
 
 # I am learning to wok
 
-Printable Chinese home-cooking recipe cards. Each card is one A4 page (print one-sided), metric only, with quantities scaled for **1, 2, 3 or 4 people**. A staged shopping list tells you what to buy, in what order, and which meals each trip unlocks. Written for a blue steel wok and a cast iron pan. No fish dishes.
+Printable Chinese home-cooking recipe cards. Each card is one or two A4 pages (print one-sided), metric only, with quantities scaled for **1, 2, 3 or 4 people**. A staged shopping list tells you what to buy, in what order, and which meals each trip unlocks. Written for a blue steel wok and a cast iron pan. No fish dishes.
 
 **Browse the cards: [spbkaizo.github.io/i-am-learning-to-wok](https://spbkaizo.github.io/i-am-learning-to-wok/)**
 
@@ -21,7 +21,7 @@ Printable Chinese home-cooking recipe cards. Each card is one A4 page (print one
 
 | I want to... | Open |
 |---|---|
-| Print everything in one go | [recipe-binder.pdf](recipes/recipe-binder.pdf) (18 pages, with bookmarks) |
+| Print everything in one go | [recipe-binder.pdf](recipes/recipe-binder.pdf) (20 pages, with bookmarks) |
 | Know what to buy first | [shopping-list-staged.pdf](recipes/shopping-list-staged.pdf), one stage per trip |
 | Cook one dish tonight | the [card table](#cards) below |
 | Convert cups to ml | [conversion-chart.pdf](recipes/conversion-chart.pdf) |
@@ -38,13 +38,13 @@ Click a page to open the PDF.
 <tr><td align="center" valign="top"><a href="recipes/shopping-list-staged.pdf"><img src="docs/previews/shopping-list-staged.png" width="200" alt="Shopping list"><br>Shopping list</a></td><td align="center" valign="top"><a href="recipes/conversion-chart.pdf"><img src="docs/previews/conversion-chart.png" width="200" alt="Conversion chart"><br>Conversion chart</a></td><td align="center" valign="top"><a href="recipes/chicken-fried-rice.pdf"><img src="docs/previews/chicken-fried-rice.png" width="200" alt="Chicken fried rice"><br>Chicken fried rice</a></td><td align="center" valign="top"><a href="recipes/oyster-sauce-beef-greens.pdf"><img src="docs/previews/oyster-sauce-beef-greens.png" width="200" alt="Oyster sauce beef and greens"><br>Oyster sauce beef and greens</a></td></tr>
 <tr><td align="center" valign="top"><a href="recipes/salt-and-pepper-chicken.pdf"><img src="docs/previews/salt-and-pepper-chicken.png" width="200" alt="Salt and pepper chicken"><br>Salt and pepper chicken</a></td><td align="center" valign="top"><a href="recipes/salt-and-pepper-chips.pdf"><img src="docs/previews/salt-and-pepper-chips.png" width="200" alt="Salt and pepper chips"><br>Salt and pepper chips</a></td><td align="center" valign="top"><a href="recipes/kung-pao-chicken.pdf"><img src="docs/previews/kung-pao-chicken.png" width="200" alt="Kung pao chicken"><br>Kung pao chicken</a></td><td align="center" valign="top"><a href="recipes/singapore-noodles.pdf"><img src="docs/previews/singapore-noodles.png" width="200" alt="Singapore noodles"><br>Singapore noodles</a></td></tr>
 <tr><td align="center" valign="top"><a href="recipes/mapo-tofu.pdf"><img src="docs/previews/mapo-tofu.png" width="200" alt="Mapo tofu"><br>Mapo tofu</a></td><td align="center" valign="top"><a href="recipes/red-braised-chicken-thighs.pdf"><img src="docs/previews/red-braised-chicken-thighs.png" width="200" alt="Red-braised chicken thighs"><br>Red-braised chicken thighs</a></td><td align="center" valign="top"><a href="recipes/chow-mein.pdf"><img src="docs/previews/chow-mein.png" width="200" alt="Chow mein"><br>Chow mein</a></td><td align="center" valign="top"><a href="recipes/twice-cooked-pork.pdf"><img src="docs/previews/twice-cooked-pork.png" width="200" alt="Twice-cooked pork"><br>Twice-cooked pork</a></td></tr>
-<tr><td align="center" valign="top"><a href="recipes/weeping-tiger.pdf"><img src="docs/previews/weeping-tiger.png" width="200" alt="Weeping tiger"><br>Weeping tiger</a></td><td align="center" valign="top"><a href="recipes/crispy-beef-mince.pdf"><img src="docs/previews/crispy-beef-mince.png" width="200" alt="Crispy beef mince"><br>Crispy beef mince</a></td><td></td><td></td></tr>
+<tr><td align="center" valign="top"><a href="recipes/weeping-tiger.pdf"><img src="docs/previews/weeping-tiger.png" width="200" alt="Weeping tiger"><br>Weeping tiger</a></td><td align="center" valign="top"><a href="recipes/crispy-chilli-beef.pdf"><img src="docs/previews/crispy-chilli-beef.png" width="200" alt="Crispy chilli beef"><br>Crispy chilli beef</a></td><td align="center" valign="top"><a href="recipes/crispy-beef-mince.pdf"><img src="docs/previews/crispy-beef-mince.png" width="200" alt="Crispy beef mince"><br>Crispy beef mince</a></td><td></td></tr>
 </table>
 <!-- grid:end -->
 
 ## Everything in one file
 
-[recipe-binder.pdf](recipes/recipe-binder.pdf): the shopping list, conversion chart and all 12 cards in stage order (18 pages, with bookmarks). Print the whole thing, or pick pages.
+[recipe-binder.pdf](recipes/recipe-binder.pdf): the shopping list, conversion chart and all 13 cards in stage order (20 pages, with bookmarks). Print the whole thing, or pick pages.
 
 ## Staged shopping list
 
@@ -52,9 +52,9 @@ Click a page to open the PDF.
 
 | Stage | Name | Adds | Unlocks |
 |---|---|---|---|
-| 1 | Starter pantry | 9 items | 4 meals (4 of 11) |
-| 2 | The Sichuan kit | 4 items | 2 more meals (6 of 11) |
-| 3 | Sauces and braises | 8 items | 5 more meals (11 of 11) |
+| 1 | Starter pantry | 9 items | 4 meals (4 of 12) |
+| 2 | The Sichuan kit | 4 items | 2 more meals (6 of 12) |
+| 3 | Sauces and braises | 8 items | 6 more meals (12 of 12) |
 
 ## Conversion chart
 
@@ -75,6 +75,7 @@ Click a page to open the PDF.
 | 3 | Chow mein | [chow-mein.pdf](recipes/chow-mein.pdf) |
 | 3 | Twice-cooked pork | [twice-cooked-pork.pdf](recipes/twice-cooked-pork.pdf) |
 | 3 | Weeping tiger | [weeping-tiger.pdf](recipes/weeping-tiger.pdf) |
+| 3 | Crispy chilli beef | [crispy-chilli-beef.pdf](recipes/crispy-chilli-beef.pdf) |
 | 3 (prep) | Crispy beef mince | [crispy-beef-mince.pdf](recipes/crispy-beef-mince.pdf) |
 
 Beef chow fun is parked: it needs fresh ho fun.

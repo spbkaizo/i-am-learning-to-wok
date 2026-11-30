@@ -92,10 +92,10 @@ def build_page(by):
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>I am learning to wok</title>
-<meta name="description" content="Printable one-page A4 Chinese home-cooking recipe cards, metric, scaled for 1, 2, 3 or 4 people.">
+<meta name="description" content="Printable A4 Chinese home-cooking recipe cards, metric, scaled for 1, 2, 3 or 4 people.">
 <style>{CSS}</style></head><body><main>
 <header><h1>I am learning to <span>wok</span></h1>
-<p class="lead">{n} printable Chinese home-cooking recipe cards. One A4 page each, metric only, scaled for 1, 2, 3 or 4 people,
+<p class="lead">{n} printable Chinese home-cooking recipe cards. One or two A4 pages each, metric only, scaled for 1, 2, 3 or 4 people,
 with a staged shopping list so you buy the pantry in three easy trips. Free to print and share (CC BY 4.0).</p>
 <div class="btns"><a class="btn primary" href="{pdf('recipe-binder')}">Download everything (PDF)</a>
 <a class="btn" href="{pdf('shopping-list-staged')}">Shopping list</a>
