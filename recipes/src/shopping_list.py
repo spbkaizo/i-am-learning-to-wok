@@ -59,12 +59,14 @@ STAGES = [
                 ("Oyster sauce beef and greens", ["beef (sirloin, rump or flank)", "pak choi or broccoli", "garlic", "ginger", "spring onions"]),
                 ("Salt and pepper chicken", ["chicken thigh", "eggs", "garlic", "red chilli", "spring onions"]),
                 ("Salt and pepper beef", ["rump or sirloin steak", "eggs", "garlic", "red chilli", "spring onions"]),
-                ("Salt and pepper chips", ["frozen thin fries", "garlic", "ginger", "red chilli", "spring onions"])],
+                ("Salt and pepper chips", ["frozen thin fries", "garlic", "ginger", "red chilli", "spring onions"]),
+                ("Simple fried noodles", ["fine egg noodles (dried)", "bean sprouts", "spring onions", "garlic"])],
          meals=[("Chicken fried rice", "chicken-fried-rice"),
                 ("Oyster sauce beef and greens", "oyster-sauce-beef-greens"),
                 ("Salt and pepper chicken", "salt-and-pepper-chicken"),
                 ("Salt and pepper beef", "salt-and-pepper-beef"),
-                ("Salt and pepper chips", "salt-and-pepper-chips")],
+                ("Salt and pepper chips", "salt-and-pepper-chips"),
+                ("Simple fried noodles", "simple-fried-noodles")],
          next=None),
     dict(n=2, name="The Sichuan kit",
          items=[
@@ -150,11 +152,12 @@ def check_table(lines):
 def fresh_table(groups):
     data, cmds = [], []
     half = (FRAME_W - 16 * mm) / 2
+    pad = 1 if len(groups) > 5 else 3   # a long list of meals needs tighter rows to stay on one page
     for meal, items in groups:
         r = len(data)
         data.append([Paragraph(f'<font color="#9C4A1A"><b>{escape(meal)}</b></font>', BIG), "", "", ""])
         cmds += [("SPAN", (0, r), (-1, r)), ("TEXTCOLOR", (0, r), (-1, r), ACCENT),
-                 ("TOPPADDING", (0, r), (-1, r), 2)]
+                 ("TOPPADDING", (0, r), (-1, r), 2 if pad > 1 else 1)]
         for i in range(0, len(items), 2):
             pair = items[i:i + 2]
             row = []
@@ -166,8 +169,8 @@ def fresh_table(groups):
     t = Table(data, colWidths=[8 * mm, half, 8 * mm, half])
     t.setStyle(TableStyle([
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
-        ("TOPPADDING", (0, 0), (-1, -1), 3),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 3),
+        ("TOPPADDING", (0, 0), (-1, -1), pad),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), pad),
         ("LEFTPADDING", (0, 0), (-1, -1), 2),
     ] + cmds))
     return t

@@ -1,0 +1,88 @@
+slug: simple-fried-noodles
+title: Simple fried noodles
+subtitle: Dried egg noodles, spring onion and bean sprouts in a quick soy sauce. Scaled for 1, 2, 3 or 4
+prep: 10 min
+cook: '10 min (3-4 people: about 18 min, two batches)'
+pan: Blue steel wok
+sections:
+- heading: Noodles
+  rows:
+  - name: Fine egg noodles, dried
+    base: 200
+    unit: g
+    note: 100 g per person
+  - name: Neutral oil, to toss the noodles
+    base: 1
+    unit: tbsp
+- heading: Sauce
+  rows:
+  - name: Light soy (Kimlan)
+    base: 2
+    unit: tbsp
+  - name: Dark soy (Kimlan)
+    base: 2
+    unit: tsp
+  - name: Oyster sauce (HBOY thick)
+    base: 1
+    unit: tbsp
+  - name: Sesame oil (LKK)
+    base: 1
+    unit: tsp
+  - name: White pepper (Easia)
+    base: 0.25
+    unit: tsp
+    q3: 1/4 tsp
+  - name: Sugar
+    base: 1
+    unit: x
+    q1: pinch
+    q2: pinch
+    q3: pinch
+    q4: 1/4 tsp
+- heading: Stir-fry
+  rows:
+  - name: Bean sprouts
+    base: 200
+    unit: g
+  - name: Spring onions, 4 cm lengths
+    base: 3
+    unit: x
+    q1: '2'
+    q3: '4'
+  - name: Garlic cloves, sliced
+    base: 2
+    unit: x
+  - name: Neutral oil, total
+    base: 3
+    unit: tbsp
+method:
+- title: Prep
+  text: Mix the sauce in a small bowl. Slice the garlic and cut the spring onions. For 3 or 4 people cook in two batches (a 3-person card makes one 2-person and one 1-person batch).
+- title: Cook the noodles
+  text: Boil in plenty of water for 1 min less than the pack says. Drain, rinse cold, and shake dry for 2 min. Toss with the 1 tbsp oil. They must be dry.
+- title: Aromatics and sprouts
+  text: Heat the wok until it just smokes. Add 2 tbsp oil. Stir garlic and spring onion 15 s, add the bean sprouts for 30 s and push aside.
+- title: Noodles
+  text: Add the noodles, spread them out and leave 60 s so they catch. Toss, loosening strands with chopsticks.
+- title: Sauce and finish
+  text: Pour the sauce round the wok edge and toss 1-2 min until the noodles are evenly brown. Serve at once. Keep batch one on a plate in a 100 °C oven while you cook batch two.
+callouts:
+- title: Noodle handling
+  bullets:
+  - 'Under-boil by 1 min. The noodles finish in the wok and stay springy. Rinse cold and drain thoroughly: wet noodles steam, clump and dilute the sauce.'
+  - A wok full of noodles cannot get hot enough, so cook in batches. Do not stir constantly, because sitting on the hot wok browns the edges.
+  - 'Make it bigger: add a fried egg on top, leftover chicken, or sliced carrot and cabbage with the sprouts. For a full protein version, see the chow mein card.'
+  - 'Blue steel care: soy and oyster sauce are salty. Rinse with hot water immediately, dry over the heat, wipe with a thin film of oil.'
+shopping:
+  chi:
+  - Kimlan light and dark soy
+  - HBOY thick oyster sauce
+  - LKK sesame oil
+  - Easia white pepper
+  tesco:
+  - fine egg noodles (dried)
+  - bean sprouts
+  - spring onions
+  - garlic
+  - sugar
+  - neutral oil

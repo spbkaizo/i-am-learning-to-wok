@@ -4,7 +4,7 @@
 <a href="https://github.com/spbkaizo/i-am-learning-to-wok/actions/workflows/build.yml"><img src="https://github.com/spbkaizo/i-am-learning-to-wok/actions/workflows/build.yml/badge.svg" alt="Build status"></a>
 <a href="https://github.com/spbkaizo/i-am-learning-to-wok/releases/latest"><img src="https://img.shields.io/github/v/release/spbkaizo/i-am-learning-to-wok?color=9C4A1A&label=release" alt="Latest release"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/licence-CC%20BY%204.0-9C4A1A" alt="Licence: CC BY 4.0"></a>
-<img src="https://img.shields.io/badge/cards-17-9C4A1A" alt="17 cards">
+<img src="https://img.shields.io/badge/cards-18-9C4A1A" alt="18 cards">
 <img src="https://img.shields.io/badge/print-A4%2C%20one%20or%20two%20pages-5A5248" alt="A4, one or two pages each">
 <img src="https://img.shields.io/badge/units-metric%20only-5A5248" alt="Metric only">
 <img src="https://img.shields.io/badge/fish-none-5A5248" alt="No fish dishes">
@@ -21,7 +21,7 @@ Printable Chinese home-cooking recipe cards. Each card is one or two A4 pages (p
 
 | I want to... | Open |
 |---|---|
-| Print everything in one go | [recipe-binder.pdf](recipes/recipe-binder.pdf) (26 pages, with bookmarks) |
+| Print everything in one go | [recipe-binder.pdf](recipes/recipe-binder.pdf) (27 pages, with bookmarks) |
 | Know what to buy first | [shopping-list-staged.pdf](recipes/shopping-list-staged.pdf), one stage per trip |
 | Cook one dish tonight | the [card table](#cards) below |
 | Convert cups to ml | [conversion-chart.pdf](recipes/conversion-chart.pdf) |
@@ -36,16 +36,16 @@ Click a page to open the PDF.
 <!-- grid:start -->
 <table>
 <tr><td align="center" valign="top"><a href="recipes/shopping-list-staged.pdf"><img src="docs/previews/shopping-list-staged.png" width="200" alt="Shopping list"><br>Shopping list</a></td><td align="center" valign="top"><a href="recipes/conversion-chart.pdf"><img src="docs/previews/conversion-chart.png" width="200" alt="Conversion chart"><br>Conversion chart</a></td><td align="center" valign="top"><a href="recipes/chicken-fried-rice.pdf"><img src="docs/previews/chicken-fried-rice.png" width="200" alt="Chicken fried rice"><br>Chicken fried rice</a></td><td align="center" valign="top"><a href="recipes/oyster-sauce-beef-greens.pdf"><img src="docs/previews/oyster-sauce-beef-greens.png" width="200" alt="Oyster sauce beef and greens"><br>Oyster sauce beef and greens</a></td></tr>
-<tr><td align="center" valign="top"><a href="recipes/salt-and-pepper-chicken.pdf"><img src="docs/previews/salt-and-pepper-chicken.png" width="200" alt="Salt and pepper chicken"><br>Salt and pepper chicken</a></td><td align="center" valign="top"><a href="recipes/salt-and-pepper-beef.pdf"><img src="docs/previews/salt-and-pepper-beef.png" width="200" alt="Salt and pepper beef"><br>Salt and pepper beef</a></td><td align="center" valign="top"><a href="recipes/salt-and-pepper-chips.pdf"><img src="docs/previews/salt-and-pepper-chips.png" width="200" alt="Salt and pepper chips"><br>Salt and pepper chips</a></td><td align="center" valign="top"><a href="recipes/kung-pao-chicken.pdf"><img src="docs/previews/kung-pao-chicken.png" width="200" alt="Kung pao chicken"><br>Kung pao chicken</a></td></tr>
-<tr><td align="center" valign="top"><a href="recipes/singapore-noodles.pdf"><img src="docs/previews/singapore-noodles.png" width="200" alt="Singapore noodles"><br>Singapore noodles</a></td><td align="center" valign="top"><a href="recipes/chilli-oil-noodles.pdf"><img src="docs/previews/chilli-oil-noodles.png" width="200" alt="Chilli oil noodles"><br>Chilli oil noodles</a></td><td align="center" valign="top"><a href="recipes/hot-and-sour-soup.pdf"><img src="docs/previews/hot-and-sour-soup.png" width="200" alt="Hot and sour soup"><br>Hot and sour soup</a></td><td align="center" valign="top"><a href="recipes/mapo-tofu.pdf"><img src="docs/previews/mapo-tofu.png" width="200" alt="Mapo tofu"><br>Mapo tofu</a></td></tr>
-<tr><td align="center" valign="top"><a href="recipes/red-braised-chicken-thighs.pdf"><img src="docs/previews/red-braised-chicken-thighs.png" width="200" alt="Red-braised chicken thighs"><br>Red-braised chicken thighs</a></td><td align="center" valign="top"><a href="recipes/chow-mein.pdf"><img src="docs/previews/chow-mein.png" width="200" alt="Chow mein"><br>Chow mein</a></td><td align="center" valign="top"><a href="recipes/twice-cooked-pork.pdf"><img src="docs/previews/twice-cooked-pork.png" width="200" alt="Twice-cooked pork"><br>Twice-cooked pork</a></td><td align="center" valign="top"><a href="recipes/weeping-tiger.pdf"><img src="docs/previews/weeping-tiger.png" width="200" alt="Weeping tiger"><br>Weeping tiger</a></td></tr>
-<tr><td align="center" valign="top"><a href="recipes/crispy-chilli-beef.pdf"><img src="docs/previews/crispy-chilli-beef.png" width="200" alt="Crispy chilli beef"><br>Crispy chilli beef</a></td><td align="center" valign="top"><a href="recipes/sichuan-dry-fried-beef.pdf"><img src="docs/previews/sichuan-dry-fried-beef.png" width="200" alt="Sichuan dry-fried beef"><br>Sichuan dry-fried beef</a></td><td align="center" valign="top"><a href="recipes/crispy-beef-mince.pdf"><img src="docs/previews/crispy-beef-mince.png" width="200" alt="Crispy beef mince"><br>Crispy beef mince</a></td><td></td></tr>
+<tr><td align="center" valign="top"><a href="recipes/salt-and-pepper-chicken.pdf"><img src="docs/previews/salt-and-pepper-chicken.png" width="200" alt="Salt and pepper chicken"><br>Salt and pepper chicken</a></td><td align="center" valign="top"><a href="recipes/salt-and-pepper-beef.pdf"><img src="docs/previews/salt-and-pepper-beef.png" width="200" alt="Salt and pepper beef"><br>Salt and pepper beef</a></td><td align="center" valign="top"><a href="recipes/salt-and-pepper-chips.pdf"><img src="docs/previews/salt-and-pepper-chips.png" width="200" alt="Salt and pepper chips"><br>Salt and pepper chips</a></td><td align="center" valign="top"><a href="recipes/simple-fried-noodles.pdf"><img src="docs/previews/simple-fried-noodles.png" width="200" alt="Simple fried noodles"><br>Simple fried noodles</a></td></tr>
+<tr><td align="center" valign="top"><a href="recipes/kung-pao-chicken.pdf"><img src="docs/previews/kung-pao-chicken.png" width="200" alt="Kung pao chicken"><br>Kung pao chicken</a></td><td align="center" valign="top"><a href="recipes/singapore-noodles.pdf"><img src="docs/previews/singapore-noodles.png" width="200" alt="Singapore noodles"><br>Singapore noodles</a></td><td align="center" valign="top"><a href="recipes/chilli-oil-noodles.pdf"><img src="docs/previews/chilli-oil-noodles.png" width="200" alt="Chilli oil noodles"><br>Chilli oil noodles</a></td><td align="center" valign="top"><a href="recipes/hot-and-sour-soup.pdf"><img src="docs/previews/hot-and-sour-soup.png" width="200" alt="Hot and sour soup"><br>Hot and sour soup</a></td></tr>
+<tr><td align="center" valign="top"><a href="recipes/mapo-tofu.pdf"><img src="docs/previews/mapo-tofu.png" width="200" alt="Mapo tofu"><br>Mapo tofu</a></td><td align="center" valign="top"><a href="recipes/red-braised-chicken-thighs.pdf"><img src="docs/previews/red-braised-chicken-thighs.png" width="200" alt="Red-braised chicken thighs"><br>Red-braised chicken thighs</a></td><td align="center" valign="top"><a href="recipes/chow-mein.pdf"><img src="docs/previews/chow-mein.png" width="200" alt="Chow mein"><br>Chow mein</a></td><td align="center" valign="top"><a href="recipes/twice-cooked-pork.pdf"><img src="docs/previews/twice-cooked-pork.png" width="200" alt="Twice-cooked pork"><br>Twice-cooked pork</a></td></tr>
+<tr><td align="center" valign="top"><a href="recipes/weeping-tiger.pdf"><img src="docs/previews/weeping-tiger.png" width="200" alt="Weeping tiger"><br>Weeping tiger</a></td><td align="center" valign="top"><a href="recipes/crispy-chilli-beef.pdf"><img src="docs/previews/crispy-chilli-beef.png" width="200" alt="Crispy chilli beef"><br>Crispy chilli beef</a></td><td align="center" valign="top"><a href="recipes/sichuan-dry-fried-beef.pdf"><img src="docs/previews/sichuan-dry-fried-beef.png" width="200" alt="Sichuan dry-fried beef"><br>Sichuan dry-fried beef</a></td><td align="center" valign="top"><a href="recipes/crispy-beef-mince.pdf"><img src="docs/previews/crispy-beef-mince.png" width="200" alt="Crispy beef mince"><br>Crispy beef mince</a></td></tr>
 </table>
 <!-- grid:end -->
 
 ## Everything in one file
 
-[recipe-binder.pdf](recipes/recipe-binder.pdf): a title page with contents, the shopping list, conversion chart and all 17 cards in stage order (26 pages, with bookmarks). Print the whole thing, or pick pages.
+[recipe-binder.pdf](recipes/recipe-binder.pdf): a title page with contents, the shopping list, conversion chart and all 18 cards in stage order (27 pages, with bookmarks). Print the whole thing, or pick pages.
 
 ## Staged shopping list
 
@@ -53,9 +53,9 @@ Click a page to open the PDF.
 
 | Stage | Name | Adds | Unlocks |
 |---|---|---|---|
-| 1 | Starter pantry | 9 items | 5 meals (5 of 16) |
-| 2 | The Sichuan kit | 4 items | 4 more meals (9 of 16) |
-| 3 | Sauces and braises | 8 items | 7 more meals (16 of 16) |
+| 1 | Starter pantry | 9 items | 6 meals (6 of 17) |
+| 2 | The Sichuan kit | 4 items | 4 more meals (10 of 17) |
+| 3 | Sauces and braises | 8 items | 7 more meals (17 of 17) |
 
 ## Conversion chart
 
@@ -70,6 +70,7 @@ Click a page to open the PDF.
 | 1 | Salt and pepper chicken | [salt-and-pepper-chicken.pdf](recipes/salt-and-pepper-chicken.pdf) |
 | 1 | Salt and pepper beef | [salt-and-pepper-beef.pdf](recipes/salt-and-pepper-beef.pdf) |
 | 1 | Salt and pepper chips | [salt-and-pepper-chips.pdf](recipes/salt-and-pepper-chips.pdf) |
+| 1 | Simple fried noodles | [simple-fried-noodles.pdf](recipes/simple-fried-noodles.pdf) |
 | 2 | Kung pao chicken | [kung-pao-chicken.pdf](recipes/kung-pao-chicken.pdf) |
 | 2 | Singapore noodles | [singapore-noodles.pdf](recipes/singapore-noodles.pdf) |
 | 2 | Chilli oil noodles | [chilli-oil-noodles.pdf](recipes/chilli-oil-noodles.pdf) |
