@@ -1,0 +1,60 @@
+slug: steamed-sticky-rice
+title: Steamed sticky rice
+subtitle: Soaked glutinous rice, steamed until translucent and chewy. A side for any card. Scaled for 1, 2, 3 or 4
+prep: Soak 4 h+ or overnight
+cook: 30 min
+pan: Steamer or sieve over a saucepan
+sections:
+- heading: Rice
+  rows:
+  - name: Glutinous rice (CY), dry
+    base: 200
+    unit: g
+    note: 100 g per person
+  - name: Cold water, to soak
+    base: 600
+    unit: ml
+    q1: 300 ml
+    q2: 600 ml
+    q3: 900 ml
+    q4: 1200 ml
+- heading: Finish
+  rows:
+  - name: Salt
+    base: 0.25
+    unit: tsp
+    q1: pinch
+    q3: 1/4 tsp
+  - name: Sesame oil (LKK), optional, to brush on at the end
+    base: 0.5
+    unit: tsp
+    q3: 1/2 tsp
+method:
+- title: Rinse
+  text: Put the rice in a bowl, cover with cold water and swirl. Pour off the cloudy water. Repeat 3-4 times until it runs nearly clear.
+- title: Soak (4 h or overnight)
+  text: Cover the rice with the cold water and leave 4 h or overnight. Short of time, soak 1 h in hot tap water, but the grains will be less even.
+- title: Drain
+  text: Drain in a sieve and leave 10 min. Stir in the salt. The grains should be white all the way through and break easily between your fingers.
+- title: Set up the steamer
+  text: Put 3 cm of water in a saucepan and bring it to a simmer. Line a steamer or a sieve with a damp tea towel or muslin, spread the rice in a layer 3 cm thick and fold the cloth over. The water must not touch the rice.
+- title: Steam (25 min)
+  text: Cover with a lid and steam 25 min on a steady simmer. Halfway, flip the rice mass over with a spoon and top up the water with boiling water from the kettle.
+- title: Rest and serve
+  text: The rice is done when the grains are translucent and chewy all the way through. Turn off the heat and leave it covered 5 min. Brush with the sesame oil if you like and eat while warm.
+callouts:
+- title: Why soak
+  bullets:
+  - Dry glutinous rice steams unevenly. Soaking lets water into the middle of every grain, so it cooks through and turns soft and sticky instead of hard in the centre.
+  - 'Do not boil it like normal rice. Boiled glutinous rice turns to paste. Steaming keeps the grains whole.'
+- title: Eating and keeping
+  bullets:
+  - 'Eat it by hand: pinch off a ball and dip it. It goes with the weeping tiger card, or beside any saucy dish such as mapo tofu.'
+  - Cold leftovers go hard. Re-steam 5 min, or slice and pan-fry in a little oil in the cast iron until crisp outside.
+  - 'Blue steel care: use a saucepan, not the wok. A long steam strips the seasoning. If the wok is used, dry it over the heat afterwards and wipe with a thin film of oil.'
+shopping:
+  chi:
+  - CY glutinous rice
+  - LKK sesame oil
+  tesco:
+  - muslin or a clean tea towel

@@ -111,7 +111,8 @@ STAGES = [
                 ("Twice-cooked pork", "twice-cooked-pork"),
                 ("Weeping tiger", "weeping-tiger"),
                 ("Crispy chilli beef", "crispy-chilli-beef"),
-                ("Sichuan dry-fried beef", "sichuan-dry-fried-beef")],
+                ("Sichuan dry-fried beef", "sichuan-dry-fried-beef"),
+                ("Steamed sticky rice", "steamed-sticky-rice")],
          prep=[("Crispy beef mince", "crispy-beef-mince")],
          next=("Next", "Fresh ho fun (河粉), chilled; buy it the day you cook. For beef chow fun: parked, no card yet.")),
 ]
