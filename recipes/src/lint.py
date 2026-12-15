@@ -174,8 +174,8 @@ for f in tracked:
     for e in re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", t):
         if "noreply" not in e and "example" not in e: fail(f"{f}: email address {e!r}")
 for f in tracked:
-    if f.lower().endswith((".jpg", ".jpeg", ".png", ".heic")) and not re.match(r"docs/(previews/[\w-]+|social-preview)\.png$", f):
-        fail(f"{f}: image committed (only docs/previews/*.png and docs/social-preview.png are allowed)")
+    if f.lower().endswith((".jpg", ".jpeg", ".png", ".heic")) and not re.match(r"docs/(previews/[\w-]+|equipment/[\w-]+|social-preview)\.png$", f):
+        fail(f"{f}: image committed (only docs/previews/*.png, docs/equipment/*.png and docs/social-preview.png are allowed)")
 for slug, txt in STYLE.items():
     if re.search(r"[\w.+-]+@[\w-]+\.[\w.]+", txt): fail(f"{slug}.pdf contains an email address")
 
