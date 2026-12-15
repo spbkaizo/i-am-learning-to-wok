@@ -13,7 +13,7 @@
 
 # I am learning to wok
 
-Printable Chinese home-cooking recipe cards. Each card is one or two A4 pages (print one-sided), metric only, with quantities scaled for **1, 2, 3 or 4 people**. A staged shopping list tells you what to buy, in what order, and which meals each trip unlocks. Written for a blue steel wok and a cast iron pan. No fish dishes.
+Printable Chinese home-cooking recipe cards. Each card is one or two A4 pages (print one-sided), metric only, with quantities scaled for **1, 2, 3 or 4 people**. A staged shopping list tells you what to buy, in what order, and which meals each trip unlocks. Written for a [blue steel wok (AliExpress)](https://www.aliexpress.com/item/1005009227393147.html). No fish dishes.
 
 **Browse the cards: [spbkaizo.github.io/i-am-learning-to-wok](https://spbkaizo.github.io/i-am-learning-to-wok/)**
 
@@ -27,7 +27,7 @@ Printable Chinese home-cooking recipe cards. Each card is one or two A4 pages (p
 | Convert cups to ml | [conversion-chart.pdf](recipes/conversion-chart.pdf) |
 | Get a fixed copy | the [latest release](https://github.com/spbkaizo/i-am-learning-to-wok/releases/latest) (all PDFs and a zip) |
 
-**Contents:** [Preview](#preview) | [Shopping list](#staged-shopping-list) | [Cards](#cards) | [Printing](#printing) | [FAQ](#faq) | [Rebuilding](#rebuilding-the-pdfs) | [CI and releases](#ci-and-releases) | [Licence](#licence)
+**Contents:** [Preview](#preview) | [Shopping list](#staged-shopping-list) | [Equipment](#equipment) | [Cards](#cards) | [Printing](#printing) | [FAQ](#faq) | [Rebuilding](#rebuilding-the-pdfs) | [CI and releases](#ci-and-releases) | [Licence](#licence)
 
 ## Preview
 
@@ -57,6 +57,18 @@ Click a page to open the PDF.
 | 1 | Starter pantry | 9 items | 6 meals (6 of 18) |
 | 2 | The Sichuan kit | 4 items | 4 more meals (10 of 18) |
 | 3 | Sauces and braises | 8 items | 8 more meals (18 of 18) |
+
+## Equipment
+
+All bought on AliExpress (UK, Sep-Nov 2026). The order screenshots have the order numbers removed.
+
+| Item | Price | Link | Order |
+|---|---|---|---|
+| Flat-bottom blue steel wok, 30 cm (13.5") | £25.64 paid | [AliExpress](https://www.aliexpress.com/item/1005009227393147.html) | [screenshot](docs/equipment/blue-steel-wok.png) |
+| Stainless steel wok spatula, 42 cm | £5.34 paid | [AliExpress](https://www.aliexpress.com/item/1005012022585052.html) | [screenshot](docs/equipment/wok-spatula.png) |
+| Bamboo steamer, 21.5 cm, 2 tiers + lid | £12.99 paid | [AliExpress](https://www.aliexpress.com/item/1005003750558069.html) | [screenshot](docs/equipment/bamboo-steamer.png) |
+
+The cards need only the wok. The steamer is used by the sticky rice and weeping tiger cards. Brand and seller names are for identification only; prices will change.
 
 ## Conversion chart
 

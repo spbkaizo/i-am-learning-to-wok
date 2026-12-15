@@ -196,7 +196,7 @@ def build(starts):
     c.setFont(CJK, 15)
     c.drawString(PAD + 2, H - 30 * mm - 164, "我在学炒菜")
     c.setFont("Helvetica-Oblique", 12)
-    c.drawString(PAD + 2, H - 30 * mm - 186, "One blue steel wok, one cast iron pan, and a pantry that grows one trip at a time.")
+    c.drawString(PAD + 2, H - 30 * mm - 186, "One blue steel wok and a pantry that grows one trip at a time.")
 
     x = pill(c, PAD, 536, f"{n_cards} cards", fill=True)
     for t in ("1 to 4 people", "Metric only", "A4, print one-sided", "No fish dishes"):
