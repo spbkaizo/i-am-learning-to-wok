@@ -239,7 +239,10 @@ def trip_table(trip):
             [Paragraph(h, ST["hdr"]) for h in
              ("Item", "What it is and what we use it for", "Price", "Stage")]]
     for it in trip["items"]:
-        item = f"<b>{escape(it['name'])}</b>" + (f"<br/>{zh(it['zh'])}" if it["zh"] else "")
+        nm = f"<b>{escape(it['name'])}</b>"
+        if it.get("url"):
+            nm = f'<a href="{escape(it["url"])}" color="#9C4A1A">{nm}</a>'
+        item = nm + (f"<br/>{zh(it['zh'])}" if it["zh"] else "")
         data.append([Paragraph(item, ST["cell"]), Paragraph(rich(it["desc"]), ST["cell"]),
                      Paragraph(money(it["price"]), ST["cell"]), Paragraph(escape(it["stage"]), ST["cell"])])
     t = Table(data, colWidths=[62 * mm, 66 * mm, 18 * mm, 24 * mm], repeatRows=2)
@@ -261,7 +264,7 @@ def purchase_pages(data):
     story = [Paragraph("What we bought", ST["title"]),
              Paragraph("Real purchases, grouped by trip", ST["subtitle"]), cc.rule(),
              Paragraph(escape(data["intro"]), ST["note"]), Spacer(1, 8)]
-    for tid in "AB":
+    for tid in "ABF":
         story += [trip_table(trips[tid]), Spacer(1, 14)]
     story.append(PageBreak())
     story += [Paragraph("What we bought, continued", ST["title"]),

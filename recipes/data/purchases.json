@@ -1,5 +1,5 @@
 {
-  "intro": "Prices are what we paid in the UK in Sep-Nov 2026 and will change. Shop: Chi Yip Market, Altrincham. Brand names are for identification only.",
+  "intro": "Prices are what we paid in the UK in Sep-Nov 2026 and will change. Food shop: Chi Yip Market, Altrincham. Equipment: AliExpress. Brand names are for identification only.",
   "trips": [
     {
       "id": "A", "date": "25 Sep 2026", "shop": "Chi Yip Market, Altrincham", "receipt_total": 27.70,
@@ -22,6 +22,14 @@
         {"name": "H/Shun Chinkiang vinegar 550 ml", "zh": "镇江香醋", "desc": "Black rice vinegar; malty, mellow sourness.", "price": 2.20, "stage": "2"},
         {"name": "Easia Sichuan peppercorns 50 g", "zh": "花椒", "desc": "A numbing tingle, not heat; toast and grind.", "price": 1.95, "stage": "2"},
         {"name": "Easia dried chilli 50 g", "zh": "辣椒干", "desc": "Toasted in oil for aroma; mostly not eaten.", "price": 1.10, "stage": "2"}
+      ]
+    },
+    {
+      "id": "F", "title": "Equipment, AliExpress (Sep-Nov 2026)", "date": "Sep-Nov 2026", "shop": "AliExpress", "receipt_total": 43.97,
+      "items": [
+        {"name": "Flat-bottom blue steel wok, 30 cm", "zh": "", "desc": "The wok every card is written for. Season it before first use.", "price": 25.64, "stage": "1", "url": "https://www.aliexpress.com/item/1005009227393147.html"},
+        {"name": "Stainless steel wok spatula, 42 cm", "zh": "", "desc": "Long slotted turner for tossing and scraping the wok.", "price": 5.34, "stage": "1", "url": "https://www.aliexpress.com/item/1005012022585052.html"},
+        {"name": "Bamboo steamer, 21.5 cm, 2 tiers + lid", "zh": "", "desc": "For steamed sticky rice and weeping tiger.", "price": 12.99, "stage": "3", "url": "https://www.aliexpress.com/item/1005003750558069.html"}
       ]
     },
     {
